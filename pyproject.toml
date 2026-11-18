@@ -12,10 +12,11 @@ dependencies = [
     "requests",
     "pyyaml",
     "pypdf[crypto]",  # AES-encrypted PDFs (e.g. Vestas) need cryptography
+    "pydantic>=2",
+    # Chunking: DoclingDocument + HybridChunker without the full docling/torch stack.
+    "docling-core[chunking]",
+    "transformers",  # only the tokenizer of the embedding model (no torch needed)
     # TODO: uncomment when implementing
-    # "pydantic>=2",
-    # "docling",
-    # "pymupdf",
     # "faiss-cpu",
     # "rank-bm25",
     # "numpy",
@@ -32,8 +33,12 @@ parsing = [
     "pymupdf",
 ]
 dev = [
-    # TODO: "pytest", "ruff"
+    "pytest",
+    # TODO: "ruff"
 ]
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
