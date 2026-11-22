@@ -284,7 +284,35 @@ def table_rows(table: "TableItem") -> tuple[list[list[str]], list[list[str]]]:
             break
     if n_header == 0 or n_header >= len(rows):
         n_header = 1
-    return rows[:n_header], rows[n_header:]
+    return [flatten_header(rows[:n_header])], [_dedupe_spanning_row(r) for r in rows[n_header:]]
+
+
+def flatten_header(head: list[list[str]]) -> list[str]:
+    """Merge multi-level header rows into one row.
+
+    Docling repeats the text of a spanning cell in every column it covers, so a 3-level
+    header of a wide table repeats e.g. "Total International Operations" a dozen times
+    per row. Each column instead gets the distinct texts of its header cells, top-down,
+    joined by " / " (e.g. "Total International Operations / EMEA / 2023").
+    """
+    flat = []
+    for col in range(len(head[0])):
+        parts: list[str] = []
+        for row in head:
+            text = row[col] if col < len(row) else ""
+            if text and text not in parts:
+                parts.append(text)
+        flat.append(" / ".join(parts))
+    return flat
+
+
+def _dedupe_spanning_row(row: list[str]) -> list[str]:
+    """A body row whose non-empty cells all repeat one text (a spanning section label,
+    e.g. "Equity and liabilities") keeps that text in the first cell only."""
+    non_empty = [c for c in row if c]
+    if len(non_empty) > 1 and len(set(non_empty)) == 1:
+        return [non_empty[0]] + [""] * (len(row) - 1)
+    return row
 
 
 def table_bodies(table: "TableItem", doc: "DoclingDocument", header: str, tok: Tokenizer,

@@ -246,3 +246,17 @@ def test_chunk_model_rejects_inverted_pages() -> None:
     with pytest.raises(ValueError):
         Chunk(chunk_id="x", company_id="a", company="A", year=2025, page_start=3, page_end=2,
               chunk_type="text", section_path="", text="t", n_tokens=1, source="docling")
+
+
+def test_flatten_multilevel_header() -> None:
+    from nordicpulse.ingestion.chunking import flatten_header
+    head = [["", "Total IO", "Total IO", "Total NAO"],
+            ["DKK million", "2024", "2023", "2024"]]
+    assert flatten_header(head) == ["DKK million", "Total IO / 2024", "Total IO / 2023",
+                                    "Total NAO / 2024"]
+
+
+def test_spanning_body_row_is_deduplicated() -> None:
+    from nordicpulse.ingestion.chunking import _dedupe_spanning_row
+    assert _dedupe_spanning_row(["Equity", "Equity", "Equity"]) == ["Equity", "", ""]
+    assert _dedupe_spanning_row(["Revenue", "10", "10"]) == ["Revenue", "10", "10"]
