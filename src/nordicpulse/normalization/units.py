@@ -127,13 +127,10 @@ def normalize_value(value: float, unit: str, dimension: Dimension,
         return Normalized(value * mu.scale / 1e6, f"million {mu.currency}", mu.currency)
     key = _compact(unit)
     if dimension == "emissions":
-        if key not in EMISSION_UNITS:
-            raise UnitError(f"unknown emissions unit {unit!r}")
-        return Normalized(value * EMISSION_UNITS[key], "tCO2e")
+        return Normalized(value * _scaled_factor(key, EMISSION_UNITS, unit, "emissions"),
+                          "tCO2e")
     if dimension == "energy":
-        if key not in ENERGY_UNITS:
-            raise UnitError(f"unknown energy unit {unit!r}")
-        return Normalized(value * ENERGY_UNITS[key], "MWh")
+        return Normalized(value * _scaled_factor(key, ENERGY_UNITS, unit, "energy"), "MWh")
     if dimension == "percent":
         if unit.strip().lower() not in PERCENT_UNITS:
             raise UnitError(f"unknown percent unit {unit!r}")
@@ -147,6 +144,21 @@ def normalize_value(value: float, unit: str, dimension: Dimension,
     if dimension == "rate":
         return Normalized(value, unit.strip() or "as reported")
     raise UnitError(f"unknown dimension {dimension!r}")
+
+
+# Scale words that may precede a physical unit: "million tCO2e", "thousand MWh".
+_SCALE_WORDS = ("thousand", "million", "billion", "'000", "000")
+
+
+def _scaled_factor(key: str, table: dict[str, float], unit: str, what: str) -> float:
+    """Factor of a compact unit key, allowing a leading scale word ("milliontco2e")."""
+    if key in table:
+        return table[key]
+    for word in _SCALE_WORDS:
+        rest = key[len(word):].lstrip("s")  # "millions" -> "million"
+        if key.startswith(word) and rest in table:
+            return SCALES[word] * table[rest]
+    raise UnitError(f"unknown {what} unit {unit!r}")
 
 
 def convert_scale(value: float, from_scale: str, to_scale: str) -> float:

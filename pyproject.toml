@@ -23,8 +23,10 @@ dependencies = [
     "numpy",
     # MCP server (mcp 2.x API: mcp.server.mcpserver.MCPServer)
     "mcp>=2",
+    # KPI extraction with Claude (structured outputs via messages.parse)
+    "anthropic>=2",
+    "python-dotenv",  # reads ANTHROPIC_API_KEY from .env
     # TODO: uncomment when implementing
-    # "anthropic",
     # "python-dotenv",
 ]
 
