@@ -34,6 +34,12 @@ parsing = [
     "docling",
     "pymupdf",
 ]
+# Streamlit demo app (pymupdf renders PDF pages with highlights)
+app = [
+    "streamlit>=1.50",
+    "plotly",
+    "pymupdf",
+]
 dev = [
     "pytest",
     # TODO: "ruff"
