@@ -26,8 +26,6 @@ dependencies = [
     # KPI extraction with Claude (structured outputs via messages.parse)
     "anthropic>=2",
     "python-dotenv",  # reads ANTHROPIC_API_KEY from .env
-    # TODO: uncomment when implementing
-    # "python-dotenv",
 ]
 
 [project.optional-dependencies]
