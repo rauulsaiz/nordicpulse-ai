@@ -253,6 +253,67 @@ def nest_period_headings(doc: "DoclingDocument") -> tuple["DoclingDocument", int
     return doc, changed
 
 
+# Annual reports contain two sets of financial statements with the same table names
+# ("Income statement", "Balance sheet"): the group's (consolidated) and the parent
+# company's. Docling flattens heading levels, so a chunk of the parent's income statement
+# would not say "parent company" anywhere. These headings start / end each part; every
+# chunk on the pages in between gets the part's name in its section path.
+CONSOLIDATED = "Consolidated financial statements"
+PARENT = "Parent company financial statements"
+_SCOPE_START = [
+    (PARENT, re.compile(r"^(parent company financial statements"
+                        r"|financial statements of the parent company)", re.I)),
+    (CONSOLIDATED, re.compile(r"^(consolidated financial statements"
+                              r"|consolidated (statement|income statement|balance sheet))",
+                              re.I)),
+]
+_SCOPE_END = re.compile(r"^(management'?s statement|statement by the (board|management)"
+                        r"|independent auditor|auditor and management statements"
+                        r"|additional sustainability statement)", re.I)
+
+
+def statement_scopes(doc: "DoclingDocument") -> list[tuple[int, int, str]]:
+    """Page ranges [(first, last, label)] of the consolidated and parent-company
+    financial statements, from the headings that open and close each part."""
+    from docling_core.types.doc import SectionHeaderItem, TitleItem
+
+    scopes: list[tuple[int, int, str]] = []
+    current: tuple[int, str] | None = None
+    last_page = 0
+    for item, _ in doc.iterate_items():
+        prov = getattr(item, "prov", None)
+        if prov:
+            last_page = max(last_page, prov[0].page_no)
+        if not isinstance(item, (SectionHeaderItem, TitleItem)) or not prov:
+            continue
+        page, text = prov[0].page_no, " ".join(item.text.split())
+        label = next((lab for lab, rx in _SCOPE_START if rx.match(text)), None)
+        if label is not None and (current is None or current[1] != label):
+            if current is not None:
+                scopes.append((current[0], page - 1, current[1]))
+            current = (page, label)
+        elif current is not None and _SCOPE_END.match(text):
+            scopes.append((current[0], page - 1, current[1]))
+            current = None
+    if current is not None:
+        scopes.append((current[0], last_page, current[1]))
+    return [s for s in scopes if s[1] >= s[0]]
+
+
+def scoped_path(path: str, page: int | None, scopes: list[tuple[int, int, str]]) -> str:
+    """Prefix the section path with the statement part the page belongs to, unless the
+    path already says it ("Consolidated statement of income" stays as is)."""
+    if page is None:
+        return path
+    label = next((lab for first, last, lab in scopes if first <= page <= last), None)
+    if label is None:
+        return path
+    keyword = "parent company" if label == PARENT else "consolidated"
+    if keyword in path.lower():
+        return path
+    return SECTION_SEP.join(p for p in (label, path) if p)
+
+
 def iter_tables_with_headings(doc: "DoclingDocument") -> Iterator[tuple["TableItem", list[str]]]:
     """Yield every body table with the section headings in scope, in reading order.
 
@@ -415,6 +476,9 @@ def chunk_docling_document(doc: "DoclingDocument", info: ReportInfo, tok: Tokeni
     if n_nested:
         log.info("%s: %d date/period headings nested under their statement title",
                  info.report_id, n_nested)
+    scopes = statement_scopes(doc)
+    for first, last, label in scopes:
+        log.info("%s: pages %d-%d = %s", info.report_id, first, last, label)
 
     # 1) Text: HybridChunker on a table-free copy. Its window counts the headings plus
     #    the text; we reserve room for the "{Company} · Annual Report {year} · " prefix.
@@ -424,17 +488,17 @@ def chunk_docling_document(doc: "DoclingDocument", info: ReportInfo, tok: Tokeni
         body = ch.text.strip()
         if not body:
             continue
-        path = SECTION_SEP.join(ch.meta.headings or [])
         start, end = page_range(ch.meta.doc_items)
+        path = scoped_path(SECTION_SEP.join(ch.meta.headings or []), start, scopes)
         drafts.append(_Draft("text", path, context_header(info, path), body, start, end))
 
     # 2) Tables: one or more chunks each, from the original document.
     for table, headings in iter_tables_with_headings(doc):
-        path = SECTION_SEP.join(headings)
+        start, end = page_range([table])
+        path = scoped_path(SECTION_SEP.join(headings), start, scopes)
         header = context_header(info, path)
         bodies, was_split = table_bodies(table, doc, header, tok, max_tokens)
         result.n_split_tables += was_split
-        start, end = page_range([table])
         drafts.extend(_Draft("table", path, header, b, start, end) for b in bodies)
 
     # Rough reading order: by first page; on a page, text chunks before tables.

@@ -14,7 +14,7 @@ import nordicpulse.mcp_server.server as srv
 
 EXPECTED_TOOLS = {"list_reports", "list_kpis", "search_filings", "read_pages",
                   "normalize_kpi_value", "convert_currency", "list_ratios",
-                  "calculate_financial_ratio"}
+                  "calculate_financial_ratio", "compare_values"}
 
 
 def call(name: str, args: dict[str, Any]) -> Any:
@@ -94,6 +94,16 @@ def test_ratio_tool() -> None:
     with pytest.raises(ToolError, match="denominator revenue is zero"):
         call("calculate_financial_ratio", {"ratio": "ebit_margin",
                                            "values": {"ebit": 30, "revenue": 0}})
+
+
+def test_compare_tool() -> None:
+    out = call("compare_values", {"values": {"Vestas": 150.0, "Ørsted": 100.0},
+                                  "base": "Ørsted", "unit": "million EUR"})
+    rows = {r["label"]: r for r in out["comparisons"]}
+    assert rows["Vestas"]["percent_difference"] == pytest.approx(50)
+    assert rows["Vestas"]["rank"] == 1 and out["unit"] == "million EUR"
+    with pytest.raises(ToolError, match="at least two"):
+        call("compare_values", {"values": {"Vestas": 1.0}})
 
 
 def test_normalize_tool_without_fx() -> None:

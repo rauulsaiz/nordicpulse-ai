@@ -124,3 +124,16 @@ def test_ratios() -> None:
         calculate_ratio("ebit_margin", {"ebit": 1, "revenue": 0})
     with pytest.raises(RatioError):
         calculate_ratio("magic", {})
+
+
+def test_compare_values() -> None:
+    from nordicpulse.normalization.ratios import compare_values
+    rows = {r.label: r for r in compare_values({"A": 120, "B": 100}, base="B")}
+    assert rows["A"].difference == pytest.approx(20)
+    assert rows["A"].percent_difference == pytest.approx(20)
+    assert rows["A"].ratio_to_base == pytest.approx(1.2) and rows["A"].rank == 1
+    assert rows["B"].percent_difference == 0 and rows["B"].rank == 2
+    with pytest.raises(RatioError):
+        compare_values({"A": 1})
+    with pytest.raises(RatioError):
+        compare_values({"A": 1, "B": 2}, base="C")

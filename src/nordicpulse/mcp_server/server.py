@@ -13,6 +13,7 @@ Tools
     convert_currency          ECB-rate currency conversion
     list_ratios               available ratios and their formulas
     calculate_financial_ratio exact ratio from KPI values (no LLM arithmetic)
+    compare_values            difference, % difference and ratio between values
 
 LLM-based KPI extraction will be added as a tool once the extraction module exists.
 
@@ -39,6 +40,7 @@ from nordicpulse.ingestion.chunking import ReportInfo, report_infos
 from nordicpulse.normalization.currency import FxBasis, default_rates
 from nordicpulse.normalization.normalize import load_kpi_defs, normalize_kpi
 from nordicpulse.normalization.ratios import RATIOS, calculate_ratio
+from nordicpulse.normalization.ratios import compare_values as compare
 
 # stdout carries the MCP protocol: all logging must go to stderr.
 logging.basicConfig(stream=sys.stderr, level=logging.INFO,
@@ -52,10 +54,15 @@ MAX_K = 20
 INSTRUCTIONS = """\
 Tools over the annual reports of Novo Nordisk, Ørsted and Vestas (2024 and 2025).
 Workflow for a KPI question: search_filings (filter by company and year; chunk_type="table"
-for financial statement figures) -> if needed read_pages around the hit -> quote the value
-with its page -> normalize_kpi_value / convert_currency to compare companies ->
-calculate_financial_ratio for ratios. Always cite company, year and page. Never compute
-ratios or currency conversions yourself: use the tools."""
+for financial statement figures; the "financial key figures" table is a good source) ->
+if needed read_pages around the hit -> quote the value with its page ->
+normalize_kpi_value / convert_currency to compare companies -> calculate_financial_ratio
+for ratios, compare_values for differences between companies or years.
+Use group (consolidated) figures: each result's section says whether it belongs to the
+"Consolidated financial statements" or the "Parent company financial statements"; do not
+use parent-company, segment or joint-venture figures for group KPIs.
+Always cite company, year and page. Never compute ratios, differences, percentages or
+currency conversions yourself: use the tools."""
 
 READ_ONLY = ToolAnnotations(read_only_hint=True, destructive_hint=False,
                             idempotent_hint=True, open_world_hint=False)
@@ -258,6 +265,20 @@ def calculate_financial_ratio(ratio: str, values: dict[str, float],
     and scale (normalize them first); pass that currency for ratios whose unit depends on
     it (carbon_intensity, revenue_per_employee). See list_ratios for names and inputs."""
     return calculate_ratio(ratio, values, currency=currency).__dict__
+
+
+@server.tool(annotations=READ_ONLY)
+@user_errors
+def compare_values(values: dict[str, float], base: str | None = None,
+                   unit: str | None = None) -> dict[str, Any]:
+    """Compare two or more values that are in the SAME unit and currency (normalize or
+    convert them first), e.g. values={"Vestas": 18000.0, "Ørsted": 9500.0} (illustrative),
+    base="Ørsted". Returns, for each label, its rank (1 = largest), the difference from
+    the base value, the percentage difference and the ratio to the base. Use this instead
+    of computing differences or percentages yourself."""
+    rows = compare(values, base)
+    return {"unit": unit, "base": base or next(iter(values)),
+            "comparisons": [r.__dict__ for r in rows]}
 
 
 def main() -> None:

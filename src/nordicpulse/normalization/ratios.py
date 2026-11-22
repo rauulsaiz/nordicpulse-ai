@@ -65,6 +65,36 @@ class RatioResult:
     note: str = ""
 
 
+@dataclass(frozen=True)
+class Comparison:
+    label: str
+    value: float
+    rank: int                  # 1 = largest
+    difference: float          # value - base value
+    percent_difference: float | None  # (value - base) / |base| x 100; None if base is 0
+    ratio_to_base: float | None       # value / base; None if base is 0
+
+
+def compare_values(values: Mapping[str, float], base: str | None = None) -> list[Comparison]:
+    """Compare values (same unit!) against a base value, e.g. two companies' revenue.
+
+    ``base`` defaults to the first label. Example: {"Vestas": 120, "Ørsted": 100} with
+    base "Ørsted" gives Vestas +20 (+20 %, 1.2x).
+    """
+    if len(values) < 2:
+        raise RatioError("compare at least two values")
+    base = base or next(iter(values))
+    if base not in values:
+        raise RatioError(f"base {base!r} is not one of {list(values)}")
+    b = float(values[base])
+    order = sorted(values, key=lambda k: -float(values[k]))
+    return [Comparison(label=k, value=float(v), rank=order.index(k) + 1,
+                       difference=float(v) - b,
+                       percent_difference=None if b == 0 else (float(v) - b) / abs(b) * 100,
+                       ratio_to_base=None if b == 0 else float(v) / b)
+            for k, v in values.items()]
+
+
 def calculate_ratio(name: str, values: Mapping[str, float],
                     currency: str | None = None) -> RatioResult:
     """Compute a named ratio from normalized KPI values (a mapping KPI name -> value)."""

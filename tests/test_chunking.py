@@ -287,3 +287,33 @@ def test_period_heading_nested_under_statement_title() -> None:
     levels = [it.level for it, _ in fixed.iterate_items() if hasattr(it, "level")]
     assert levels == [1, 2]
     assert [it.level for it, _ in doc.iterate_items() if hasattr(it, "level")] == [1, 1]
+
+
+def test_statement_scopes_and_scoped_path() -> None:
+    from docling_core.types.doc import DocItemLabel, DoclingDocument, ProvenanceItem
+    from docling_core.types.doc.base import BoundingBox
+
+    from nordicpulse.ingestion.chunking import scoped_path, statement_scopes
+
+    doc = DoclingDocument(name="t")
+    for page in range(1, 11):
+        doc.add_page(page_no=page, size={"width": 100, "height": 100})
+
+    def prov(p):
+        return ProvenanceItem(page_no=p, bbox=BoundingBox(l=0, t=0, r=1, b=1), charspan=(0, 1))
+
+    doc.add_heading("Consolidated financial statements", level=1, prov=prov(3))
+    doc.add_heading("Income statement", level=1, prov=prov(4))
+    doc.add_heading("Parent company financial statements", level=1, prov=prov(7))
+    doc.add_heading("Management's statement", level=1, prov=prov(9))
+    doc.add_text(label=DocItemLabel.TEXT, text="end", prov=prov(10))
+    scopes = statement_scopes(doc)
+    assert scopes == [(3, 6, "Consolidated financial statements"),
+                      (7, 8, "Parent company financial statements")]
+    assert scoped_path("Income statement", 4, scopes) == (
+        "Consolidated financial statements > Income statement")
+    assert scoped_path("Income statement", 8, scopes) == (
+        "Parent company financial statements > Income statement")
+    assert scoped_path("Consolidated statement of income", 4, scopes) == (
+        "Consolidated statement of income")  # already says it
+    assert scoped_path("Outlook", 2, scopes) == "Outlook"  # outside both parts
