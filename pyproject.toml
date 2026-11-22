@@ -15,11 +15,13 @@ dependencies = [
     "pydantic>=2",
     # Chunking: DoclingDocument + HybridChunker without the full docling/torch stack.
     "docling-core[chunking]",
-    "transformers",  # only the tokenizer of the embedding model (no torch needed)
+    "transformers",  # tokenizer of the embedding model
+    # Retrieval: embeddings (pulls in torch; the CPU build is enough), FAISS, BM25.
+    "sentence-transformers",
+    "faiss-cpu",
+    "rank-bm25",
+    "numpy",
     # TODO: uncomment when implementing
-    # "faiss-cpu",
-    # "rank-bm25",
-    # "numpy",
     # "openai",
     # "anthropic",
     # "mcp",
