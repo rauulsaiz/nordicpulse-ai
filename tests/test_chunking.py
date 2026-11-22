@@ -260,3 +260,30 @@ def test_spanning_body_row_is_deduplicated() -> None:
     from nordicpulse.ingestion.chunking import _dedupe_spanning_row
     assert _dedupe_spanning_row(["Equity", "Equity", "Equity"]) == ["Equity", "", ""]
     assert _dedupe_spanning_row(["Revenue", "10", "10"]) == ["Revenue", "10", "10"]
+
+
+@pytest.mark.parametrize("text, expected", [
+    ("1 January - 31 December", True), ("1 January – 31 December 2025", True),
+    ("At 31 December", True), ("As at 31 December 2025", True),
+    ("For the year ended 31 December", True), ("31 Dec. 2025", True),
+    ("Income statement", False), ("Outlook 2026", False), ("Revenue 2025", False),
+])
+def test_is_period_heading(text: str, expected: bool) -> None:
+    from nordicpulse.ingestion.chunking import is_period_heading
+    assert is_period_heading(text) is expected
+
+
+def test_period_heading_nested_under_statement_title() -> None:
+    from docling_core.types.doc import DocItemLabel, DoclingDocument
+
+    from nordicpulse.ingestion.chunking import iter_tables_with_headings, nest_period_headings
+
+    doc = DoclingDocument(name="t")
+    doc.add_heading("Income statement", level=1)
+    doc.add_heading("1 January - 31 December", level=1)
+    doc.add_text(label=DocItemLabel.TEXT, text="Body")
+    fixed, n = nest_period_headings(doc)
+    assert n == 1
+    levels = [it.level for it, _ in fixed.iterate_items() if hasattr(it, "level")]
+    assert levels == [1, 2]
+    assert [it.level for it, _ in doc.iterate_items() if hasattr(it, "level")] == [1, 1]

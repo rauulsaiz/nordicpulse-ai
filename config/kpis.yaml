@@ -15,46 +15,55 @@
 #                  average  -> flows over the year (income statement, cash flow)
 #                  year_end -> stocks at 31 December (balance sheet)
 #   description  what to extract; guides the LLM extractor and the human ground truth
+#   queries      search queries used to retrieve context for extraction, written with the
+#                words reports use (statement names, "financial key figures" tables)
 
 kpis:
   # ------------------------------------------------------------------ financial
   - name: revenue
+    queries: ["Revenue consolidated income statement", "Financial key figures revenue net sales"]
     label: Revenue
     category: financial
     dimension: money
     fx_basis: average
     description: Total revenue / net sales for the financial year (income statement).
   - name: ebit
+    queries: ["Operating profit EBIT consolidated income statement", "Financial key figures operating profit EBIT"]
     label: Operating profit (EBIT)
     category: financial
     dimension: money
     fx_basis: average
     description: Operating profit (EBIT) as reported in the income statement.
   - name: net_profit
+    queries: ["Profit for the year consolidated income statement", "Financial key figures net profit for the year"]
     label: Net profit
     category: financial
     dimension: money
     fx_basis: average
     description: Net profit / profit for the year (after tax), total for the group.
   - name: operating_cash_flow
+    queries: ["Cash flow from operating activities consolidated cash flow statement", "Financial key figures cash flow from operating activities"]
     label: Cash flow from operating activities
     category: financial
     dimension: money
     fx_basis: average
     description: Net cash flow from operating activities (cash flow statement).
   - name: total_assets
+    queries: ["Total assets consolidated balance sheet", "Financial key figures total assets"]
     label: Total assets
     category: financial
     dimension: money
     fx_basis: year_end
     description: Total assets at the end of the financial year (balance sheet).
   - name: total_equity
+    queries: ["Total equity consolidated balance sheet", "Financial key figures total equity"]
     label: Total equity
     category: financial
     dimension: money
     fx_basis: year_end
     description: Total equity at the end of the financial year, including non-controlling interests.
   - name: employees
+    queries: ["Number of employees at year end headcount", "Number of full-time employees FTE"]
     label: Employees
     category: social
     dimension: count
@@ -62,26 +71,31 @@ kpis:
 
   # ------------------------------------------------------------------ environmental
   - name: scope1_emissions
+    queries: ["Scope 1 GHG emissions tonnes CO2e"]
     label: Scope 1 GHG emissions
     category: environmental
     dimension: emissions
     description: Direct (Scope 1) greenhouse-gas emissions for the year.
   - name: scope2_emissions_market
+    queries: ["Scope 2 market-based GHG emissions tonnes CO2e"]
     label: Scope 2 GHG emissions (market-based)
     category: environmental
     dimension: emissions
     description: Indirect Scope 2 emissions from purchased energy, market-based method.
   - name: scope3_emissions
+    queries: ["Total Scope 3 GHG emissions tonnes CO2e"]
     label: Scope 3 GHG emissions
     category: environmental
     dimension: emissions
     description: Total Scope 3 (value chain) greenhouse-gas emissions for the year.
   - name: energy_consumption
+    queries: ["Total energy consumption MWh GJ"]
     label: Total energy consumption
     category: environmental
     dimension: energy
     description: Total energy consumption of own operations for the year.
   - name: renewable_energy_share
+    queries: ["Share of renewable energy in total energy consumption %"]
     label: Share of renewable energy
     category: environmental
     dimension: percent
@@ -89,11 +103,13 @@ kpis:
 
   # ------------------------------------------------------------------ social
   - name: women_in_management
+    queries: ["Women in management gender diversity %"]
     label: Women in management
     category: social
     dimension: percent
     description: Share of women in management / leadership positions (as defined by the company).
   - name: lost_time_injury_rate
+    queries: ["Lost time injury frequency rate per million hours worked"]
     label: Lost-time injury rate
     category: social
     dimension: rate

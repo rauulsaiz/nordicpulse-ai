@@ -44,8 +44,10 @@ log = logging.getLogger("nordicpulse.extraction")
 
 DEFAULT_MODEL = "claude-haiku-5-5"
 EXTRACTIONS_DIR: Path = PROCESSED_DIR / "extractions"
-K_GENERAL = 6
-K_TABLES = 4
+K_PER_QUERY = 3
+K_GENERAL = 5
+K_TABLES = 3
+MAX_CONTEXT_CHUNKS = 12
 MAX_TOKENS = 8000  # room for adaptive thinking + the short JSON answer
 
 # USD per million tokens (input, output), Claude API list prices, November 2026.
@@ -127,14 +129,20 @@ def build_query(kd: KpiDef) -> str:
 
 
 def retrieve_context(search: SearchFn, kd: KpiDef, info: ReportInfo) -> list[Any]:
-    """General hybrid hits followed by table hits, without duplicates."""
-    query = build_query(kd)
+    """Context for one KPI, without duplicates, at most MAX_CONTEXT_CHUNKS:
+
+    1. the KPI's own queries from kpis.yaml (report wording: "consolidated balance sheet",
+       "financial key figures"), tables only, K_PER_QUERY each;
+    2. the label + description query: general hybrid hits and table hits.
+    """
+    plan: list[tuple[str, str | None, int]] = [(q, "table", K_PER_QUERY) for q in kd.queries]
+    plan += [(build_query(kd), None, K_GENERAL), (build_query(kd), "table", K_TABLES)]
     chunks: list[Any] = []
     seen: set[str] = set()
-    for chunk_type, k in ((None, K_GENERAL), ("table", K_TABLES)):
+    for query, chunk_type, k in plan:
         for c in search(query, k=k, company_id=info.company_id, year=info.year,
                         chunk_type=chunk_type):
-            if c.chunk_id not in seen:
+            if c.chunk_id not in seen and len(chunks) < MAX_CONTEXT_CHUNKS:
                 seen.add(c.chunk_id)
                 chunks.append(c)
     return chunks

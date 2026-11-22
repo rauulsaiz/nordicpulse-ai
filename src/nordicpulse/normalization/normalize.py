@@ -36,6 +36,7 @@ class KpiDef:
     dimension: Dimension
     description: str
     fx_basis: FxBasis | None = None
+    queries: tuple[str, ...] = ()  # retrieval queries for extraction
 
 
 @lru_cache(maxsize=4)
@@ -47,7 +48,8 @@ def load_kpi_defs(path: Path | None = None) -> dict[str, KpiDef]:
     for item in data["kpis"]:
         kd = KpiDef(name=item["name"], label=item["label"], category=item["category"],
                     dimension=item["dimension"], description=item["description"].strip(),
-                    fx_basis=item.get("fx_basis"))
+                    fx_basis=item.get("fx_basis"),
+                    queries=tuple(item.get("queries") or ()))
         if kd.dimension not in DIMENSIONS:
             raise ValueError(f"{kd.name}: unknown dimension {kd.dimension!r}")
         if kd.dimension == "money" and kd.fx_basis not in ("average", "year_end"):

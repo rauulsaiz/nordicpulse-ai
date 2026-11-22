@@ -77,7 +77,8 @@ def test_numbers_in() -> None:
 def test_prompt_contains_task_and_excerpts(info) -> None:
     kd = load_kpi_defs()["revenue"]
     chunks = ex.retrieve_context(fake_search, kd, info)
-    assert [c.chunk_id for c in chunks] == [CHUNKS[0].chunk_id, CHUNKS[1].chunk_id]  # no dupes
+    # KPI-specific table queries come first, then the general query; no duplicates.
+    assert [c.chunk_id for c in chunks] == [CHUNKS[1].chunk_id, CHUNKS[0].chunk_id]
     prompt = ex.build_user_prompt(kd, info, chunks)
     assert "Financial year: 2025" in prompt and "KPI: revenue (Revenue)" in prompt
     assert '<excerpt id="docling:orsted_2025:00002" pages="88" type="table">' in prompt

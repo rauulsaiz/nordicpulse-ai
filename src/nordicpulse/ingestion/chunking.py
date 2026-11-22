@@ -30,6 +30,7 @@ import argparse
 import csv
 import json
 import logging
+import re
 import statistics
 import sys
 from dataclasses import dataclass, field
@@ -214,6 +215,44 @@ def page_range(items: Iterable[Any]) -> tuple[int | None, int | None]:
     return (min(pages), max(pages)) if pages else (None, None)
 
 
+# Headings that only state a date or period, e.g. "1 January - 31 December",
+# "At 31 December 2025", "For the year ended 31 December". Docling often gives them the
+# same level as the statement title above ("Income statement"), which would replace that
+# title in the section path.
+_MONTH = (r"(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?"
+          r"|sep(?:tember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)")
+_DATE = rf"\d{{1,2}}\.?\s+{_MONTH}\.?(?:\s+\d{{4}})?"
+_PERIOD_HEADING_RE = re.compile(
+    rf"^(?:(?:as\s+)?at\s+|for\s+the\s+(?:financial\s+)?year\s+ended\s+|year\s+ended\s+)?"
+    rf"{_DATE}(?:\s*[-–—]\s*{_DATE})?$", re.IGNORECASE)
+
+
+def is_period_heading(text: str) -> bool:
+    return bool(_PERIOD_HEADING_RE.match(" ".join(text.split())))
+
+
+def nest_period_headings(doc: "DoclingDocument") -> tuple["DoclingDocument", int]:
+    """Copy of doc where each date/period heading becomes a sub-heading (one level
+    deeper) of the last real heading, so "Income statement" stays in the section path:
+    "Income statement > 1 January - 31 December". Returns (copy, number changed)."""
+    from docling_core.types.doc import SectionHeaderItem, TitleItem
+
+    doc = doc.model_copy(deep=True)
+    last_level: int | None = None
+    changed = 0
+    for item, _ in doc.iterate_items():
+        if isinstance(item, TitleItem):
+            last_level = 0
+        elif isinstance(item, SectionHeaderItem):
+            if is_period_heading(item.text):
+                if last_level is not None and item.level <= last_level:
+                    item.level = last_level + 1
+                    changed += 1
+            else:
+                last_level = item.level
+    return doc, changed
+
+
 def iter_tables_with_headings(doc: "DoclingDocument") -> Iterator[tuple["TableItem", list[str]]]:
     """Yield every body table with the section headings in scope, in reading order.
 
@@ -372,6 +411,10 @@ def chunk_docling_document(doc: "DoclingDocument", info: ReportInfo, tok: Tokeni
 
     result = ChunkingResult()
     drafts: list[_Draft] = []
+    doc, n_nested = nest_period_headings(doc)
+    if n_nested:
+        log.info("%s: %d date/period headings nested under their statement title",
+                 info.report_id, n_nested)
 
     # 1) Text: HybridChunker on a table-free copy. Its window counts the headings plus
     #    the text; we reserve room for the "{Company} · Annual Report {year} · " prefix.
