@@ -115,8 +115,10 @@ def test_retriever_rejects_unknown_method(retriever: Retriever) -> None:
 
 def test_build_load_and_stale_detection(chunks: list[Chunk], tmp_path: Path) -> None:
     enc = FakeEncoder()
-    build_index(chunks, tmp_path, enc, source="docling")
-    dense, meta = load_index(chunks, tmp_path)
+    out = tmp_path / "Raúl Ørsted"  # non-ASCII path: faiss.write_index fails on Windows
+    build_index(chunks, out, enc, source="docling")
+    dense, meta = load_index(chunks, out)
+    tmp_path = out
     assert len(dense) == len(chunks) and meta["embedding_model"] == "fake-bow"
     changed = [chunks[0].model_copy(update={"text": "different"}), *chunks[1:]]
     with pytest.raises(StaleIndexError):

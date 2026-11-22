@@ -78,19 +78,23 @@ class DenseIndex:
     def dim(self) -> int:
         return int(self.index.d)
 
+    # faiss.write_index / read_index open the file from C++, which fails on Windows for
+    # paths with non-ASCII characters (e.g. "Raúl"). Serialize to bytes and let Python
+    # do the file I/O instead.
     def save(self, path: Path) -> None:
         import faiss
 
         path.parent.mkdir(parents=True, exist_ok=True)
         tmp = path.with_name(path.name + ".tmp")
-        faiss.write_index(self.index, str(tmp))
+        tmp.write_bytes(faiss.serialize_index(self.index).tobytes())
         tmp.replace(path)
 
     @classmethod
     def load(cls, path: Path) -> "DenseIndex":
         import faiss
 
-        return cls(faiss.read_index(str(path)))
+        data = np.frombuffer(path.read_bytes(), dtype=np.uint8)
+        return cls(faiss.deserialize_index(data))
 
     def search(self, query_vec: np.ndarray, k: int,
                allowed: Sequence[int] | None = None) -> list[tuple[int, float]]:
