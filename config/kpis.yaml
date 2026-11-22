@@ -1,0 +1,100 @@
+# KPI catalogue: the KPIs the project extracts, compares and evaluates.
+#
+# Fields
+#   name         identifier used everywhere (extraction, normalization, MCP tools, evaluation)
+#   label        human-readable name
+#   category     financial | environmental | social
+#   dimension    how values are normalized (see nordicpulse.normalization.units):
+#                  money      -> millions of the target currency
+#                  emissions  -> tonnes CO2e
+#                  energy     -> MWh
+#                  percent    -> %
+#                  count      -> plain number
+#                  rate       -> kept as reported (e.g. injuries per million hours)
+#   fx_basis     money only: which exchange rate converts it to another currency
+#                  average  -> flows over the year (income statement, cash flow)
+#                  year_end -> stocks at 31 December (balance sheet)
+#   description  what to extract; guides the LLM extractor and the human ground truth
+
+kpis:
+  # ------------------------------------------------------------------ financial
+  - name: revenue
+    label: Revenue
+    category: financial
+    dimension: money
+    fx_basis: average
+    description: Total revenue / net sales for the financial year (income statement).
+  - name: ebit
+    label: Operating profit (EBIT)
+    category: financial
+    dimension: money
+    fx_basis: average
+    description: Operating profit (EBIT) as reported in the income statement.
+  - name: net_profit
+    label: Net profit
+    category: financial
+    dimension: money
+    fx_basis: average
+    description: Net profit / profit for the year (after tax), total for the group.
+  - name: operating_cash_flow
+    label: Cash flow from operating activities
+    category: financial
+    dimension: money
+    fx_basis: average
+    description: Net cash flow from operating activities (cash flow statement).
+  - name: total_assets
+    label: Total assets
+    category: financial
+    dimension: money
+    fx_basis: year_end
+    description: Total assets at the end of the financial year (balance sheet).
+  - name: total_equity
+    label: Total equity
+    category: financial
+    dimension: money
+    fx_basis: year_end
+    description: Total equity at the end of the financial year, including non-controlling interests.
+  - name: employees
+    label: Employees
+    category: social
+    dimension: count
+    description: Number of employees (headcount or FTE) at year end; record which one in the definition.
+
+  # ------------------------------------------------------------------ environmental
+  - name: scope1_emissions
+    label: Scope 1 GHG emissions
+    category: environmental
+    dimension: emissions
+    description: Direct (Scope 1) greenhouse-gas emissions for the year.
+  - name: scope2_emissions_market
+    label: Scope 2 GHG emissions (market-based)
+    category: environmental
+    dimension: emissions
+    description: Indirect Scope 2 emissions from purchased energy, market-based method.
+  - name: scope3_emissions
+    label: Scope 3 GHG emissions
+    category: environmental
+    dimension: emissions
+    description: Total Scope 3 (value chain) greenhouse-gas emissions for the year.
+  - name: energy_consumption
+    label: Total energy consumption
+    category: environmental
+    dimension: energy
+    description: Total energy consumption of own operations for the year.
+  - name: renewable_energy_share
+    label: Share of renewable energy
+    category: environmental
+    dimension: percent
+    description: Share of renewable energy (or renewable electricity) in own consumption; record which one.
+
+  # ------------------------------------------------------------------ social
+  - name: women_in_management
+    label: Women in management
+    category: social
+    dimension: percent
+    description: Share of women in management / leadership positions (as defined by the company).
+  - name: lost_time_injury_rate
+    label: Lost-time injury rate
+    category: social
+    dimension: rate
+    description: Lost-time injury frequency (rate), usually per million hours worked; record the basis.

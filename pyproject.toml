@@ -21,10 +21,10 @@ dependencies = [
     "faiss-cpu",
     "rank-bm25",
     "numpy",
+    # MCP server (mcp 2.x API: mcp.server.mcpserver.MCPServer)
+    "mcp>=2",
     # TODO: uncomment when implementing
-    # "openai",
     # "anthropic",
-    # "mcp",
     # "python-dotenv",
 ]
 
