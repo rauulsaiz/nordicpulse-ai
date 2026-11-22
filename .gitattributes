@@ -1,3 +1,5 @@
 # Shell/LSF scripts run on Linux: keep LF line endings even when edited on Windows.
 *.sh  text eol=lf
 *.lsf text eol=lf
+# Search index: binary, never touch line endings.
+*.faiss binary

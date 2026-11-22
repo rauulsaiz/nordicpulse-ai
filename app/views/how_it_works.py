@@ -4,7 +4,7 @@ import pandas as pd
 import streamlit as st
 
 from nordicpulse.app.charts import chunks_per_report_chart
-from nordicpulse.app.ui import stats, theme_mode
+from nordicpulse.app.ui import eval_results, stats, theme_mode
 
 s = stats()
 st.title("⚙️ How it works")
@@ -48,6 +48,44 @@ st.dataframe(pd.DataFrame([
     ("calculate_financial_ratio", "EBIT margin, equity ratio, carbon intensity, ..."),
     ("compare_values", "Differences and percentages between companies"),
 ], columns=["Tool", "What it does"]), hide_index=True, width="stretch")
+
+st.subheader("Evaluation")
+results = eval_results()
+if not results:
+    st.info("Evaluation results will appear here once the hand-labelled ground truth is "
+            "filled in and `python eval/run_eval.py all` has been run.")
+if "retrieval" in results:
+    r = results["retrieval"].copy()
+    st.markdown("**Does the search find the right passage?** A passage counts as correct "
+                "if it is on the labelled page and contains the labelled number.")
+    r["configuration"] = r["source"].str.replace("pymupdf_baseline", "PyMuPDF") \
+        .str.replace("docling", "Docling") + " · " + r["method"]
+    st.dataframe(r[["configuration", "n", "hit@1", "hit@3", "hit@10", "mrr@10"]],
+                 hide_index=True, width="stretch", column_config={
+                     "configuration": "Chunks · search method", "n": "Questions",
+                     **{c: st.column_config.ProgressColumn(c.replace("hit@", "Found in top "),
+                                                           min_value=0, max_value=1,
+                                                           format="percent")
+                        for c in ("hit@1", "hit@3", "hit@10")},
+                     "mrr@10": st.column_config.NumberColumn("MRR@10", format="%.2f")})
+if "extraction" in results:
+    e = results["extraction"].copy()
+    e["system"] = e["system"].str.replace("__fullpdf", " · whole PDF", regex=False) \
+        .where(e["system"].str.contains("__fullpdf"), e["system"] + " · RAG (this app)")
+    st.markdown("**Are the extracted values right?** Correct = within 1 % of the "
+                "hand-labelled value. The *whole PDF* rows answer the question "
+                "\"why not just give the PDF to the model?\".")
+    st.dataframe(e[["system", "n_gt", "accuracy", "precision", "page_accuracy",
+                    "verified_precision", "cost_usd"]], hide_index=True, width="stretch",
+                 column_config={
+                     "system": "System", "n_gt": "KPIs labelled",
+                     **{c: st.column_config.ProgressColumn(label, min_value=0, max_value=1,
+                                                           format="percent")
+                        for c, label in (("accuracy", "Accuracy"),
+                                         ("precision", "Precision (when answered)"),
+                                         ("page_accuracy", "Right page"),
+                                         ("verified_precision", "Precision of 'verified'"))},
+                     "cost_usd": st.column_config.NumberColumn("Cost (USD)", format="$%.3f")})
 
 st.subheader("Problems found and fixed")
 with st.expander("Parent company vs. group figures"):

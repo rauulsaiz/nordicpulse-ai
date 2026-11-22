@@ -57,6 +57,22 @@ PRICES: dict[str, tuple[float, float]] = {
     "claude-sonnet-5-5": (2.00, 10.00),
     "claude-opus-5-5": (4.00, 20.00),
 }
+# Haiku 5.5 bills prompts above 100K tokens at a higher rate (input, output per 1M).
+LONG_PROMPT_PRICES: dict[str, tuple[int, float, float]] = {
+    "claude-haiku-5-5": (100_000, 0.50, 2.50),
+}
+
+
+def cost_usd(model: str, input_tokens: int, output_tokens: int,
+             prompt_tokens_per_call: int | None = None) -> float | None:
+    """List-price cost; ``prompt_tokens_per_call`` selects the long-prompt tier if any."""
+    if model not in PRICES:
+        return None
+    p_in, p_out = PRICES[model]
+    tier = LONG_PROMPT_PRICES.get(model)
+    if tier and prompt_tokens_per_call is not None and prompt_tokens_per_call > tier[0]:
+        p_in, p_out = tier[1], tier[2]
+    return (input_tokens * p_in + output_tokens * p_out) / 1e6
 
 SYSTEM_PROMPT = """\
 You extract one KPI at a time from excerpts of a company's annual report.
@@ -89,11 +105,12 @@ class SearchFn(Protocol):
                  chunk_type: str | None) -> list[Any]: ...
 
 
-def retriever_search() -> SearchFn:
-    """Search function backed by the hybrid retriever over the Docling chunks."""
-    from nordicpulse.retrieval.hybrid import Retriever
+def retriever_search(retriever: Any = None) -> SearchFn:
+    """Search function backed by the hybrid retriever (default: the Docling chunks)."""
+    if retriever is None:
+        from nordicpulse.retrieval.hybrid import Retriever
 
-    retriever = Retriever.load("docling")
+        retriever = Retriever.load("docling")
 
     def search(query: str, k: int, company_id: str, year: int,
                chunk_type: str | None) -> list[Any]:
@@ -226,10 +243,8 @@ class RunStats:
     errors: list[str] = field(default_factory=list)
 
     def cost_usd(self, model: str) -> float | None:
-        if model not in PRICES:
-            return None
-        p_in, p_out = PRICES[model]
-        return (self.input_tokens * p_in + self.output_tokens * p_out) / 1e6
+        per_call = self.input_tokens // self.calls if self.calls else None
+        return cost_usd(model, self.input_tokens, self.output_tokens, per_call)
 
 
 def _reporting_currency(company_id: str) -> str | None:

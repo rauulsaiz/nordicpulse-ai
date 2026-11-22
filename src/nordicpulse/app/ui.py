@@ -5,8 +5,8 @@ from __future__ import annotations
 import pandas as pd
 import streamlit as st
 
-from nordicpulse.app.data import (COMPANY_COLORS, load_extractions, overview_stats,
-                                  render_pdf_page)
+from nordicpulse.app.data import (COMPANY_COLORS, load_eval_results, load_extractions,
+                                  overview_stats, render_pdf_page)
 
 # Page files, relative to app/streamlit_app.py (used by st.page_link).
 PAGE_OVERVIEW = "views/overview.py"
@@ -53,6 +53,11 @@ def extractions() -> pd.DataFrame:
     return load_extractions()
 
 
+@st.cache_data(ttl=60)
+def eval_results() -> dict[str, pd.DataFrame]:
+    return load_eval_results()
+
+
 def md_safe(text: str) -> str:
     """Escape '$' so Streamlit does not render amounts as LaTeX."""
     return text.replace("$", "\\$")
@@ -65,9 +70,10 @@ def company_dot(company_id: str) -> str:
 
 def show_pdf_page(report_id: str, page: int, terms: tuple[str, ...], caption: str) -> None:
     try:
-        png, n = page_image(report_id, page, terms)
+        with st.spinner("Fetching the report PDF ..."):
+            png, n = page_image(report_id, page, terms)
     except FileNotFoundError:
-        st.info("The original PDF is not available in this deployment.")
+        st.info("The original PDF could not be loaded right now.")
         return
     st.image(png, caption=f"{caption} · {n} highlight(s)" if terms else caption,
              width="stretch")

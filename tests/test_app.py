@@ -55,3 +55,15 @@ def test_helpers(tmp_path: Path) -> None:
     assert highlight_terms("What were the Scope 1 emissions of Ørsted?") == [
         "Scope", "emissions", "Ørsted"]
     assert load_extractions(tmp_path).empty
+
+
+def test_load_eval_results(tmp_path: Path) -> None:
+    import pandas as pd
+
+    from nordicpulse.app.data import load_eval_results
+
+    assert load_eval_results(tmp_path) == {}
+    pd.DataFrame([{"source": "docling", "method": "hybrid", "hit@1": 0.5}]).to_csv(
+        tmp_path / "retrieval_summary.csv", index=False)
+    res = load_eval_results(tmp_path)
+    assert list(res) == ["retrieval"] and res["retrieval"]["hit@1"].iloc[0] == 0.5

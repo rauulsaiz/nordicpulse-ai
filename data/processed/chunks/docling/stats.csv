@@ -1,0 +1,7 @@
+id,n_chunks,n_table_chunks,pct_table,tokens_min,tokens_mean,tokens_max,n_split_tables,n_chunks_without_page
+novo_nordisk_2024,816,293,35.9,12,216.6,512,33,0
+novo_nordisk_2025,790,213,27.0,15,193.0,512,25,0
+orsted_2024,1537,250,16.3,13,149.9,511,50,0
+orsted_2025,1429,228,16.0,14,145.4,512,41,0
+vestas_2024,1260,291,23.1,13,175.5,512,28,0
+vestas_2025,1144,210,18.4,13,149.5,512,22,0

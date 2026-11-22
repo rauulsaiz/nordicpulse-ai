@@ -98,7 +98,7 @@ def overview_stats(processed: Path | None = None, indexes: Path | None = None) -
 EXTRACTION_COLUMNS = ["model", "report_id", "company_id", "company", "year", "kpi", "label",
                       "category", "found", "verified", "value", "unit", "reported_value",
                       "reported_unit", "page", "confidence", "quote", "definition",
-                      "notes", "error", "fx_rate"]
+                      "notes", "error", "fx_rate", "input_tokens", "output_tokens"]
 
 
 def load_extractions(root: Path | None = None) -> pd.DataFrame:
@@ -122,8 +122,21 @@ def load_extractions(root: Path | None = None) -> pd.DataFrame:
                 "page": v.source_page_start, "confidence": a.confidence if a else None,
                 "quote": a.source_quote if a else None,
                 "definition": a.definition_as_reported if a else None,
-                "notes": a.notes if a else None, "error": v.error, "fx_rate": v.fx_rate})
+                "notes": a.notes if a else None, "error": v.error, "fx_rate": v.fx_rate,
+                "input_tokens": v.input_tokens, "output_tokens": v.output_tokens})
     return pd.DataFrame(rows, columns=EXTRACTION_COLUMNS)
+
+
+# ------------------------------------------------------------------ evaluation results
+
+
+def load_eval_results(results_dir: Path | None = None) -> dict[str, pd.DataFrame]:
+    """eval/results/*_summary.csv written by eval/run_eval.py (missing files skipped)."""
+    from nordicpulse.config import PROJECT_ROOT
+
+    d = results_dir or PROJECT_ROOT / "eval" / "results"
+    return {name: pd.read_csv(d / f"{name}_summary.csv")
+            for name in ("retrieval", "extraction") if (d / f"{name}_summary.csv").exists()}
 
 
 # ------------------------------------------------------------------ search results
@@ -156,18 +169,37 @@ def pdf_path(report_id: str, raw: Path | None = None) -> Path:
     return (raw or RAW_DIR) / f"{report_id}.pdf"
 
 
+def ensure_pdf(report_id: str, raw: Path | None = None) -> Path:
+    """Local path of the report PDF, downloading it from the official URL in
+    companies.yaml if it is missing (the PDFs are not in the git repository, so a fresh
+    deployment fetches each one the first time a page of it is shown)."""
+    path = pdf_path(report_id, raw)
+    if path.exists():
+        return path
+    from nordicpulse.ingestion.download import download_report
+
+    info = report_infos().get(report_id)
+    company = next((c for c in load_companies() if info and c["id"] == info.company_id), None)
+    url = company and (company["reports"].get(info.year) or company["reports"].get(
+        str(info.year)))
+    if not url:
+        raise FileNotFoundError(path)
+    try:
+        return download_report(info.company_id, info.year, url, path.parent)
+    except Exception as exc:  # noqa: BLE001 - network / server problems
+        raise FileNotFoundError(f"{path} (download failed: {exc})") from exc
+
+
 def render_pdf_page(report_id: str, page: int, highlights: tuple[str, ...] = (),
                     dpi: int = 110, raw: Path | None = None) -> tuple[bytes, int]:
     """PNG of one PDF page (1-based) with the given phrases highlighted.
 
     Returns (png bytes, number of highlights drawn). Raises FileNotFoundError if the PDF
-    is not available (e.g. on a deployment without the raw reports).
+    is neither available locally nor downloadable.
     """
     import pymupdf
 
-    path = pdf_path(report_id, raw)
-    if not path.exists():
-        raise FileNotFoundError(path)
+    path = ensure_pdf(report_id, raw)
     with pymupdf.open(path) as doc:
         if doc.needs_pass:
             doc.authenticate("")  # owner-password-only PDFs (e.g. Vestas) open with ""
