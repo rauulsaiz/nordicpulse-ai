@@ -23,6 +23,7 @@ from typing import Literal, Sequence
 from nordicpulse.ingestion.models import Chunk, ChunkSource, ChunkType
 from nordicpulse.retrieval.dense import DenseIndex, Embedder, Encoder
 from nordicpulse.retrieval.index import index_dir, load_index, load_source_chunks
+from nordicpulse.retrieval.rerank import Reranker, apply_prior
 from nordicpulse.retrieval.sparse import BM25Index
 
 Method = Literal["hybrid", "dense", "bm25"]
@@ -31,6 +32,17 @@ RRF_K = 60
 # How many results of each method enter the fusion. Larger than the final k, so a chunk
 # ranked moderately by both methods can still win.
 DEFAULT_CANDIDATES = 50
+RERANK_TOP = 30  # candidates the cross-encoder reorders (cost grows linearly)
+
+# Search configurations, chosen with the retrieval evaluation (eval/run_eval.py retrieval,
+# 20 labelled KPI values; see README "Results"):
+# * DEFAULT_SEARCH (extractor and batch use): hybrid + row chunks + section prior,
+#   ~0.1 s per query on a laptop CPU.
+# * INTERACTIVE_SEARCH (MCP server, app): additionally reranks the top 30 with the small
+#   MiniLM cross-encoder: best first-hit rate among the CPU-friendly options (~3 s/query).
+#   The larger bge reranker scored slightly higher but takes ~20 s/query on CPU.
+DEFAULT_SEARCH: dict = {"method": "hybrid", "rerank": None, "section_prior": True}
+INTERACTIVE_SEARCH: dict = {"method": "hybrid", "rerank": "minilm", "section_prior": True}
 
 
 def reciprocal_rank_fusion(rankings: Sequence[Sequence[str]],
@@ -71,6 +83,7 @@ class Retriever:
         self.encoder = encoder
         self.bm25 = BM25Index([c.text for c in self.chunks])
         self.source = source
+        self._rerankers: dict[str, Reranker] = {}
 
     @classmethod
     def load(cls, source: ChunkSource = "docling", encoder: Encoder | None = None,
@@ -93,28 +106,49 @@ class Retriever:
         return sorted({c.year for c in self.chunks})
 
     def allowed_rows(self, company_id: str | None = None, year: int | None = None,
-                     chunk_type: ChunkType | None = None) -> list[int] | None:
-        """Rows matching the filters, or None when there is no filter."""
-        if company_id is None and year is None and chunk_type is None:
+                     chunk_type: ChunkType | None = None,
+                     include_rows: bool = True) -> list[int] | None:
+        """Rows matching the filters, or None when there is no filter.
+
+        ``chunk_type="table"`` also matches "row" chunks (single table rows), unless
+        ``include_rows`` is False, which drops row chunks entirely (ablation).
+        """
+        if company_id is None and year is None and chunk_type is None and include_rows:
             return None
+        types: set[str] | None = None
+        if chunk_type is not None:
+            types = {"table", "row"} if chunk_type == "table" else {chunk_type}
         return [i for i, c in enumerate(self.chunks)
                 if (company_id is None or c.company_id == company_id)
                 and (year is None or c.year == year)
-                and (chunk_type is None or c.chunk_type == chunk_type)]
+                and (types is None or c.chunk_type in types)
+                and (include_rows or c.chunk_type != "row")]
 
     # ------------------------------------------------------------------ search
+
+    def reranker(self, name: str) -> "Reranker":
+        if name not in self._rerankers:
+            self._rerankers[name] = Reranker(name)
+        return self._rerankers[name]
 
     def search(self, query: str, k: int = 10, method: Method = "hybrid",
                company_id: str | None = None, year: int | None = None,
                chunk_type: ChunkType | None = None,
-               candidates: int = DEFAULT_CANDIDATES) -> list[SearchResult]:
-        """Top-k chunks for the query, restricted by the optional filters."""
+               candidates: int = DEFAULT_CANDIDATES, include_rows: bool = True,
+               rerank: str | None = None, section_prior: bool = False,
+               rerank_top: int = RERANK_TOP) -> list[SearchResult]:
+        """Top-k chunks for the query, restricted by the optional filters.
+
+        ``rerank`` (a key of retrieval.rerank.RERANKERS) reorders the top ``rerank_top``
+        candidates with a cross-encoder; ``section_prior`` favours consolidated and
+        key-figure sections over parent-company / joint-venture ones.
+        """
         if method not in METHODS:
             raise ValueError(f"method must be one of {METHODS}, got {method!r}")
         if not query.strip() or k <= 0:
             return []
-        allowed = self.allowed_rows(company_id, year, chunk_type)
-        n_cand = max(k, candidates)
+        allowed = self.allowed_rows(company_id, year, chunk_type, include_rows)
+        n_cand = max(k, candidates, rerank_top if rerank else 0)
 
         dense_hits = (self.dense.search(self.encoder.encode_query(query), n_cand, allowed)
                       if method in ("hybrid", "dense") else [])
@@ -131,6 +165,13 @@ class Retriever:
             fused = reciprocal_rank_fusion([[str(r) for r, _ in dense_hits],
                                             [str(r) for r, _ in bm25_hits]])
             scored = [(int(row), score) for row, score in fused]
+
+        if rerank:
+            top = [row for row, _ in scored[:rerank_top]]
+            s = self.reranker(rerank).scores(query, [self.chunks[r].text for r in top])
+            scored = sorted(zip(top, s.tolist()), key=lambda rs: -rs[1])
+        if section_prior:
+            scored = apply_prior([row for row, _ in scored], self.chunks)
 
         return [SearchResult(chunk=self.chunks[row], rank=rank, score=score, method=method,
                              dense_rank=dense_rank.get(row), bm25_rank=bm25_rank.get(row))

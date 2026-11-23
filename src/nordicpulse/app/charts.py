@@ -85,17 +85,21 @@ def kpi_bar_chart(df: pd.DataFrame, unit: str, mode: str = "light",
 
 def chunks_per_report_chart(per_report: pd.DataFrame, mode: str = "light",
                             height: int = 300) -> go.Figure:
-    """Horizontal bars: chunks per report, split into text and table chunks."""
+    """Horizontal stacked bars: chunks per report by type (text, table, table row)."""
     ink = INK[mode]
     df = per_report.copy()
+    if "row_chunks" not in df:
+        df["row_chunks"] = 0
     df["label"] = df["company"] + " " + df["year"].astype(str)
-    df["text_chunks"] = df["chunks"] - df["table_chunks"]
+    df["text_chunks"] = df["chunks"] - df["table_chunks"] - df["row_chunks"]
     df = df.iloc[::-1]  # first report on top
-    blue = COMPANY_COLORS[mode]["novo_nordisk"]
-    light_blue = "#86b6ef" if mode == "light" else "#1c5cab"
+    # One hue (blue), three ordered steps: identity here is "kind of passage", not company.
+    steps = (("#184f95", "#2a78d6", "#86b6ef") if mode == "light"
+             else ("#9ec5f4", "#3987e5", "#1c5cab"))
     fig = go.Figure()
-    for col, name, color in (("text_chunks", "Text chunks", blue),
-                             ("table_chunks", "Table chunks", light_blue)):
+    for col, name, color in (("text_chunks", "Text passages", steps[0]),
+                             ("table_chunks", "Whole tables", steps[1]),
+                             ("row_chunks", "Single table rows", steps[2])):
         fig.add_bar(y=df["label"], x=df[col], name=name, orientation="h",
                     marker=dict(color=color, line=dict(width=2, color="rgba(0,0,0,0)")),
                     hovertemplate="%{y}<br>" + name + ": %{x:,}<extra></extra>")

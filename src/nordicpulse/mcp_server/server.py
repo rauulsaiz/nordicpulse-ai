@@ -175,13 +175,17 @@ def search_filings(query: str, company: str | None = None, year: int | None = No
     Write the query in English, using the words a report would use (e.g. "Scope 1
     greenhouse gas emissions", "revenue net sales income statement"). Filter by company
     (id or name) and year whenever the question names them. Use chunk_type="table" for
-    figures from financial statements or ESG data tables. Each result has the company,
-    year, page range, section and the chunk text; cite the page when you use it.
+    figures from financial statements or ESG data tables; results of type "row" are single
+    table rows ("Revenue — 2025: 73,244 | 2024: 71,034 (DKKm)"). Each result has the
+    company, year, page range, section and the chunk text; cite the page when you use it.
     """
+    from nordicpulse.retrieval.hybrid import INTERACTIVE_SEARCH
+
     company_id = resolve_company(company) if company else None
     k = max(1, min(k, MAX_K))
-    results = get_retriever().search(query, k=k, method=method, company_id=company_id,
-                                     year=year, chunk_type=chunk_type)
+    results = get_retriever().search(query, k=k, company_id=company_id, year=year,
+                                     chunk_type=chunk_type,
+                                     **{**INTERACTIVE_SEARCH, "method": method})
     return [{"rank": r.rank, "score": round(r.score, 4), "chunk_id": r.chunk.chunk_id,
              "company": r.chunk.company, "year": r.chunk.year,
              "page_start": r.chunk.page_start, "page_end": r.chunk.page_end,

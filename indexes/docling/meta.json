@@ -2,10 +2,10 @@
  "source": "docling",
  "embedding_model": "BAAI/bge-small-en-v1.5",
  "dim": 384,
- "n_chunks": 6976,
+ "n_chunks": 16933,
  "n_reports": 6,
- "chunks_sha256": "df2e3d2b15af781909eec0c80167f5152c9c349dac6d378f841a8f2ec0cb60d6",
- "embedding_seconds": 527.8,
- "n_embedded": 1990,
- "built_at": "2026-11-22T19:30:32+00:00"
+ "chunks_sha256": "8ec3bf28f48899e68396534a39eb28a1042cc02eaddc25b60b4ca82b201fe987",
+ "embedding_seconds": 529.2,
+ "n_embedded": 9957,
+ "built_at": "2026-11-22T21:55:50+00:00"
 }

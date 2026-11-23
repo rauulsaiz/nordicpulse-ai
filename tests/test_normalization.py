@@ -49,6 +49,8 @@ def test_parse_money_unit_default_and_errors() -> None:
     (1.8, "million tCO2e", "emissions", 1.8e6, "tCO2e"),
     (250, "thousand tonnes CO2e", "emissions", 250e3, "tCO2e"),
     (3, "thousand MWh", "energy", 3000, "MWh"),
+    (120, "1,000 tCO2e", "emissions", 120e3, "tCO2e"),
+    (108, "1,000 t CO2e", "emissions", 108e3, "tCO2e"),
     (3.6, "GJ", "energy", 1.0, "MWh"),
     (2, "GWh", "energy", 2000, "MWh"),
     (45.5, "%", "percent", 45.5, "%"),

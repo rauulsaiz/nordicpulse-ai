@@ -125,3 +125,43 @@ def test_build_load_and_stale_detection(chunks: list[Chunk], tmp_path: Path) -> 
         load_index(changed, tmp_path)
     with pytest.raises(StaleIndexError):
         load_index(chunks[:-1], tmp_path)
+
+
+def test_section_prior_and_apply_prior() -> None:
+    from types import SimpleNamespace
+
+    from nordicpulse.retrieval.rerank import apply_prior, section_prior
+
+    assert section_prior("Consolidated financial statements > Income statement") == 1
+    assert section_prior("Financial and operational key figures") == 1
+    assert section_prior("Parent company financial statements > Income statement") == -1
+    assert section_prior("Consolidated financial statements > Summarised balance sheet") == -1
+    assert section_prior("Climate") == 0
+    chunks = [SimpleNamespace(section_path=s) for s in
+              ["Parent company financial statements", "Climate", "Financial key figures"]]
+    order = [row for row, _ in apply_prior([0, 1, 2], chunks)]
+    assert order == [2, 1, 0]  # near-ties reordered by the prior
+
+
+def test_rows_filter_and_rerank(chunks: list[Chunk]) -> None:
+    import numpy as np
+
+    rows = [*chunks, Chunk(chunk_id="docling:orsted_2025:00099", company_id="orsted",
+                           company="Orsted", year=2025, page_start=1, page_end=1,
+                           chunk_type="row", section_path="S",
+                           text="Revenue — 2025: 100 | 2024: 90 (DKKm)", n_tokens=10,
+                           source="docling")]
+    enc = FakeEncoder()
+    r = Retriever(rows, DenseIndex.from_embeddings(enc.encode_passages(
+        [c.text for c in rows])), enc)
+    types = {r.chunks[i].chunk_type for i in r.allowed_rows(chunk_type="table")}
+    assert types == {"table", "row"}  # "table" includes single-row chunks
+    assert all(r.chunks[i].chunk_type != "row" for i in r.allowed_rows(include_rows=False))
+
+    class FakeReranker:  # prefers chunks mentioning "sales"
+        def scores(self, query, texts):
+            return np.array([float("sales" in t) for t in texts])
+
+    r._rerankers["fake"] = FakeReranker()
+    top = r.search("revenue", k=3, rerank="fake", company_id="orsted")
+    assert top[0].chunk.chunk_id == "docling:orsted_2025:00001"  # the one with "sales"

@@ -10,7 +10,9 @@ from typing import Literal
 
 from pydantic import BaseModel, Field, model_validator
 
-ChunkType = Literal["text", "table"]
+# "row": one table row as a short labelled statement ("Revenue: 2025: 73,244; 2024: 71,034"),
+# indexed in addition to the whole table so a single figure is easy to find.
+ChunkType = Literal["text", "table", "row"]
 ChunkSource = Literal["docling", "pymupdf_baseline"]
 
 

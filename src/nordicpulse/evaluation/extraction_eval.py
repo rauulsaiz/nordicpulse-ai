@@ -54,8 +54,8 @@ def evaluate_extractions(gt_rows: Sequence[GroundTruth], extracted: pd.DataFrame
                 "verified": bool(row is not None and row["verified"]),
                 "gt_page": g.source_page,
                 "page": None if page is None or pd.isna(page) else int(page),
-                "page_correct": bool(found and g.source_page is not None and page is not None
-                                     and not pd.isna(page) and int(page) == g.source_page),
+                "page_correct": bool(found and page is not None and not pd.isna(page)
+                                     and int(page) in g.pages),
                 "reported": None if row is None else f"{row['reported_value']} "
                                                       f"{row['reported_unit']}",
                 "error": None if row is None else row["error"]})

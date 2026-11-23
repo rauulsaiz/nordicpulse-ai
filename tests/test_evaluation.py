@@ -37,11 +37,12 @@ def test_ground_truth_template_and_load(tmp_path: Path) -> None:
     assert added == 6 * 14
     text = path.read_text(encoding="utf-8").replace(
         "orsted,2025,scope1_emissions,,,", "orsted,2025,scope1_emissions,\"184,732\",tCO2e,")
-    text = text.replace("vestas,2025,revenue,,,,,,,", "vestas,2025,revenue,18822,EURm,,,,8")
+    text = text.replace("vestas,2025,revenue,,,,,,,", "vestas,2025,revenue,18822,EURm,,,,8;135")
     path.write_text(text, encoding="utf-8")
     gt = {(g.company_id, g.kpi): g for g in load_ground_truth(path)}
     assert len(gt) == 2 and gt[("orsted", "scope1_emissions")].value == 184732
     assert gt[("vestas", "revenue")].source_page == 8
+    assert gt[("vestas", "revenue")].pages == (8, 135)
     assert gt[("vestas", "revenue")].normalized("EUR") == pytest.approx(18822)
     _, again = write_template(path)  # filled rows are kept, nothing new to add
     assert again == 0 and len(load_ground_truth(path)) == 2
@@ -53,7 +54,11 @@ def _chunk(i: int, text: str, page: int, ctype: str = "table") -> Chunk:
                  chunk_type=ctype, section_path="S", text=text, n_tokens=20, source="docling")
 
 
-def test_retrieval_eval_end_to_end(tmp_path: Path) -> None:
+def test_retrieval_eval_end_to_end(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    import nordicpulse.retrieval.hybrid as hybrid
+
+    monkeypatch.setattr(hybrid, "DEFAULT_SEARCH", {"method": "hybrid", "rerank": None,
+                                                   "section_prior": True})
     chunks = [
         _chunk(0, "Scope 1 emissions tonnes 35,768 not consolidated", 79),
         _chunk(1, "Scope 1 GHG emissions tonnes CO2e | Direct emissions | 184,732 |", 78),
@@ -64,14 +69,17 @@ def test_retrieval_eval_end_to_end(tmp_path: Path) -> None:
     build_index(chunks, tmp_path / "indexes" / "docling", enc, source="docling")
     gt = [GroundTruth("orsted", 2025, "scope1_emissions", 184732, "tCO2e", 78)]
     assert is_relevant(chunks[1], gt[0]) and not is_relevant(chunks[0], gt[0])
+    configs = {"docling": {"hybrid": {"method": "hybrid"},
+                           "bm25 + prior": {"method": "bm25", "section_prior": True}}}
     summary, details = evaluate_retrieval(gt, sources=["docling"], encoder=enc,
                                           indexes_root=tmp_path / "indexes",
-                                          chunks_root=tmp_path / "chunks")
-    assert set(summary["method"]) == {"hybrid", "dense", "bm25", "extractor_context"}
-    hyb = summary.set_index("method").loc["hybrid"]
-    assert hyb["hit@10"] == 1.0 and 0 < hyb["mrr@10"] <= 1
-    assert summary.set_index("method").loc["extractor_context", "hit@10"] == 1.0
-    assert len(details) == 4
+                                          chunks_root=tmp_path / "chunks", configs=configs)
+    assert set(summary["method"]) == {"hybrid", "bm25 + prior", "extractor context · baseline",
+                                      "extractor context · default"}
+    s = summary.set_index("method")
+    assert s.loc["hybrid", "hit@10"] == 1.0 and 0 < s.loc["hybrid", "mrr@10"] <= 1
+    assert s.loc["extractor context · default", "hit@10"] == 1.0
+    assert len(details) == 4 and "sec_per_query" in summary
 
 
 def _extracted(system: str, value: float | None, page: int, verified: bool) -> dict:

@@ -80,7 +80,8 @@ def overview_stats(processed: Path | None = None, indexes: Path | None = None) -
                      "year": info.year, "pages": int(p.get("n_pages") or 0),
                      "tables": int(p.get("n_tables_docling") or 0),
                      "chunks": int(c.get("n_chunks") or 0),
-                     "table_chunks": int(c.get("n_table_chunks") or 0)})
+                     "table_chunks": int(c.get("n_table_chunks") or 0),
+                     "row_chunks": int(c.get("n_row_chunks") or 0)})
     df = pd.DataFrame(rows)
     meta_path = indexes / "docling" / "meta.json"
     meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}

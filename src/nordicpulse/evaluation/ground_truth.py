@@ -2,7 +2,8 @@
 
 One row per (company, year, KPI). A person fills in ``value``, ``unit`` and
 ``source_page`` (the page number of the PDF file, as shown by the PDF viewer) by reading
-the report; rows with an empty value are ignored. ``write_template`` creates / extends
+the report; rows with an empty value are ignored. When the same figure is stated on several
+pages (key-figures table and income statement), list them all: ``8;135``. ``write_template`` creates / extends
 the file with an empty row for every report x KPI, keeping rows already filled in.
 """
 
@@ -29,14 +30,20 @@ class GroundTruth:
     kpi: str
     value: float
     unit: str
-    source_page: int | None
+    source_page: int | None  # first valid page
     definition: str = ""
     quote: str = ""
     notes: str = ""
+    other_pages: tuple[int, ...] = ()  # further pages stating the same figure ("8;135")
 
     @property
     def report_id(self) -> str:
         return f"{self.company_id}_{self.year}"
+
+    @property
+    def pages(self) -> tuple[int, ...]:
+        """Every page where the labelled figure is stated (any of them is a valid source)."""
+        return ((self.source_page,) if self.source_page is not None else ()) + self.other_pages
 
     def normalized(self, target_currency: str = "EUR") -> float | None:
         """Value in the canonical unit (money in million target_currency), or None."""
@@ -58,6 +65,11 @@ def _number(text: str) -> float:
     return -value if negative else value
 
 
+def _pages(text: str) -> list[int]:
+    """'78' -> [78]; '8;135' or '8, 135' -> [8, 135]."""
+    return [int(p) for p in text.replace(",", ";").split(";") if p.strip()]
+
+
 def load_ground_truth(path: Path | None = None) -> list[GroundTruth]:
     """Filled-in rows only (non-empty value)."""
     path = path or GT_CSV
@@ -69,11 +81,11 @@ def load_ground_truth(path: Path | None = None) -> list[GroundTruth]:
             if not (r.get("value") or "").strip():
                 continue
             try:
+                pages = _pages(r.get("source_page") or "")
                 rows.append(GroundTruth(
                     company_id=r["company"].strip(), year=int(r["year"]), kpi=r["kpi"].strip(),
                     value=_number(r["value"]), unit=(r.get("unit") or "").strip(),
-                    source_page=int(r["source_page"]) if (r.get("source_page") or "").strip()
-                    else None,
+                    source_page=pages[0] if pages else None, other_pages=tuple(pages[1:]),
                     definition=(r.get("definition_as_reported") or "").strip(),
                     quote=(r.get("source_quote") or "").strip(),
                     notes=(r.get("notes") or "").strip()))

@@ -1,5 +1,5 @@
 company,year,kpi,value,unit,currency,period,definition_as_reported,source_page,source_quote,notes
-novo_nordisk,2024,revenue,,,,,,,,
+novo_nordisk,2024,revenue,290403,DKK million,,FY2024,Net sales,102;7;107;108,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
 novo_nordisk,2024,ebit,,,,,,,,
 novo_nordisk,2024,net_profit,,,,,,,,
 novo_nordisk,2024,operating_cash_flow,,,,,,,,
@@ -13,21 +13,21 @@ novo_nordisk,2024,energy_consumption,,,,,,,,
 novo_nordisk,2024,renewable_energy_share,,,,,,,,
 novo_nordisk,2024,women_in_management,,,,,,,,
 novo_nordisk,2024,lost_time_injury_rate,,,,,,,,
-novo_nordisk,2025,revenue,,,,,,,,
-novo_nordisk,2025,ebit,,,,,,,,
-novo_nordisk,2025,net_profit,,,,,,,,
+novo_nordisk,2025,revenue,309064,DKK million,,FY2025,Net sales,83;8;88;89,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
+novo_nordisk,2025,ebit,127658,DKK million,,FY2025,Operating profit,83;8,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
+novo_nordisk,2025,net_profit,102434,DKK million,,FY2025,Net profit,83;8;84;86;100,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
 novo_nordisk,2025,operating_cash_flow,,,,,,,,
-novo_nordisk,2025,total_assets,,,,,,,,
-novo_nordisk,2025,total_equity,,,,,,,,
+novo_nordisk,2025,total_assets,542902,DKK million,,FY2025,Total assets,85;8,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
+novo_nordisk,2025,total_equity,194047,DKK million,,FY2025,Total equity,85;8,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
 novo_nordisk,2025,employees,,,,,,,,
-novo_nordisk,2025,scope1_emissions,,,,,,,,
+novo_nordisk,2025,scope1_emissions,120,thousand tCO2e,,FY2025,Scope 1 GHG emissions,66,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
 novo_nordisk,2025,scope2_emissions_market,,,,,,,,
 novo_nordisk,2025,scope3_emissions,,,,,,,,
 novo_nordisk,2025,energy_consumption,,,,,,,,
 novo_nordisk,2025,renewable_energy_share,,,,,,,,
 novo_nordisk,2025,women_in_management,,,,,,,,
 novo_nordisk,2025,lost_time_injury_rate,,,,,,,,
-orsted,2024,revenue,,,,,,,,
+orsted,2024,revenue,71034,DKK million,,FY2024,Revenue,159;32;169;171,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
 orsted,2024,ebit,,,,,,,,
 orsted,2024,net_profit,,,,,,,,
 orsted,2024,operating_cash_flow,,,,,,,,
@@ -41,21 +41,21 @@ orsted,2024,energy_consumption,,,,,,,,
 orsted,2024,renewable_energy_share,,,,,,,,
 orsted,2024,women_in_management,,,,,,,,
 orsted,2024,lost_time_injury_rate,,,,,,,,
-orsted,2025,revenue,,,,,,,,
-orsted,2025,ebit,,,,,,,,
-orsted,2025,net_profit,,,,,,,,
+orsted,2025,revenue,73244,DKK million,,FY2025,Revenue,117;29;127;129,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
+orsted,2025,ebit,8620,DKK million,,FY2025,Operating profit (loss) (EBIT),117;29;32;127,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
+orsted,2025,net_profit,3165,DKK million,,FY2025,Profit (loss) for the year,117;29;32;119;168,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
 orsted,2025,operating_cash_flow,,,,,,,,
 orsted,2025,total_assets,,,,,,,,
-orsted,2025,total_equity,,,,,,,,
+orsted,2025,total_equity,148941,DKK million,,FY2025,Equity,118;32;38,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
 orsted,2025,employees,,,,,,,,
-orsted,2025,scope1_emissions,,,,,,,,
+orsted,2025,scope1_emissions,184732,tCO2e,,FY2025,Direct GHG emissions (scope 1),78,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
 orsted,2025,scope2_emissions_market,,,,,,,,
 orsted,2025,scope3_emissions,,,,,,,,
 orsted,2025,energy_consumption,,,,,,,,
 orsted,2025,renewable_energy_share,,,,,,,,
 orsted,2025,women_in_management,,,,,,,,
 orsted,2025,lost_time_injury_rate,,,,,,,,
-vestas,2024,revenue,,,,,,,,
+vestas,2024,revenue,17295,EUR million,,FY2024,Revenue,137;10;145,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
 vestas,2024,ebit,,,,,,,,
 vestas,2024,net_profit,,,,,,,,
 vestas,2024,operating_cash_flow,,,,,,,,
@@ -69,14 +69,14 @@ vestas,2024,energy_consumption,,,,,,,,
 vestas,2024,renewable_energy_share,,,,,,,,
 vestas,2024,women_in_management,,,,,,,,
 vestas,2024,lost_time_injury_rate,,,,,,,,
-vestas,2025,revenue,,,,,,,,
-vestas,2025,ebit,,,,,,,,
-vestas,2025,net_profit,,,,,,,,
+vestas,2025,revenue,18822,EUR million,,FY2025,Revenue,135;8;99;140,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
+vestas,2025,ebit,1015,EUR million,,FY2025,Operating profit/(loss) (EBIT),135;8;140,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
+vestas,2025,net_profit,780,EUR million,,FY2025,Profit/(loss) for the year,135;8;137;138,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
 vestas,2025,operating_cash_flow,,,,,,,,
-vestas,2025,total_assets,,,,,,,,
-vestas,2025,total_equity,,,,,,,,
+vestas,2025,total_assets,25732,EUR million,,FY2025,Total assets,136,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
+vestas,2025,total_equity,3881,EUR million,,FY2025,Total equity,136;8,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
 vestas,2025,employees,,,,,,,,
-vestas,2025,scope1_emissions,,,,,,,,
+vestas,2025,scope1_emissions,108,thousand tCO2e,,FY2025,Scope 1 GHG emissions,9;89;90,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
 vestas,2025,scope2_emissions_market,,,,,,,,
 vestas,2025,scope3_emissions,,,,,,,,
 vestas,2025,energy_consumption,,,,,,,,

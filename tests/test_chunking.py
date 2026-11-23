@@ -133,7 +133,7 @@ def test_tables_never_mixed_with_text(docling_chunks: list[Chunk]) -> None:
 
 
 def test_small_table_is_one_chunk_with_caption(docling_chunks: list[Chunk]) -> None:
-    small = [c for c in docling_chunks if "Table 1" in c.text]
+    small = [c for c in docling_chunks if "Table 1" in c.text and c.chunk_type == "table"]
     assert len(small) == 1
     assert small[0].section_path == "Acme Annual Report 2025 > Financial review > Revenue"
     assert "| Region | Revenue | Share |" in small[0].text
@@ -141,7 +141,7 @@ def test_small_table_is_one_chunk_with_caption(docling_chunks: list[Chunk]) -> N
 
 
 def test_long_table_split_by_rows_repeating_header(docling_chunks: list[Chunk]) -> None:
-    parts = [c for c in docling_chunks if "Table 2" in c.text]
+    parts = [c for c in docling_chunks if "Table 2" in c.text and c.chunk_type == "table"]
     assert len(parts) > 1
     header_row = "| " + " | ".join(LONG_HEADER) + " |"
     seen_rows: list[str] = []
@@ -170,7 +170,7 @@ def test_context_header_and_pages(docling_chunks: list[Chunk]) -> None:
     # The dividend paragraph is on page 3. HybridChunker may merge it with the page-2
     # paragraph of the same section (the table between them is chunked separately);
     # the page range must then cover both pages.
-    [dividend] = [c for c in docling_chunks if "dividend" in c.text]
+    [dividend] = [c for c in docling_chunks if "dividend" in c.text and c.chunk_type == "text"]
     expected_start = 2 if "Scope 1" in dividend.text else 3
     assert (dividend.page_start, dividend.page_end) == (expected_start, 3)
 
@@ -317,3 +317,21 @@ def test_statement_scopes_and_scoped_path() -> None:
     assert scoped_path("Consolidated statement of income", 4, scopes) == (
         "Consolidated statement of income")  # already says it
     assert scoped_path("Outlook", 2, scopes) == "Outlook"  # outside both parts
+
+
+def test_row_chunks(docling_chunks: list[Chunk]) -> None:
+    rows = [c for c in docling_chunks if c.chunk_type == "row"]
+    assert rows, "every table row with numbers becomes a row chunk"
+    for r in rows:
+        body = r.text.split("\n\n", 1)[1]
+        assert " — " in body and ":" in body
+        assert r.n_tokens <= MAX_TOKENS
+
+
+def test_row_chunks(docling_chunks: list[Chunk]) -> None:
+    rows = [c for c in docling_chunks if c.chunk_type == "row"]
+    assert rows, "every table row with numbers becomes a row chunk"
+    asia = [r for r in rows if "Asia Pacific" in r.text]
+    assert len(asia) == 1 and "Revenue: 1,700" in asia[0].text and "Table 1" in asia[0].text
+    for r in rows:
+        assert " — " in r.text.split("\n\n", 1)[1] and r.n_tokens <= MAX_TOKENS

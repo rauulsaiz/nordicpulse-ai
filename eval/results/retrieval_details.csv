@@ -1,0 +1,301 @@
+source,method,company,year,kpi,query,gt_pages,first_relevant_rank,n_retrieved,top1_page,top1_type,top1_section,seconds
+docling,hybrid · no rows,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,4.0,10,2,text,101 Consolidated financial statements,0.116
+docling,hybrid · no rows,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,4.0,10,82,table,Consolidated financial statements,0.076
+docling,hybrid · no rows,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,6.0,10,114,text,Consolidated financial statements > Operating margin,0.109
+docling,hybrid · no rows,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,2.0,10,92,table,Consolidated financial statements > Income taxes expensed,0.113
+docling,hybrid · no rows,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,1.0,10,85,table,Consolidated financial statements > Balance sheet > at 31 December,0.109
+docling,hybrid · no rows,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,2.0,10,107,text,Consolidated financial statements > Financial instruments by measurement category,0.096
+docling,hybrid · no rows,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,2.0,10,67,text,Scope 1 GHG emissions,0.118
+docling,hybrid · no rows,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,9.0,10,158,table,Consolidated financial statements,0.101
+docling,hybrid · no rows,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,7.0,10,174,table,Consolidated financial statements > Revenue composition of offshore and onshore assets 2026-2030 1,0.098
+docling,hybrid · no rows,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,3.0,10,5,text,Profits and return,0.1
+docling,hybrid · no rows,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,4.0,10,160,table,Consolidated financial statements > Tax on profit (loss) for the year,0.113
+docling,hybrid · no rows,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,185,table,Consolidated financial statements > Credit risks,0.105
+docling,hybrid · no rows,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,,10,78,text,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.107
+docling,hybrid · no rows,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,,10,165,table,Consolidated financial statements > Summarised financial information for joint ventures and associates,0.099
+docling,hybrid · no rows,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,,10,155,table,Consolidated financial statements > Summarised statement of comprehensive income,0.086
+docling,hybrid · no rows,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,6.0,10,55,text,EBIT margin,0.104
+docling,hybrid · no rows,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,4.0,10,168,table,Consolidated financial statements > Income tax for the year,0.109
+docling,hybrid · no rows,vestas,2025,total_assets,Total assets consolidated balance sheet,136,7.0,10,155,table,Consolidated financial statements > Summarised balance sheet,0.117
+docling,hybrid · no rows,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,,10,155,table,Consolidated financial statements > Summarised balance sheet,0.093
+docling,hybrid · no rows,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,9;89;90,2.0,10,87,table,Target for Scope 1 and 2 GHG emissions,0.12
+docling,dense,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,,10,101,row,Consolidated financial statements,0.05
+docling,dense,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,,10,82,row,Consolidated financial statements,0.054
+docling,dense,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,8.0,10,114,text,Consolidated financial statements > EBITDA,0.054
+docling,dense,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,2.0,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.052
+docling,dense,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,2.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,0.045
+docling,dense,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,6.0,10,86,row,Consolidated financial statements > Equity statement,0.052
+docling,dense,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,4.0,10,67,text,Scope 1 GHG emissions,0.051
+docling,dense,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,10.0,10,158,row,Consolidated financial statements,0.057
+docling,dense,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,2.0,10,117,row,Consolidated statement of comprehensive income > 1 January - 31 December,0.053
+docling,dense,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,2.0,10,5,text,Profits and return,0.059
+docling,dense,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,2.0,10,159,row,Consolidated financial statements > Tax on profit (loss) for the year,0.053
+docling,dense,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,122,text,Consolidated financial statements > Consolidation,0.048
+docling,dense,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,6.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.06
+docling,dense,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,2.0,10,146,text,Consolidated financial statements > 1.2 Revenue,0.054
+docling,dense,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,9.0,10,155,table,Consolidated financial statements > Summarised statement of comprehensive income,0.049
+docling,dense,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.049
+docling,dense,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,1.0,10,135,row,Consolidated financial statements > Statement of comprehensive income > 1 January - 31 December,0.058
+docling,dense,vestas,2025,total_assets,Total assets consolidated balance sheet,136,,10,155,row,Consolidated financial statements > Summarised balance sheet,0.057
+docling,dense,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,,10,155,row,Consolidated financial statements > Summarised balance sheet,0.043
+docling,dense,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,9;89;90,2.0,10,87,row,Target for Scope 1 and 2 GHG emissions,0.052
+docling,bm25,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,,10,101,row,Consolidated financial statements,0.057
+docling,bm25,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,,10,82,row,Consolidated financial statements,0.042
+docling,bm25,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,1.0,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.114
+docling,bm25,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,4.0,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.08
+docling,bm25,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,1.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,0.082
+docling,bm25,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,1.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,0.05
+docling,bm25,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,4.0,10,67,text,Scope 1 GHG emissions,0.055
+docling,bm25,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,2.0,10,239,row,Parent company financial statements > Income statement,0.043
+docling,bm25,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,2.0,10,198,row,Parent company financial statements > Statement of income > 1 January - 31 December,0.043
+docling,bm25,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,2.0,10,198,row,Parent company financial statements > Statement of income > 1 January - 31 December,0.065
+docling,bm25,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,4.0,10,198,row,Parent company financial statements > Statement of income > 1 January - 31 December,0.064
+docling,bm25,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,122,text,Consolidated financial statements > Foreign currency translation,0.061
+docling,bm25,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,3.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.063
+docling,bm25,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,2.0,10,189,row,Parent company financial statements and notes,0.052
+docling,bm25,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,3.0,10,155,row,Consolidated financial statements > Summarised statement of comprehensive income,0.041
+docling,bm25,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.062
+docling,bm25,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,2.0,10,168,table,Consolidated financial statements > Income tax for the year,0.06
+docling,bm25,vestas,2025,total_assets,Total assets consolidated balance sheet,136,,10,161,row,Consolidated financial statements > Financial instruments and cash deposits,0.056
+docling,bm25,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,,10,175,text,Consolidated financial statements > Translation of Vestas entities,0.05
+docling,bm25,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,9;89;90,7.0,10,87,table,Target for Scope 1 and 2 GHG emissions,0.057
+docling,hybrid,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,,10,101,row,Consolidated financial statements,0.088
+docling,hybrid,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,,10,82,row,Consolidated financial statements,0.084
+docling,hybrid,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,3.0,10,82,row,Consolidated financial statements,0.097
+docling,hybrid,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,3.0,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.106
+docling,hybrid,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,2.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,0.101
+docling,hybrid,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,1.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,0.096
+docling,hybrid,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,3.0,10,67,text,Scope 1 GHG emissions,0.201
+docling,hybrid,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,2.0,10,158,row,Consolidated financial statements,0.092
+docling,hybrid,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,0.096
+docling,hybrid,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,0.109
+docling,hybrid,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,1.0,10,117,row,Consolidated statement of comprehensive income > 1 January - 31 December,0.101
+docling,hybrid,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,185,table,Consolidated financial statements > Credit risks,0.098
+docling,hybrid,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,4.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.105
+docling,hybrid,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,1.0,10,137,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.093
+docling,hybrid,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,3.0,10,155,row,Consolidated financial statements > Summarised statement of comprehensive income,0.084
+docling,hybrid,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.104
+docling,hybrid,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.097
+docling,hybrid,vestas,2025,total_assets,Total assets consolidated balance sheet,136,,10,155,row,Consolidated financial statements > Summarised balance sheet,0.093
+docling,hybrid,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,,10,155,row,Consolidated financial statements > Summarised balance sheet,0.11
+docling,hybrid,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,9;89;90,4.0,10,87,row,Target for Scope 1 and 2 GHG emissions,0.113
+docling,hybrid + prior,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,,10,101,row,Consolidated financial statements,0.089
+docling,hybrid + prior,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,,10,82,row,Consolidated financial statements,0.087
+docling,hybrid + prior,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,3.0,10,82,row,Consolidated financial statements,0.11
+docling,hybrid + prior,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,3.0,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.099
+docling,hybrid + prior,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,2.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,0.092
+docling,hybrid + prior,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,1.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,0.103
+docling,hybrid + prior,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,4.0,10,8,row,Five-year overview,0.101
+docling,hybrid + prior,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,2.0,10,158,row,Consolidated financial statements,0.095
+docling,hybrid + prior,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,0.092
+docling,hybrid + prior,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,0.105
+docling,hybrid + prior,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,1.0,10,117,row,Consolidated statement of comprehensive income > 1 January - 31 December,0.105
+docling,hybrid + prior,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,185,table,Consolidated financial statements > Credit risks,0.088
+docling,hybrid + prior,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,4.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.094
+docling,hybrid + prior,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,1.0,10,137,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.081
+docling,hybrid + prior,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.082
+docling,hybrid + prior,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.115
+docling,hybrid + prior,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.108
+docling,hybrid + prior,vestas,2025,total_assets,Total assets consolidated balance sheet,136,,10,161,row,Consolidated financial statements > Financial instruments and cash deposits,0.1
+docling,hybrid + prior,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,,10,161,row,Consolidated financial statements > Financial instruments and cash deposits,0.097
+docling,hybrid + prior,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,9;89;90,4.0,10,87,row,Target for Scope 1 and 2 GHG emissions,0.125
+docling,hybrid + rerank minilm,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,,10,102,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,1.762
+docling,hybrid + rerank minilm,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,2.105
+docling,hybrid + rerank minilm,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,4.0,10,115,row,Consolidated financial statements > EBITDA and EBITDA growth at constant exchange rates,2.797
+docling,hybrid + rerank minilm,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,2.0,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,3.17
+docling,hybrid + rerank minilm,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,2.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,2.787
+docling,hybrid + rerank minilm,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,1.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,3.076
+docling,hybrid + rerank minilm,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,3.0,10,67,text,Scope 1 GHG emissions,3.717
+docling,hybrid + rerank minilm,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,1.0,10,159,row,Consolidated statement of income,3.302
+docling,hybrid + rerank minilm,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,3.682
+docling,hybrid + rerank minilm,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,3.52
+docling,hybrid + rerank minilm,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,3.534
+docling,hybrid + rerank minilm,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,172,row,Consolidated financial statements > Maturity analysis of financial liabilities,3.617
+docling,hybrid + rerank minilm,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,3.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",2.415
+docling,hybrid + rerank minilm,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,1.0,10,137,row,Consolidated financial statements > Income statement > 1 January - 31 December,2.233
+docling,hybrid + rerank minilm,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,2.0,10,155,row,Consolidated financial statements > Summarised statement of comprehensive income,1.884
+docling,hybrid + rerank minilm,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,3.58
+docling,hybrid + rerank minilm,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,3.133
+docling,hybrid + rerank minilm,vestas,2025,total_assets,Total assets consolidated balance sheet,136,,10,155,row,Consolidated financial statements > Summarised balance sheet,3.686
+docling,hybrid + rerank minilm,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,1.0,10,136,row,Consolidated financial statements > Equity and liabilities,3.584
+docling,hybrid + rerank minilm,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,9;89;90,3.0,10,87,row,Target for Scope 1 and 2 GHG emissions,3.787
+docling,hybrid + prior + rerank minilm,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,,10,102,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.628
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,2.207
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,4.0,10,115,row,Consolidated financial statements > EBITDA and EBITDA growth at constant exchange rates,2.742
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,2.0,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,2.98
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,2.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,2.621
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,1.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,2.937
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,4.0,10,67,text,Scope 1 GHG emissions,3.282
+docling,hybrid + prior + rerank minilm,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,1.0,10,159,row,Consolidated statement of income,3.331
+docling,hybrid + prior + rerank minilm,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,3.085
+docling,hybrid + prior + rerank minilm,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,2.718
+docling,hybrid + prior + rerank minilm,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,2.538
+docling,hybrid + prior + rerank minilm,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,172,row,Consolidated financial statements > Maturity analysis of financial liabilities,2.553
+docling,hybrid + prior + rerank minilm,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,4.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",2.079
+docling,hybrid + prior + rerank minilm,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,1.0,10,137,row,Consolidated financial statements > Income statement > 1 January - 31 December,1.995
+docling,hybrid + prior + rerank minilm,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,1.749
+docling,hybrid + prior + rerank minilm,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,3.139
+docling,hybrid + prior + rerank minilm,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,2.687
+docling,hybrid + prior + rerank minilm,vestas,2025,total_assets,Total assets consolidated balance sheet,136,,10,165,row,Consolidated financial statements > 4.3 Financial assets and liabilities,3.347
+docling,hybrid + prior + rerank minilm,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,1.0,10,136,row,Consolidated financial statements > Equity and liabilities,3.697
+docling,hybrid + prior + rerank minilm,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,9;89;90,3.0,10,87,row,Target for Scope 1 and 2 GHG emissions,3.549
+docling,hybrid + rerank bge,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,,10,102,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,13.654
+docling,hybrid + rerank bge,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,16.584
+docling,hybrid + rerank bge,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,3.0,10,115,row,Consolidated financial statements > EBITDA and EBITDA growth at constant exchange rates,17.434
+docling,hybrid + rerank bge,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,3.0,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,17.473
+docling,hybrid + rerank bge,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,2.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,18.426
+docling,hybrid + rerank bge,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,2.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,25.776
+docling,hybrid + rerank bge,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,2.0,10,66,row,"4.1.4 Scope 1, 2 and 3 GHG emissions",17.224
+docling,hybrid + rerank bge,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,1.0,10,159,row,Consolidated statement of income,16.698
+docling,hybrid + rerank bge,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,18.122
+docling,hybrid + rerank bge,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,20.437
+docling,hybrid + rerank bge,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,1.0,10,117,row,Consolidated statement of comprehensive income > 1 January - 31 December,29.246
+docling,hybrid + rerank bge,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,119,row,Consolidated statement of shareholders' equity > 1 January - 31 December,27.089
+docling,hybrid + rerank bge,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,3.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",18.518
+docling,hybrid + rerank bge,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,1.0,10,137,row,Consolidated financial statements > Income statement > 1 January - 31 December,24.396
+docling,hybrid + rerank bge,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,14.332
+docling,hybrid + rerank bge,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,18.86
+docling,hybrid + rerank bge,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,20.063
+docling,hybrid + rerank bge,vestas,2025,total_assets,Total assets consolidated balance sheet,136,2.0,10,155,row,Consolidated financial statements > Summarised balance sheet,20.265
+docling,hybrid + rerank bge,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,1.0,10,136,row,Consolidated financial statements > Equity and liabilities,20.228
+docling,hybrid + rerank bge,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,9;89;90,1.0,10,89,text,Scope 1 and 2 GHG emissions,20.189
+docling,hybrid + rerank bge + prior,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,,10,102,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,4.499
+docling,hybrid + rerank bge + prior,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,16.788
+docling,hybrid + rerank bge + prior,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,3.0,10,115,row,Consolidated financial statements > EBITDA and EBITDA growth at constant exchange rates,17.023
+docling,hybrid + rerank bge + prior,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,3.0,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,18.568
+docling,hybrid + rerank bge + prior,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,2.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,17.387
+docling,hybrid + rerank bge + prior,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,2.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,592.381
+docling,hybrid + rerank bge + prior,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,3.0,10,66,row,"4.1.4 Scope 1, 2 and 3 GHG emissions",18.588
+docling,hybrid + rerank bge + prior,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,1.0,10,159,row,Consolidated statement of income,17.536
+docling,hybrid + rerank bge + prior,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,18.685
+docling,hybrid + rerank bge + prior,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,17.83
+docling,hybrid + rerank bge + prior,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,1.0,10,117,row,Consolidated statement of comprehensive income > 1 January - 31 December,18.171
+docling,hybrid + rerank bge + prior,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,119,row,Consolidated statement of shareholders' equity > 1 January - 31 December,18.702
+docling,hybrid + rerank bge + prior,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,4.0,10,79,text,GHG emissions not accounted for under the consolidated Group,14.147
+docling,hybrid + rerank bge + prior,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,1.0,10,137,row,Consolidated financial statements > Income statement > 1 January - 31 December,16.468
+docling,hybrid + rerank bge + prior,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,14.024
+docling,hybrid + rerank bge + prior,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,17.997
+docling,hybrid + rerank bge + prior,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,18.254
+docling,hybrid + rerank bge + prior,vestas,2025,total_assets,Total assets consolidated balance sheet,136,1.0,10,136,row,Consolidated financial statements > Assets,20.399
+docling,hybrid + rerank bge + prior,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,1.0,10,136,row,Consolidated financial statements > Equity and liabilities,21.274
+docling,hybrid + rerank bge + prior,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,9;89;90,1.0,10,89,text,Scope 1 and 2 GHG emissions,20.755
+docling,extractor context · baseline,novo_nordisk,2024,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,102;7;107;108,4.0,12,101,table,Consolidated financial statements,0.505
+docling,extractor context · baseline,novo_nordisk,2025,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,83;8;88;89,3.0,11,82,table,Consolidated financial statements,0.614
+docling,extractor context · baseline,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement | Financial key figures operating profit EBIT,83;8,,8,117,table,Consolidated financial statements > Reconciliation of operating profit to operating profit after tax,0.601
+docling,extractor context · baseline,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement | Financial key figures net profit for the year,83;8;84;86;100,2.0,11,92,table,Consolidated financial statements > Income taxes expensed,0.589
+docling,extractor context · baseline,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet | Total assets statement of financial position | Financial key figures total assets,85;8,1.0,12,85,table,Consolidated financial statements > Balance sheet > at 31 December,0.674
+docling,extractor context · baseline,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet | Equity statement of financial position | Financial key figures total equity,85;8,1.0,12,85,table,Consolidated financial statements > Balance sheet > at 31 December,0.785
+docling,extractor context · baseline,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,1.0,7,66,table,"4.1.4 Scope 1, 2 and 3 GHG emissions",0.408
+docling,extractor context · baseline,orsted,2024,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,159;32;169;171,11.0,12,158,table,Consolidated financial statements,0.693
+docling,extractor context · baseline,orsted,2025,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,117;29;127;129,9.0,9,174,table,Consolidated financial statements > Revenue composition of offshore and onshore assets 2026-2030 1,0.567
+docling,extractor context · baseline,orsted,2025,ebit,Operating profit EBIT consolidated income statement | Financial key figures operating profit EBIT,117;29;32;127,1.0,9,29,table,EBITDA excluding new partnerships and cancellation fees,0.644
+docling,extractor context · baseline,orsted,2025,net_profit,Profit for the year consolidated income statement | Financial key figures net profit for the year,117;29;32;119;168,2.0,10,160,table,Consolidated financial statements > Tax on profit (loss) for the year,0.574
+docling,extractor context · baseline,orsted,2025,total_equity,Total equity consolidated balance sheet | Equity statement of financial position | Financial key figures total equity,118;32;38,,12,185,table,Consolidated financial statements > Credit risks,0.864
+docling,extractor context · baseline,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,2.0,10,79,table,"Scope 3, category 2 - capital goods allocation methodology change",0.472
+docling,extractor context · baseline,vestas,2024,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,137;10;145,5.0,12,165,table,Consolidated financial statements > Summarised financial information for joint ventures and associates,0.565
+docling,extractor context · baseline,vestas,2025,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,135;8;99;140,5.0,12,155,table,Consolidated financial statements > Summarised statement of comprehensive income,0.509
+docling,extractor context · baseline,vestas,2025,ebit,Operating profit EBIT consolidated income statement | Financial key figures operating profit EBIT,135;8;140,4.0,11,155,table,Consolidated financial statements > Summarised statement of comprehensive income,0.548
+docling,extractor context · baseline,vestas,2025,net_profit,Profit for the year consolidated income statement | Financial key figures net profit for the year,135;8;137;138,3.0,11,168,table,Consolidated financial statements > Income tax for the year,0.541
+docling,extractor context · baseline,vestas,2025,total_assets,Total assets consolidated balance sheet | Total assets statement of financial position | Financial key figures total assets,136,,9,155,table,Consolidated financial statements > Summarised balance sheet,0.646
+docling,extractor context · baseline,vestas,2025,total_equity,Total equity consolidated balance sheet | Equity statement of financial position | Financial key figures total equity,136;8,8.0,12,155,table,Consolidated financial statements > Summarised balance sheet,0.585
+docling,extractor context · baseline,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,9;89;90,8.0,9,87,table,Target for Scope 1 and 2 GHG emissions,0.391
+docling,extractor context · default,novo_nordisk,2024,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,102;7;107;108,4.0,11,101,row,Consolidated financial statements,0.543
+docling,extractor context · default,novo_nordisk,2025,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,83;8;88;89,4.0,11,82,row,Consolidated financial statements,0.548
+docling,extractor context · default,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement | Financial key figures operating profit EBIT,83;8,2.0,10,82,row,Consolidated financial statements,0.577
+docling,extractor context · default,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement | Financial key figures net profit for the year,83;8;84;86;100,3.0,12,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.458
+docling,extractor context · default,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet | Total assets statement of financial position | Financial key figures total assets,85;8,2.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,0.591
+docling,extractor context · default,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet | Equity statement of financial position | Financial key figures total equity,85;8,1.0,11,85,row,Consolidated financial statements > Balance sheet > at 31 December,0.628
+docling,extractor context · default,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,3.0,6,8,row,Five-year overview,0.457
+docling,extractor context · default,orsted,2024,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,159;32;169;171,2.0,11,158,row,Consolidated financial statements,0.554
+docling,extractor context · default,orsted,2025,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,117;29;127;129,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,0.549
+docling,extractor context · default,orsted,2025,ebit,Operating profit EBIT consolidated income statement | Financial key figures operating profit EBIT,117;29;32;127,1.0,5,117,row,Consolidated statement of income > 1 January - 31 December,0.541
+docling,extractor context · default,orsted,2025,net_profit,Profit for the year consolidated income statement | Financial key figures net profit for the year,117;29;32;119;168,1.0,10,117,row,Consolidated statement of comprehensive income > 1 January - 31 December,0.581
+docling,extractor context · default,orsted,2025,total_equity,Total equity consolidated balance sheet | Equity statement of financial position | Financial key figures total equity,118;32;38,6.0,12,185,table,Consolidated financial statements > Credit risks,0.647
+docling,extractor context · default,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,3.0,8,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.558
+docling,extractor context · default,vestas,2024,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,137;10;145,1.0,12,137,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.637
+docling,extractor context · default,vestas,2025,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,135;8;99;140,1.0,12,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.645
+docling,extractor context · default,vestas,2025,ebit,Operating profit EBIT consolidated income statement | Financial key figures operating profit EBIT,135;8;140,1.0,9,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.546
+docling,extractor context · default,vestas,2025,net_profit,Profit for the year consolidated income statement | Financial key figures net profit for the year,135;8;137;138,1.0,9,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.662
+docling,extractor context · default,vestas,2025,total_assets,Total assets consolidated balance sheet | Total assets statement of financial position | Financial key figures total assets,136,5.0,11,161,row,Consolidated financial statements > Financial instruments and cash deposits,0.635
+docling,extractor context · default,vestas,2025,total_equity,Total equity consolidated balance sheet | Equity statement of financial position | Financial key figures total equity,136;8,4.0,12,161,row,Consolidated financial statements > Financial instruments and cash deposits,0.698
+docling,extractor context · default,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,9;89;90,7.0,9,87,row,Target for Scope 1 and 2 GHG emissions,0.448
+pymupdf_baseline,hybrid,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,5.0,10,126,text,,0.049
+pymupdf_baseline,hybrid,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,5.0,10,87,text,,0.047
+pymupdf_baseline,hybrid,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,6.0,10,115,text,,0.056
+pymupdf_baseline,hybrid,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,3.0,10,87,text,,0.057
+pymupdf_baseline,hybrid,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,7.0,10,84,text,,0.048
+pymupdf_baseline,hybrid,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,,10,107,text,,0.053
+pymupdf_baseline,hybrid,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,5.0,10,67,text,,0.054
+pymupdf_baseline,hybrid,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,4.0,10,241,text,,0.048
+pymupdf_baseline,hybrid,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,,10,200,text,,0.046
+pymupdf_baseline,hybrid,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,1.0,10,117,text,,0.056
+pymupdf_baseline,hybrid,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,4.0,10,201,text,,0.055
+pymupdf_baseline,hybrid,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,122,text,,0.056
+pymupdf_baseline,hybrid,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,,10,79,text,,0.112
+pymupdf_baseline,hybrid,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,,10,145,text,,0.042
+pymupdf_baseline,hybrid,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,7.0,10,180,text,,0.049
+pymupdf_baseline,hybrid,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,2.0,10,25,text,,0.109
+pymupdf_baseline,hybrid,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,1.0,10,135,text,,0.045
+pymupdf_baseline,hybrid,vestas,2025,total_assets,Total assets consolidated balance sheet,136,1.0,10,135,text,,0.045
+pymupdf_baseline,hybrid,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,4.0,10,184,text,,0.046
+pymupdf_baseline,hybrid,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,9;89;90,2.0,10,87,text,,0.054
+pymupdf_baseline,dense,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,3.0,10,102,text,,0.097
+pymupdf_baseline,dense,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,5.0,10,87,text,,0.037
+pymupdf_baseline,dense,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,,10,8,text,,0.036
+pymupdf_baseline,dense,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,5.0,10,114,text,,0.045
+pymupdf_baseline,dense,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,4.0,10,86,text,,0.034
+pymupdf_baseline,dense,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,9.0,10,117,text,,0.044
+pymupdf_baseline,dense,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,6.0,10,67,text,,0.044
+pymupdf_baseline,dense,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,4.0,10,241,text,,0.034
+pymupdf_baseline,dense,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,,10,122,text,,0.041
+pymupdf_baseline,dense,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,2.0,10,122,text,,0.039
+pymupdf_baseline,dense,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,3.0,10,201,text,,0.038
+pymupdf_baseline,dense,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,122,text,,0.045
+pymupdf_baseline,dense,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,,10,79,text,,0.044
+pymupdf_baseline,dense,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,,10,208,text,,0.042
+pymupdf_baseline,dense,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,,10,135,text,,0.034
+pymupdf_baseline,dense,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,2.0,10,25,text,,0.044
+pymupdf_baseline,dense,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,2.0,10,178,text,,0.041
+pymupdf_baseline,dense,vestas,2025,total_assets,Total assets consolidated balance sheet,136,1.0,10,135,text,,0.037
+pymupdf_baseline,dense,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,1.0,10,135,text,,0.039
+pymupdf_baseline,dense,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,9;89;90,2.0,10,87,text,,0.043
+pymupdf_baseline,bm25,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,,10,107,text,,0.008
+pymupdf_baseline,bm25,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,1.0,10,80,text,,0.007
+pymupdf_baseline,bm25,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,7.0,10,115,text,,0.009
+pymupdf_baseline,bm25,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,5.0,10,87,text,,0.009
+pymupdf_baseline,bm25,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,4.0,10,109,text,,0.008
+pymupdf_baseline,bm25,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,,10,109,text,,0.009
+pymupdf_baseline,bm25,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,5.0,10,67,text,,0.013
+pymupdf_baseline,bm25,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,2.0,10,241,text,,0.007
+pymupdf_baseline,bm25,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,7.0,10,114,text,,0.007
+pymupdf_baseline,bm25,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,1.0,10,117,text,,0.009
+pymupdf_baseline,bm25,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,5.0,10,114,text,,0.008
+pymupdf_baseline,bm25,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,122,text,,0.012
+pymupdf_baseline,bm25,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,8.0,10,79,text,,0.013
+pymupdf_baseline,bm25,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,,10,164,text,,0.011
+pymupdf_baseline,bm25,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,2.0,10,176,text,,0.011
+pymupdf_baseline,bm25,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,2.0,10,139,text,,0.013
+pymupdf_baseline,bm25,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,7.0,10,176,text,,0.009
+pymupdf_baseline,bm25,vestas,2025,total_assets,Total assets consolidated balance sheet,136,,10,175,text,,0.009
+pymupdf_baseline,bm25,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,10.0,10,175,text,,0.009
+pymupdf_baseline,bm25,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,9;89;90,2.0,10,87,text,,0.009
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,3.0,10,126,text,,7.831
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,6.0,10,87,text,,5.474
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,8.0,10,8,text,,5.445
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,3.0,10,87,text,,5.367
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,7.0,10,84,text,,5.458
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,,10,86,text,,5.384
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,4.0,10,67,text,,5.261
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,4.0,10,2,text,,5.435
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,,10,122,text,,4.657
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,1.0,10,117,text,,5.289
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,7.0,10,122,text,,5.055
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,153,text,,5.277
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,,10,79,text,,5.101
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,,10,133,text,,5.166
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,1.0,10,132,text,,5.445
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,3.0,10,53,text,,5.438
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,,10,132,text,,5.361
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,total_assets,Total assets consolidated balance sheet,136,2.0,10,180,text,,5.367
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,4.0,10,180,text,,5.347
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,9;89;90,2.0,10,92,text,,5.221

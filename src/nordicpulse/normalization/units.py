@@ -39,6 +39,7 @@ CURRENCIES = ("EUR", "DKK", "USD", "SEK", "NOK", "GBP")
 SCALES: dict[str, float] = {
     "": 1.0, "unit": 1.0, "units": 1.0,
     "k": 1e3, "thousand": 1e3, "thousands": 1e3, "'000": 1e3, "000": 1e3,
+    "1,000": 1e3, "1000": 1e3,  # table headers such as "1,000 tCO2e"
     "m": 1e6, "mn": 1e6, "mio": 1e6, "mill": 1e6, "million": 1e6, "millions": 1e6,
     "b": 1e9, "bn": 1e9, "billion": 1e9, "billions": 1e9, "mia": 1e9,
 }
@@ -147,7 +148,7 @@ def normalize_value(value: float, unit: str, dimension: Dimension,
 
 
 # Scale words that may precede a physical unit: "million tCO2e", "thousand MWh".
-_SCALE_WORDS = ("thousand", "million", "billion", "'000", "000")
+_SCALE_WORDS = ("thousand", "million", "billion", "1,000", "1000", "'000", "000")
 
 
 def _scaled_factor(key: str, table: dict[str, float], unit: str, what: str) -> float:

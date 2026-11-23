@@ -29,11 +29,14 @@ def get_retriever():
     return Retriever.load("docling")
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner="Searching ...")
 def search(query: str, k: int, method: str, company_id: str | None, year: int | None,
-           chunk_type: str | None) -> list[dict]:
-    hits = get_retriever().search(query, k=k, method=method, company_id=company_id,
-                                  year=year, chunk_type=chunk_type)
+           chunk_type: str | None, rerank: bool = True) -> list[dict]:
+    from nordicpulse.retrieval.hybrid import DEFAULT_SEARCH, INTERACTIVE_SEARCH
+
+    options = {**(INTERACTIVE_SEARCH if rerank else DEFAULT_SEARCH), "method": method}
+    hits = get_retriever().search(query, k=k, company_id=company_id, year=year,
+                                  chunk_type=chunk_type, **options)
     return [{"rank": h.rank, "score": h.score, "dense_rank": h.dense_rank,
              "bm25_rank": h.bm25_rank, **h.chunk.model_dump()} for h in hits]
 

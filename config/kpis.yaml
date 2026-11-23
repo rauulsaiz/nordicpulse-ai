@@ -49,14 +49,14 @@ kpis:
     fx_basis: average
     description: Net cash flow from operating activities (cash flow statement).
   - name: total_assets
-    queries: ["Total assets consolidated balance sheet", "Financial key figures total assets"]
+    queries: ["Total assets consolidated balance sheet", "Total assets statement of financial position", "Financial key figures total assets"]
     label: Total assets
     category: financial
     dimension: money
     fx_basis: year_end
     description: Total assets at the end of the financial year (balance sheet).
   - name: total_equity
-    queries: ["Total equity consolidated balance sheet", "Financial key figures total equity"]
+    queries: ["Total equity consolidated balance sheet", "Equity statement of financial position", "Financial key figures total equity"]
     label: Total equity
     category: financial
     dimension: money

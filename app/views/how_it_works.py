@@ -12,10 +12,11 @@ st.title("⚙️ How it works")
 STEPS = [
     ("1 · Parse", "Docling reads every PDF on a GPU of the DTU HPC cluster and recognises "
                   "headings and tables (PyMuPDF as a fast baseline)."),
-    ("2 · Chunk", "Reports are split into ~500-token passages; each table is kept whole "
-                  "(or split by rows with its header repeated)."),
-    ("3 · Index", "Each passage gets an embedding (bge-small) in FAISS plus a BM25 keyword "
-                  "index; both rankings are fused with Reciprocal Rank Fusion."),
+    ("2 · Chunk", "Reports are split into ~500-token passages; each table is kept whole, "
+                  "and every table row is also indexed as a short labelled statement."),
+    ("3 · Search", "Embeddings (bge-small) in FAISS plus BM25 keywords, fused with Reciprocal "
+                   "Rank Fusion; the evaluation decides whether a reranker and a section "
+                   "prior are switched on."),
     ("4 · Extract", "For each KPI the best passages go to Claude, which answers in a fixed "
                     "JSON format: value, unit, page and a verbatim quote."),
     ("5 · Verify", "Code checks that the quote is really in the passage and the number in "
@@ -32,8 +33,11 @@ for i, (title, text) in enumerate(STEPS):
 st.subheader("What the search index contains")
 st.plotly_chart(chunks_per_report_chart(s.per_report, theme_mode()), width="stretch",
                 config={"displayModeBar": False})
-st.caption(f"{s.n_chunks:,} passages, {s.n_table_chunks:,} of them tables. "
-           f"Embedding model: {s.embedding_model or 'index not built'}.")
+n_rows = int(s.per_report["row_chunks"].sum())
+st.caption(f"{s.n_chunks:,} passages: {s.n_table_chunks:,} whole tables, {n_rows:,} single "
+           "table rows (each row also indexed on its own, e.g. \"Revenue — 2025: 73,244 | "
+           f"2024: 71,034 (DKKm)\") and the rest text. Embedding model: "
+           f"{s.embedding_model or 'index not built'}.")
 
 st.subheader("Tools for AI assistants (MCP)")
 st.write("The same capabilities are published as a Model Context Protocol server, so an "

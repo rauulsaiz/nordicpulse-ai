@@ -59,8 +59,8 @@ PYMUPDF_DIR: Path = PROCESSED_DIR / "pymupdf"
 CHUNKS_DIR: Path = PROCESSED_DIR / "chunks"
 SOURCES: tuple[ChunkSource, ...] = ("docling", "pymupdf_baseline")
 
-STATS_FIELDS = ["id", "n_chunks", "n_table_chunks", "pct_table", "tokens_min", "tokens_mean",
-                "tokens_max", "n_split_tables", "n_chunks_without_page"]
+STATS_FIELDS = ["id", "n_chunks", "n_table_chunks", "pct_table", "n_row_chunks", "tokens_min",
+                "tokens_mean", "tokens_max", "n_split_tables", "n_chunks_without_page"]
 
 
 # --------------------------------------------------------------------------- reports
@@ -415,6 +415,56 @@ def _dedupe_spanning_row(row: list[str]) -> list[str]:
     return row
 
 
+_HAS_LETTERS = re.compile(r"[A-Za-zÀ-ÿ]{3}")
+_SKIP_COLUMNS = {"note", "notes", "esrs reference", "reference"}
+
+
+def row_statements(table: "TableItem", doc: "DoclingDocument") -> list[str]:
+    """One short statement per data row of a table, e.g.
+
+        Revenue — 2025: 73,244 | 2024: 71,034 (Consolidated statement of income; DKKm)
+
+    The row label is the first cell with words (ESRS references such as "// E1-6" and
+    note numbers are skipped); each numeric cell is paired with its column header. The
+    table's first header cell (often the unit, e.g. "DKKm" or "1,000 tCO2e") and caption
+    are appended so the statement stands on its own.
+    """
+    head, body = table_rows(table)
+    if not head or not body:
+        return []
+    header = head[0]
+    caption = " ".join(table.caption_text(doc).split())
+
+    def unit_hint(label_idx: int) -> str:
+        # The label column's header usually states the unit ("DKKm", "mEUR",
+        # "GHG emissions, tonnes CO2e"); fall back to the first useful header cell.
+        for j in (label_idx, *range(len(header))):
+            h = header[j] if j < len(header) else ""
+            if h and h.lower() not in _SKIP_COLUMNS and not re.search(r"\d{4}", h):
+                return h
+        return ""
+
+    out: list[str] = []
+    for row in body:
+        label_idx = next((j for j, cell in enumerate(row)
+                          if cell and _HAS_LETTERS.search(cell) and not cell.startswith("//")),
+                         None)
+        if label_idx is None:
+            continue
+        pairs = []
+        for j in range(label_idx + 1, len(row)):
+            cell = row[j]
+            col = header[j] if j < len(header) else ""
+            if not cell or not re.search(r"\d", cell) or col.strip().lower() in _SKIP_COLUMNS:
+                continue
+            pairs.append(f"{col}: {cell}" if col else cell)
+        if not pairs:
+            continue
+        extra = "; ".join(x for x in (caption, unit_hint(label_idx)) if x)
+        out.append(f"{row[label_idx]} — " + " | ".join(pairs) + (f" ({extra})" if extra else ""))
+    return out
+
+
 def table_bodies(table: "TableItem", doc: "DoclingDocument", header: str, tok: Tokenizer,
                  max_tokens: int) -> tuple[list[str], bool]:
     """Chunk bodies for one table and whether it had to be split by rows.
@@ -466,8 +516,10 @@ def table_bodies(table: "TableItem", doc: "DoclingDocument", header: str, tok: T
 
 
 def chunk_docling_document(doc: "DoclingDocument", info: ReportInfo, tok: Tokenizer,
-                           max_tokens: int = DEFAULT_MAX_TOKENS) -> ChunkingResult:
-    """Chunk one DoclingDocument: HybridChunker for text, row-aware chunks for tables."""
+                           max_tokens: int = DEFAULT_MAX_TOKENS,
+                           row_chunks: bool = True) -> ChunkingResult:
+    """Chunk one DoclingDocument: HybridChunker for text, row-aware chunks for tables,
+    plus (``row_chunks``) one short statement per table row."""
     from docling_core.transforms.chunker.hybrid_chunker import HybridChunker
 
     result = ChunkingResult()
@@ -499,6 +551,9 @@ def chunk_docling_document(doc: "DoclingDocument", info: ReportInfo, tok: Tokeni
         header = context_header(info, path)
         bodies, was_split = table_bodies(table, doc, header, tok, max_tokens)
         result.n_split_tables += was_split
+        if row_chunks:
+            drafts.extend(_Draft("row", path, header, s, start, end)
+                          for s in row_statements(table, doc))
         drafts.extend(_Draft("table", path, header, b, start, end) for b in bodies)
 
     # Rough reading order: by first page; on a page, text chunks before tables.
@@ -605,6 +660,7 @@ def chunk_stats(report_id: str, result: ChunkingResult) -> dict[str, Any]:
         "id": report_id,
         "n_chunks": len(chunks),
         "n_table_chunks": n_tables,
+        "n_row_chunks": sum(c.chunk_type == "row" for c in chunks),
         "pct_table": round(100 * n_tables / len(chunks), 1) if chunks else 0.0,
         "tokens_min": min(tokens),
         "tokens_mean": round(statistics.fmean(tokens), 1),

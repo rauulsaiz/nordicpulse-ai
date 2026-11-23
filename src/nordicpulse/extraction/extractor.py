@@ -105,17 +105,20 @@ class SearchFn(Protocol):
                  chunk_type: str | None) -> list[Any]: ...
 
 
-def retriever_search(retriever: Any = None) -> SearchFn:
-    """Search function backed by the hybrid retriever (default: the Docling chunks)."""
-    if retriever is None:
-        from nordicpulse.retrieval.hybrid import Retriever
+def retriever_search(retriever: Any = None, **options: Any) -> SearchFn:
+    """Search function backed by the retriever (default: the Docling chunks) with the
+    project's default search configuration (hybrid.DEFAULT_SEARCH); ``options`` override
+    it, e.g. ``include_rows=False`` or ``rerank=None`` for ablations."""
+    from nordicpulse.retrieval.hybrid import DEFAULT_SEARCH, Retriever
 
+    if retriever is None:
         retriever = Retriever.load("docling")
+    config = {**DEFAULT_SEARCH, **options}
 
     def search(query: str, k: int, company_id: str, year: int,
                chunk_type: str | None) -> list[Any]:
         hits = retriever.search(query, k=k, company_id=company_id, year=year,
-                                chunk_type=chunk_type)
+                                chunk_type=chunk_type, **config)
         return [h.chunk for h in hits]
 
     return search

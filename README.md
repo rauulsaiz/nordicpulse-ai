@@ -114,6 +114,9 @@ python eval/run_eval.py all           # retrieval + extraction metrics -> eval/r
   passage is understandable on its own, for both the embeddings and the LLM.
 - **Hybrid retrieval** — dense search finds paraphrases, BM25 finds exact terms such as
   "Scope 1"; Reciprocal Rank Fusion combines rankings without comparing their scores.
+- **Row chunks, section prior and reranking** — each table row is also indexed as a short
+  statement; consolidated / key-figure sections are favoured over parent-company and
+  joint-venture notes; a cross-encoder reorders the top 30 (see Results).
 - **The LLM never does arithmetic** — unit conversion, FX (ECB average rate for flows,
   year-end rate for balance-sheet items) and ratios are deterministic code, exposed to
   assistants as MCP tools.
@@ -136,7 +139,38 @@ python eval/run_eval.py all           # retrieval + extraction metrics -> eval/r
 
 ## Results
 
-_To be added after the ground truth is labelled and `eval/run_eval.py all` has run._
+### Retrieval (20 labelled KPI values, development set)
+
+A passage counts as found if it is on a page that states the labelled figure and contains
+the number. One query per KPI, filtered by company and year; laptop CPU timings.
+
+| Configuration | Hit@1 | Hit@3 | Hit@10 | MRR@10 | s / query |
+|---|---|---|---|---|---|
+| PyMuPDF fixed windows · hybrid | 15 % | 30 % | 75 % | 0.31 | 0.1 |
+| Docling chunks · hybrid (starting point) | 5 % | 30 % | 75 % | 0.25 | 0.1 |
+| + one chunk per table row | 35 % | 65 % | 75 % | 0.49 | 0.1 |
+| + section prior (consolidated ↑, parent company / JV ↓) | 40 % | 60 % | 75 % | 0.52 | 0.1 |
+| + MiniLM cross-encoder reranker (**app / MCP**) | 50 % | 65 % | 80 % | 0.60 | 2.7 |
+| + bge-reranker-base instead (best, needs a GPU) | 55 % | 80 % | 85 % | 0.66 | 20+ |
+
+What the extraction LLM receives (several KPI-specific queries, up to 12 passages): the
+labelled figure is in the context for **85 % → 100 %** of the KPIs after the improvements.
+
+Takeaways: whole tables are hard to retrieve for a single figure — indexing each table row
+as a short labelled statement ("Revenue — 2025: 73,244 | 2024: 71,034 (DKKm)") was the
+largest gain. A cross-encoder fixes the ordering; the large bge reranker is best but too
+slow on a laptop CPU, so the interactive tools use the small MiniLM model. Docling's
+structure only pays off together with table-aware chunking (plain hybrid search on
+Docling chunks was no better than on PyMuPDF windows).
+
+Caveats: the 20 values (6 KPIs × 3 companies, 2024-2025) were used while tuning the
+KPI search queries, so they are a development set; the hand-labelled ground truth is the
+held-out test. Full tables: [eval/results/summary.md](eval/results/summary.md).
+
+### Extraction
+
+_To be added after the LLM extraction has run (`python -m nordicpulse.extraction.extractor`,
+then `python eval/run_eval.py all`)._
 
 ## Project layout
 
