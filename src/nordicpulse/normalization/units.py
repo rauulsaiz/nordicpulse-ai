@@ -159,7 +159,9 @@ def _normalize_physical(value: float, unit: str, dimension: Dimension) -> Normal
     if dimension == "energy":
         return Normalized(value * _scaled_factor(key, ENERGY_UNITS, unit, "energy"), "MWh")
     if dimension == "percent":
-        if unit.strip().lower() not in PERCENT_UNITS:
+        # "%" may be followed by what it is a share of: "% of energy consumption".
+        head = re.split(r"\s+(?:of|in)\s+|\s*\(", unit.strip().lower(), maxsplit=1)[0]
+        if head not in PERCENT_UNITS and unit.strip().lower() not in PERCENT_UNITS:
             raise UnitError(f"unknown percent unit {unit!r}")
         return Normalized(value, "%")
     if dimension == "count":

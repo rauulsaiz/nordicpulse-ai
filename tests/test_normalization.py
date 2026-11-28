@@ -61,6 +61,8 @@ def test_parse_money_unit_default_and_errors() -> None:
     (36973, "Number (FTEs)", "count", 36973, "number"),
     (1, "1,000 t CO2e (kt CO2e)", "emissions", 1e3, "tCO2e"),
     (9.34, "Mt CO2e (million t CO2e)", "emissions", 9.34e6, "tCO2e"),
+    (95, "% of energy consumption", "percent", 95, "%"),
+    (35, "% of total energy consumption (renewable energy, all sources)", "percent", 35, "%"),
 ])
 def test_normalize_value(value, unit, dim, expected, out_unit) -> None:
     n = normalize_value(value, unit, dim)
