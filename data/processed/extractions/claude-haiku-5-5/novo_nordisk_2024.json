@@ -1,0 +1,588 @@
+{
+ "report_id": "novo_nordisk_2024",
+ "company_id": "novo_nordisk",
+ "company": "Novo Nordisk",
+ "year": 2024,
+ "model": "claude-haiku-5-5",
+ "target_currency": "EUR",
+ "kpis": {
+  "revenue": {
+   "kpi": "revenue",
+   "company_id": "novo_nordisk",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 290403.0,
+    "unit": "DKK million",
+    "period": "FY2024",
+    "definition_as_reported": "Net sales",
+    "source_chunk_id": "docling:novo_nordisk_2024:00992",
+    "source_quote": "Net sales — 2024: 290,403 | 2023: 232,261 | 2022: 176,954 (DKK million)",
+    "confidence": "high",
+    "notes": "Group consolidated net sales from the income statement; Novo Nordisk reports net sales as its revenue line. Figure matches the group total in the operating segments table (Total 2024: 290,403)."
+   },
+   "source_page_start": 102,
+   "source_page_end": 102,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 38933.68562435706,
+   "normalized_unit": "million EUR",
+   "fx_rate": 0.1340677803753992,
+   "retrieved_chunk_ids": [
+    "docling:novo_nordisk_2024:00983",
+    "docling:novo_nordisk_2024:00970",
+    "docling:novo_nordisk_2024:00969",
+    "docling:novo_nordisk_2024:01129",
+    "docling:novo_nordisk_2024:01142",
+    "docling:novo_nordisk_2024:01128",
+    "docling:novo_nordisk_2024:00978",
+    "docling:novo_nordisk_2024:00992",
+    "docling:novo_nordisk_2024:01138",
+    "docling:novo_nordisk_2024:00995",
+    "docling:novo_nordisk_2024:01120"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 3992,
+   "output_tokens": 201,
+   "error": null
+  },
+  "ebit": {
+   "kpi": "ebit",
+   "company_id": "novo_nordisk",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 128339.0,
+    "unit": "DKK million",
+    "period": "FY2024",
+    "definition_as_reported": "Operating profit (EBIT) IFRS",
+    "source_chunk_id": "docling:novo_nordisk_2024:00999",
+    "source_quote": "Operating profit — 2024: 128,339 | 2023: 102,574 | 2022: 74,809 (DKK million)",
+    "confidence": "high",
+    "notes": "Same value appears in the EBITDA table (docling:novo_nordisk_2024:01910) as 'Operating profit (EBIT) IFRS'. Figure matches the income statement operating profit line."
+   },
+   "source_page_start": 102,
+   "source_page_end": 102,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 17206.124865598358,
+   "normalized_unit": "million EUR",
+   "fx_rate": 0.1340677803753992,
+   "retrieved_chunk_ids": [
+    "docling:novo_nordisk_2024:01910",
+    "docling:novo_nordisk_2024:00999",
+    "docling:novo_nordisk_2024:00982",
+    "docling:novo_nordisk_2024:01974",
+    "docling:novo_nordisk_2024:01148",
+    "docling:novo_nordisk_2024:01923",
+    "docling:novo_nordisk_2024:01925",
+    "docling:novo_nordisk_2024:01905",
+    "docling:novo_nordisk_2024:01931"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 3095,
+   "output_tokens": 216,
+   "error": null
+  },
+  "net_profit": {
+   "kpi": "net_profit",
+   "company_id": "novo_nordisk",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 100988.0,
+    "unit": "DKK million",
+    "period": "FY2024",
+    "definition_as_reported": "Net profit",
+    "source_chunk_id": "docling:novo_nordisk_2024:01008",
+    "source_quote": "Net profit — 2024: 100,988 | 2023: 83,683 | 2022: 55,525 (DKK million)",
+    "confidence": "high",
+    "notes": "Group income statement figure for the year ended 31 December 2024; same value appears in cash flow statement and the cash flow/net profit reconciliation. Not to be confused with operating profit after tax (101,901)."
+   },
+   "source_page_start": 102,
+   "source_page_end": 102,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 13539.237004550816,
+   "normalized_unit": "million EUR",
+   "fx_rate": 0.1340677803753992,
+   "retrieved_chunk_ids": [
+    "docling:novo_nordisk_2024:01002",
+    "docling:novo_nordisk_2024:00994",
+    "docling:novo_nordisk_2024:01008",
+    "docling:novo_nordisk_2024:01020",
+    "docling:novo_nordisk_2024:01974",
+    "docling:novo_nordisk_2024:01973",
+    "docling:novo_nordisk_2024:01888",
+    "docling:novo_nordisk_2024:01884",
+    "docling:novo_nordisk_2024:01931",
+    "docling:novo_nordisk_2024:01930",
+    "docling:novo_nordisk_2024:01932"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 3156,
+   "output_tokens": 205,
+   "error": null
+  },
+  "operating_cash_flow": {
+   "kpi": "operating_cash_flow",
+   "company_id": "novo_nordisk",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 120968.0,
+    "unit": "DKK million",
+    "period": "FY2024",
+    "definition_as_reported": "Net cash generated from operating activities IFRS",
+    "source_chunk_id": "docling:novo_nordisk_2024:01972",
+    "source_quote": "Net cash generated from operating activities IFRS — 2024: 120,968 | 2023: 108,908 | 2022: 78,887 (DKK million)",
+    "confidence": "high",
+    "notes": "Value taken from the KPI table row 'Net cash generated from operating activities IFRS' (DKK million, 2024 column). The table also shows the ratio of this to net profit (119.8%), which was not used as the KPI value. Figure is as reported in the KPI table; the statutory cash flow statement line was not among the excerpts."
+   },
+   "source_page_start": 137,
+   "source_page_end": 137,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 16217.91125645129,
+   "normalized_unit": "million EUR",
+   "fx_rate": 0.1340677803753992,
+   "retrieved_chunk_ids": [
+    "docling:novo_nordisk_2024:01974",
+    "docling:novo_nordisk_2024:01976",
+    "docling:novo_nordisk_2024:01972",
+    "docling:novo_nordisk_2024:01979",
+    "docling:novo_nordisk_2024:01978"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 2511,
+   "output_tokens": 267,
+   "error": null
+  },
+  "total_assets": {
+   "kpi": "total_assets",
+   "company_id": "novo_nordisk",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 465795.0,
+    "unit": "DKK million",
+    "period": "31 December 2024",
+    "definition_as_reported": "Total assets",
+    "source_chunk_id": "docling:novo_nordisk_2024:01064",
+    "source_quote": "Total assets — 2024: 465,795 | 2023: 314,486 (DKK million)",
+    "confidence": "high",
+    "notes": "Value taken from the 2024 column of the consolidated balance sheet at 31 December; the 2023 comparative (314,486) was not used."
+   },
+   "source_page_start": 104,
+   "source_page_end": 104,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 62457.42712328032,
+   "normalized_unit": "million EUR",
+   "fx_rate": 0.13408780069189305,
+   "retrieved_chunk_ids": [
+    "docling:novo_nordisk_2024:01064",
+    "docling:novo_nordisk_2024:01063",
+    "docling:novo_nordisk_2024:01055",
+    "docling:novo_nordisk_2024:01608",
+    "docling:novo_nordisk_2024:01619",
+    "docling:novo_nordisk_2024:00985",
+    "docling:novo_nordisk_2024:01629",
+    "docling:novo_nordisk_2024:01635",
+    "docling:novo_nordisk_2024:01054"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 2676,
+   "output_tokens": 175,
+   "error": null
+  },
+  "total_equity": {
+   "kpi": "total_equity",
+   "company_id": "novo_nordisk",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 143486.0,
+    "unit": "DKK million",
+    "period": "31 December 2024",
+    "definition_as_reported": "Total equity",
+    "source_chunk_id": "docling:novo_nordisk_2024:01070",
+    "source_quote": "Total equity — 2024: 143,486 | 2023: 106,561 (DKK million)",
+    "confidence": "high",
+    "notes": "Balance sheet at 31 December 2024. Corroborated by the equity statement end-of-year total of 143,486 (excerpt 01098). The excerpts do not separately show non-controlling interests, so the reported total equity is taken as the figure including them."
+   },
+   "source_page_start": 104,
+   "source_page_end": 104,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 19239.722170076966,
+   "normalized_unit": "million EUR",
+   "fx_rate": 0.13408780069189305,
+   "retrieved_chunk_ids": [
+    "docling:novo_nordisk_2024:01085",
+    "docling:novo_nordisk_2024:01070",
+    "docling:novo_nordisk_2024:00969",
+    "docling:novo_nordisk_2024:00970",
+    "docling:novo_nordisk_2024:01096",
+    "docling:novo_nordisk_2024:01097",
+    "docling:novo_nordisk_2024:01091",
+    "docling:novo_nordisk_2024:01090",
+    "docling:novo_nordisk_2024:01095",
+    "docling:novo_nordisk_2024:01098",
+    "docling:novo_nordisk_2024:01920",
+    "docling:novo_nordisk_2024:01093"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 3958,
+   "output_tokens": 358,
+   "error": null
+  },
+  "employees": {
+   "kpi": "employees",
+   "company_id": "novo_nordisk",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 77349.0,
+    "unit": "Number (headcount)",
+    "period": "31 December 2024",
+    "definition_as_reported": "Year-end employees (total)",
+    "source_chunk_id": "docling:novo_nordisk_2024:01233",
+    "source_quote": "Year-end employees (total) — 2024: 77,349 | 2023: 64,319 | 2022: 55,185 (Number)",
+    "confidence": "high",
+    "notes": "Year-end headcount, not FTE. The report's definition (chunk 00656) says headcount of all employees at year-end, excluding externals, employees on unpaid leave, interns, thesis employees and substitutes. The year-end full-time employee figure of 76,302 is a separate FTE-based measure and was not used."
+   },
+   "source_page_start": 110,
+   "source_page_end": 110,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 77349.0,
+   "normalized_unit": "number",
+   "fx_rate": null,
+   "retrieved_chunk_ids": [
+    "docling:novo_nordisk_2024:01233",
+    "docling:novo_nordisk_2024:01232",
+    "docling:novo_nordisk_2024:01234",
+    "docling:novo_nordisk_2024:01231",
+    "docling:novo_nordisk_2024:00656"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 2353,
+   "output_tokens": 364,
+   "error": null
+  },
+  "scope1_emissions": {
+   "kpi": "scope1_emissions",
+   "company_id": "novo_nordisk",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 85.0,
+    "unit": "1,000 tonnes CO2e",
+    "period": "FY2024",
+    "definition_as_reported": "Scope 1 GHG emissions",
+    "source_chunk_id": "docling:novo_nordisk_2024:00293",
+    "source_quote": "Scope 1 GHG emissions — Unit: 1,000 tonnes CO2e | Table: 2.1.1 | 2024: 85 | 2023: 78 | 2022: 76",
+    "confidence": "high",
+    "notes": "Value is reported in thousands of tonnes CO2e (85 thousand tonnes). Not restated in the excerpts; the 2024 column was taken, not the 2023 comparative of 78."
+   },
+   "source_page_start": 48,
+   "source_page_end": 48,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 85000.0,
+   "normalized_unit": "tCO2e",
+   "fx_rate": null,
+   "retrieved_chunk_ids": [
+    "docling:novo_nordisk_2024:00363",
+    "docling:novo_nordisk_2024:00293",
+    "docling:novo_nordisk_2024:00294",
+    "docling:novo_nordisk_2024:00377",
+    "docling:novo_nordisk_2024:00393",
+    "docling:novo_nordisk_2024:00361",
+    "docling:novo_nordisk_2024:00362"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 3060,
+   "output_tokens": 240,
+   "error": null
+  },
+  "scope2_emissions_market": {
+   "kpi": "scope2_emissions_market",
+   "company_id": "novo_nordisk",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 16.0,
+    "unit": "1,000 tCO2e",
+    "period": "FY2024",
+    "definition_as_reported": "Scope 2 GHG emissions - market-based",
+    "source_chunk_id": "docling:novo_nordisk_2024:00364",
+    "source_quote": "Scope 2 GHG emissions - market-based — Unit: 1,000 tCO2e | 2024: 16 | 2023: 15 | 2022: 16 | % change: 7%",
+    "confidence": "high",
+    "notes": "Value given in thousands of tCO2e as printed; the same figure of 16 (1,000 tonnes CO2e) appears in excerpt 00294. Figure is rounded in the report, so no further precision is available."
+   },
+   "source_page_start": 58,
+   "source_page_end": 58,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 16000.0,
+   "normalized_unit": "tCO2e",
+   "fx_rate": null,
+   "retrieved_chunk_ids": [
+    "docling:novo_nordisk_2024:00366",
+    "docling:novo_nordisk_2024:00294",
+    "docling:novo_nordisk_2024:00364",
+    "docling:novo_nordisk_2024:00394",
+    "docling:novo_nordisk_2024:00384",
+    "docling:novo_nordisk_2024:00381"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 2769,
+   "output_tokens": 245,
+   "error": null
+  },
+  "scope3_emissions": {
+   "kpi": "scope3_emissions",
+   "company_id": "novo_nordisk",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 2160.0,
+    "unit": "1,000 tonnes CO2e",
+    "period": "FY2024",
+    "definition_as_reported": "Scope 3 GHG emissions",
+    "source_chunk_id": "docling:novo_nordisk_2024:00367",
+    "source_quote": "Scope 3 GHG emissions — Unit: 1,000 tCO2e | 2024: 2,160 | 2023: 1,743 | % change: 24%",
+    "confidence": "high",
+    "notes": "Same figure (2,160) appears in key ESG metrics table 2.1.1 with unit given as 1,000 tonnes CO2e; units are equivalent. Value reported in thousand tonnes, not converted to tonnes (would be 2,160,000 tCO2e). Prior year 2023 figure of 1,743 not used."
+   },
+   "source_page_start": 58,
+   "source_page_end": 58,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 2160000.0,
+   "normalized_unit": "tCO2e",
+   "fx_rate": null,
+   "retrieved_chunk_ids": [
+    "docling:novo_nordisk_2024:00295",
+    "docling:novo_nordisk_2024:00377",
+    "docling:novo_nordisk_2024:00294",
+    "docling:novo_nordisk_2024:00361",
+    "docling:novo_nordisk_2024:00395",
+    "docling:novo_nordisk_2024:00367",
+    "docling:novo_nordisk_2024:00366"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 2881,
+   "output_tokens": 277,
+   "error": null
+  },
+  "energy_consumption": {
+   "kpi": "energy_consumption",
+   "company_id": "novo_nordisk",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 1400228.0,
+    "unit": "MWh",
+    "period": "FY2024",
+    "definition_as_reported": "Total energy consumption related to own operations",
+    "source_chunk_id": "docling:novo_nordisk_2024:00391",
+    "source_quote": "Total energy consumption related to own operations 12 | MWh | 1,400,228 | 1,051,111 | 1,021,389",
+    "confidence": "high",
+    "notes": "Energy consumption includes fuel in leased vehicles (scope enlarged in 2024, so not directly comparable to 2023 figure of 1,051,111 MWh). Footnote 12 states this equals total energy consumption from activities in high climate impact sectors. Value reported in MWh as printed."
+   },
+   "source_page_start": 58,
+   "source_page_end": 58,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 1400228.0,
+   "normalized_unit": "MWh",
+   "fx_rate": null,
+   "retrieved_chunk_ids": [
+    "docling:novo_nordisk_2024:00391",
+    "docling:novo_nordisk_2024:00390",
+    "docling:novo_nordisk_2024:00388",
+    "docling:novo_nordisk_2024:00387",
+    "docling:novo_nordisk_2024:00398",
+    "docling:novo_nordisk_2024:00359",
+    "docling:novo_nordisk_2024:01179"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 3722,
+   "output_tokens": 246,
+   "error": null
+  },
+  "renewable_energy_share": {
+   "kpi": "renewable_energy_share",
+   "company_id": "novo_nordisk",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 54.0,
+    "unit": "%",
+    "period": "FY2024",
+    "definition_as_reported": "Percentage of renewable sources in total energy consumption",
+    "source_chunk_id": "docling:novo_nordisk_2024:00391",
+    "source_quote": "| Percentage of renewable sources in total energy consumption | % | 54% | - | - |",
+    "confidence": "high",
+    "notes": "This is share of renewable sources in total energy consumption (own operations, including fuels, steam, heat, electricity), not renewable electricity share alone. Renewable classification is conservative: only contractually specified renewable energy counts; biomass steam/heat excluded. Total energy consumption 1,400,228 MWh in 2024. Energy consumption 2024 is shown with a scope change (car fuel now included), so not directly comparable to prior years."
+   },
+   "source_page_start": 58,
+   "source_page_end": 58,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 54.0,
+   "normalized_unit": "%",
+   "fx_rate": null,
+   "retrieved_chunk_ids": [
+    "docling:novo_nordisk_2024:01873",
+    "docling:novo_nordisk_2024:00389",
+    "docling:novo_nordisk_2024:00391",
+    "docling:novo_nordisk_2024:01429",
+    "docling:novo_nordisk_2024:00399",
+    "docling:novo_nordisk_2024:00359",
+    "docling:novo_nordisk_2024:00392",
+    "docling:novo_nordisk_2024:01096"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 3621,
+   "output_tokens": 280,
+   "error": null
+  },
+  "women_in_management": {
+   "kpi": "women_in_management",
+   "company_id": "novo_nordisk",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 46.0,
+    "unit": "%",
+    "period": "FY2024",
+    "definition_as_reported": "Gender in leadership positions (overall), Women",
+    "source_chunk_id": "docling:novo_nordisk_2024:00711",
+    "source_quote": "Gender in leadership positions (overall) — Men / 2024: 54 | Men / 2023: 54 | Men / 2022: 56 | Women / 2024: 46 | Women / 2023: 46 | Women / 2022: 44",
+    "confidence": "high",
+    "notes": "Overall leadership positions (directors, managers, team leaders and senior leadership). Share of women in senior leadership positions was 42% for 2024 (not used). Corroborated by the 'Inclusive workplace' text in docling:novo_nordisk_2024:00696, which states women account for 46% in leadership positions. The 2024 column was read from the table, not the 2023 comparative."
+   },
+   "source_page_start": 87,
+   "source_page_end": 87,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 46.0,
+   "normalized_unit": "%",
+   "fx_rate": null,
+   "retrieved_chunk_ids": [
+    "docling:novo_nordisk_2024:00711",
+    "docling:novo_nordisk_2024:00713",
+    "docling:novo_nordisk_2024:01674",
+    "docling:novo_nordisk_2024:00696",
+    "docling:novo_nordisk_2024:01140",
+    "docling:novo_nordisk_2024:00702",
+    "docling:novo_nordisk_2024:00712",
+    "docling:novo_nordisk_2024:01676",
+    "docling:novo_nordisk_2024:01673"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 3547,
+   "output_tokens": 477,
+   "error": null
+  },
+  "lost_time_injury_rate": {
+   "kpi": "lost_time_injury_rate",
+   "company_id": "novo_nordisk",
+   "year": 2024,
+   "answer": {
+    "found": false,
+    "value": null,
+    "unit": null,
+    "period": null,
+    "definition_as_reported": null,
+    "source_chunk_id": null,
+    "source_quote": null,
+    "confidence": "medium",
+    "notes": "The excerpts do not state a lost-time injury rate. The closest figure is 'Rate of recordable work-related accidents' of 1.2 accidents per million hours worked for 2024 (excerpt docling:novo_nordisk_2024:00685), but recordable accidents are a broader category than lost-time injuries, so it is not substituted here. No lost-time basis is given."
+   },
+   "source_page_start": null,
+   "source_page_end": null,
+   "checks": {
+    "chunk_in_context": false,
+    "quote_in_chunk": false,
+    "value_in_quote": false,
+    "unit_parsed": false
+   },
+   "normalized_value": null,
+   "normalized_unit": null,
+   "fx_rate": null,
+   "retrieved_chunk_ids": [
+    "docling:novo_nordisk_2024:01477",
+    "docling:novo_nordisk_2024:01438",
+    "docling:novo_nordisk_2024:01250",
+    "docling:novo_nordisk_2024:01234",
+    "docling:novo_nordisk_2024:01246",
+    "docling:novo_nordisk_2024:00685",
+    "docling:novo_nordisk_2024:00681",
+    "docling:novo_nordisk_2024:00680",
+    "docling:novo_nordisk_2024:01118",
+    "docling:novo_nordisk_2024:01247"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 3803,
+   "output_tokens": 526,
+   "error": null
+  }
+ }
+}

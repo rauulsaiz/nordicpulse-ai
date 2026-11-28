@@ -1,0 +1,590 @@
+{
+ "report_id": "orsted_2024",
+ "company_id": "orsted",
+ "company": "Ørsted",
+ "year": 2024,
+ "model": "claude-haiku-5-5",
+ "target_currency": "EUR",
+ "kpis": {
+  "revenue": {
+   "kpi": "revenue",
+   "company_id": "orsted",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 71034.0,
+    "unit": "DKK million",
+    "period": "FY2024",
+    "definition_as_reported": "Revenue",
+    "source_chunk_id": "docling:orsted_2024:01917",
+    "source_quote": "Revenue — 2024: 71,034 | 2023: 79,255 (DKKm)",
+    "confidence": "high",
+    "notes": "Consolidated total revenue for 2024 as shown in the consolidated statement of income; the 2023 comparative (79,255) was not used. Total revenue of 71,034 is consistent with the segment total revenue table (chunk 02216/02210)."
+   },
+   "source_page_start": 159,
+   "source_page_end": 159,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 9523.370711186108,
+   "normalized_unit": "million EUR",
+   "fx_rate": 0.1340677803753992,
+   "retrieved_chunk_ids": [
+    "docling:orsted_2024:01882",
+    "docling:orsted_2024:01917",
+    "docling:orsted_2024:01886",
+    "docling:orsted_2024:02840",
+    "docling:orsted_2024:02215",
+    "docling:orsted_2024:02214",
+    "docling:orsted_2024:02940",
+    "docling:orsted_2024:02213",
+    "docling:orsted_2024:02207",
+    "docling:orsted_2024:02216",
+    "docling:orsted_2024:02210"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 3633,
+   "output_tokens": 205,
+   "error": null
+  },
+  "ebit": {
+   "kpi": "ebit",
+   "company_id": "orsted",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 6171.0,
+    "unit": "DKKm",
+    "period": "FY2024",
+    "definition_as_reported": "Operating profit (loss) (EBIT)",
+    "source_chunk_id": "docling:orsted_2024:01927",
+    "source_quote": "Operating profit (loss) (EBIT) — 2024: 6,171 | 2023: (17,853) (DKKm)",
+    "confidence": "high",
+    "notes": "Consolidated statement of income figure for 2024; 2023 comparative of (17,853) not used. Same value confirmed in five-year summary."
+   },
+   "source_page_start": 159,
+   "source_page_end": 159,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 827.3322726965886,
+   "normalized_unit": "million EUR",
+   "fx_rate": 0.1340677803753992,
+   "retrieved_chunk_ids": [
+    "docling:orsted_2024:01927",
+    "docling:orsted_2024:01924",
+    "docling:orsted_2024:00311",
+    "docling:orsted_2024:02145",
+    "docling:orsted_2024:02177"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 2297,
+   "output_tokens": 192,
+   "error": null
+  },
+  "net_profit": {
+   "kpi": "net_profit",
+   "company_id": "orsted",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 16.0,
+    "unit": "DKKm",
+    "period": "FY2024",
+    "definition_as_reported": "Profit (loss) for the year",
+    "source_chunk_id": "docling:orsted_2024:01934",
+    "source_quote": "Profit (loss) for the year — 2024: 16 | 2023: (20,182) (DKKm)",
+    "confidence": "high",
+    "notes": "This is the group total profit for the year. The attributable portion to shareholders in Ørsted A/S is (923) DKKm per docling:orsted_2024:01935, which is not used here. The five-year summary (docling:orsted_2024:00316) shows the same 2024 figure of 16."
+   },
+   "source_page_start": 159,
+   "source_page_end": 159,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 2.1450844860063873,
+   "normalized_unit": "million EUR",
+   "fx_rate": 0.1340677803753992,
+   "retrieved_chunk_ids": [
+    "docling:orsted_2024:02658",
+    "docling:orsted_2024:01935",
+    "docling:orsted_2024:01934",
+    "docling:orsted_2024:02642",
+    "docling:orsted_2024:00316",
+    "docling:orsted_2024:01908",
+    "docling:orsted_2024:02650",
+    "docling:orsted_2024:02666",
+    "docling:orsted_2024:02654"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 2743,
+   "output_tokens": 404,
+   "error": null
+  },
+  "operating_cash_flow": {
+   "kpi": "operating_cash_flow",
+   "company_id": "orsted",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 18356.0,
+    "unit": "DKKm",
+    "period": "FY2024",
+    "definition_as_reported": "Cash flows from operating activities",
+    "source_chunk_id": "docling:orsted_2024:00260",
+    "source_quote": "Cash flows from operating activities — 2024: 18,356 | 2023: 28,532 | %: (36 %) (Cash flow and net debt DKKm)",
+    "confidence": "high",
+    "notes": "Same figure of 18,356 DKKm for 2024 also appears in excerpt docling:orsted_2024:02054 (consolidated statement of cash flows). The 2023 comparative 28,532 was not used. The percentage change (36 %) is not the KPI value."
+   },
+   "source_page_start": 34,
+   "source_page_end": 34,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 2460.948176570828,
+   "normalized_unit": "million EUR",
+   "fx_rate": 0.1340677803753992,
+   "retrieved_chunk_ids": [
+    "docling:orsted_2024:02054",
+    "docling:orsted_2024:00390",
+    "docling:orsted_2024:00260",
+    "docling:orsted_2024:00404",
+    "docling:orsted_2024:02038",
+    "docling:orsted_2024:00276"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 2724,
+   "output_tokens": 241,
+   "error": null
+  },
+  "total_assets": {
+   "kpi": "total_assets",
+   "company_id": "orsted",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 298786.0,
+    "unit": "DKKm",
+    "period": "31 December 2024",
+    "definition_as_reported": "Assets",
+    "source_chunk_id": "docling:orsted_2024:01983",
+    "source_quote": "Assets — 2024: 298,786 | 2023: 281,136 (Assets DKKm)",
+    "confidence": "high",
+    "notes": "Total assets as the 'Assets' line of the consolidated statement of financial position; the excerpt labels the line 'Assets' with DKKm scale taken from the table caption. Prior year 2023 value (281,136) not used."
+   },
+   "source_page_start": 160,
+   "source_page_end": 160,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 40063.55761752796,
+   "normalized_unit": "million EUR",
+   "fx_rate": 0.13408780069189305,
+   "retrieved_chunk_ids": [
+    "docling:orsted_2024:03048",
+    "docling:orsted_2024:03058",
+    "docling:orsted_2024:02868",
+    "docling:orsted_2024:01983",
+    "docling:orsted_2024:01982",
+    "docling:orsted_2024:01975",
+    "docling:orsted_2024:02735",
+    "docling:orsted_2024:02486",
+    "docling:orsted_2024:03046",
+    "docling:orsted_2024:01972",
+    "docling:orsted_2024:01979",
+    "docling:orsted_2024:03054"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 3637,
+   "output_tokens": 200,
+   "error": null
+  },
+  "total_equity": {
+   "kpi": "total_equity",
+   "company_id": "orsted",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 93484.0,
+    "unit": "DKKm",
+    "period": "31 December 2024",
+    "definition_as_reported": "Equity",
+    "source_chunk_id": "docling:orsted_2024:01991",
+    "source_quote": "Equity — 2024: 93,484 | 2023: 77,791 (Equity and liabilities DKKm)",
+    "confidence": "medium",
+    "notes": "The balance sheet line is labelled 'Equity' and the excerpt does not show a split between shareholders of Ørsted A/S and non-controlling interests. It is taken as total equity including NCI, consistent with the 'Equity and liabilities' total, but this is not confirmed by an explicit 'Total equity' label in the excerpts."
+   },
+   "source_page_start": 160,
+   "source_page_end": 160,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 12535.06395988093,
+   "normalized_unit": "million EUR",
+   "fx_rate": 0.13408780069189305,
+   "retrieved_chunk_ids": [
+    "docling:orsted_2024:02868",
+    "docling:orsted_2024:02865",
+    "docling:orsted_2024:02873",
+    "docling:orsted_2024:01991",
+    "docling:orsted_2024:02012",
+    "docling:orsted_2024:01998",
+    "docling:orsted_2024:02886",
+    "docling:orsted_2024:02895",
+    "docling:orsted_2024:02182",
+    "docling:orsted_2024:02029",
+    "docling:orsted_2024:02579",
+    "docling:orsted_2024:02028"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 3512,
+   "output_tokens": 665,
+   "error": null
+  },
+  "employees": {
+   "kpi": "employees",
+   "company_id": "orsted",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 8407.0,
+    "unit": "number (headcount)",
+    "period": "31 December 2024",
+    "definition_as_reported": "Total number of employees (as of 31 December)",
+    "source_chunk_id": "docling:orsted_2024:01657",
+    "source_quote": "Total number of employees (as of 31 December) — 2024: 8,407 | 2023: 9,073 | Δ: (7 %) (Number of employees)",
+    "confidence": "medium",
+    "notes": "Year-end headcount, as the report states it moved to headcount reporting under ESRS. The five-year summary (docling:orsted_2024:00360) shows 8,278 for end-of-year 2024 labelled as FTE, and the quarterly table shows 8,278 for Q4 2024 as FTE, so the headcount and FTE figures differ. Average FTE for 2024 was 8,496, which is not the year-end figure. The 8,407 headcount is chosen because it is the year-end headcount figure in the People section."
+   },
+   "source_page_start": 133,
+   "source_page_end": 133,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 8407.0,
+   "normalized_unit": "number",
+   "fx_rate": null,
+   "retrieved_chunk_ids": [
+    "docling:orsted_2024:00360",
+    "docling:orsted_2024:02326",
+    "docling:orsted_2024:01657",
+    "docling:orsted_2024:02320",
+    "docling:orsted_2024:02280",
+    "docling:orsted_2024:01653",
+    "docling:orsted_2024:00566",
+    "docling:orsted_2024:01655"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 2824,
+   "output_tokens": 596,
+   "error": null
+  },
+  "scope1_emissions": {
+   "kpi": "scope1_emissions",
+   "company_id": "orsted",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 733299.0,
+    "unit": "tonnes CO2e",
+    "period": "FY2024",
+    "definition_as_reported": "Direct GHG emissions (scope 1)",
+    "source_chunk_id": "docling:orsted_2024:01133",
+    "source_quote": "Direct GHG emissions (scope 1) — 2024: 733,299 | 2023: 1,584,822 | Δ: (54 %) (Greenhouse gas (GHG emissions), tonnes CO2e)",
+    "confidence": "medium",
+    "notes": "Excerpt docling:orsted_2024:01154 shows 'Scope 1 emissions — 2024: 30,635' in the same table, which conflicts with 733,299. The 733,299 figure is consistent with the narrative stating a 54% decrease from 2023 (1,584,822 to 733,299 is about -54%), so it is selected. The 30,635 figure may be a different sub-category or a parsing error and was not used. Unit scale taken from the table caption (tonnes CO2e)."
+   },
+   "source_page_start": 94,
+   "source_page_end": 94,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 733299.0,
+   "normalized_unit": "tCO2e",
+   "fx_rate": null,
+   "retrieved_chunk_ids": [
+    "docling:orsted_2024:01154",
+    "docling:orsted_2024:01155",
+    "docling:orsted_2024:01156",
+    "docling:orsted_2024:01133",
+    "docling:orsted_2024:01163",
+    "docling:orsted_2024:01128"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 2610,
+   "output_tokens": 624,
+   "error": null
+  },
+  "scope2_emissions_market": {
+   "kpi": "scope2_emissions_market",
+   "company_id": "orsted",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 875.0,
+    "unit": "tCO2e",
+    "period": "FY2024",
+    "definition_as_reported": "Indirect GHG emissions (scope 2), market-based",
+    "source_chunk_id": "docling:orsted_2024:01136",
+    "source_quote": "Indirect GHG emissions (scope 2), market-based 1 — 2024: 875 | 2023: 701 | Δ: 25 %",
+    "confidence": "medium",
+    "notes": "Conflicting figure: another excerpt (docling:orsted_2024:01156) lists 'Scope 2 emissions (market-based) 5 — 2024: 10,063' with no comparative. I chose the 875 row because it sits in the same comparative table as the location-based scope 2 row (58,925) and includes the 2023 comparative, but the 10,063 figure could not be ruled out from the excerpts. Unit taken from the table header (tonnes CO2e); the value is shown as printed with no scaling."
+   },
+   "source_page_start": 94,
+   "source_page_end": 94,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 875.0,
+   "normalized_unit": "tCO2e",
+   "fx_rate": null,
+   "retrieved_chunk_ids": [
+    "docling:orsted_2024:01156",
+    "docling:orsted_2024:01136",
+    "docling:orsted_2024:01148",
+    "docling:orsted_2024:01167",
+    "docling:orsted_2024:01164",
+    "docling:orsted_2024:01160",
+    "docling:orsted_2024:01168",
+    "docling:orsted_2024:01135"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 2898,
+   "output_tokens": 1222,
+   "error": null
+  },
+  "scope3_emissions": {
+   "kpi": "scope3_emissions",
+   "company_id": "orsted",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 9043386.0,
+    "unit": "tonnes CO2e",
+    "period": "2024",
+    "definition_as_reported": "Indirect GHG emissions (scope 3)",
+    "source_chunk_id": "docling:orsted_2024:01137",
+    "source_quote": "Indirect GHG emissions (scope 3) — 2024: 9,043,386 | 2023: 5,631,417 | Δ: 61 % (Greenhouse gas (GHG emissions), tonnes CO2e)",
+    "confidence": "medium",
+    "notes": "Taken as the total Scope 3 figure. A separate ESRS entity-specification row reports Scope 3 (excl. gas sales) of 5,011,209 tonnes CO2e for 2024; that is a narrower subset and was not used. The table header gives no explicit scale, but the row states tonnes CO2e."
+   },
+   "source_page_start": 94,
+   "source_page_end": 94,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 9043386.0,
+   "normalized_unit": "tCO2e",
+   "fx_rate": null,
+   "retrieved_chunk_ids": [
+    "docling:orsted_2024:01154",
+    "docling:orsted_2024:01155",
+    "docling:orsted_2024:01137",
+    "docling:orsted_2024:01150",
+    "docling:orsted_2024:01156"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 2321,
+   "output_tokens": 457,
+   "error": null
+  },
+  "energy_consumption": {
+   "kpi": "energy_consumption",
+   "company_id": "orsted",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 16005467.0,
+    "unit": "MWh",
+    "period": "FY2024",
+    "definition_as_reported": "Total energy consumption",
+    "source_chunk_id": "docling:orsted_2024:01126",
+    "source_quote": "| // E1-5, 37 | Total energy consumption | MWh | 16,005,467 | 15,568,442 | 3 % |",
+    "confidence": "high",
+    "notes": "Value taken from the 2024 column of the ESRS E1-5 energy consumption table, reported in MWh. Same figure appears in excerpt 01120. Prior year 2023 restated/comparative value not used."
+   },
+   "source_page_start": 93,
+   "source_page_end": 93,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 16005467.0,
+   "normalized_unit": "MWh",
+   "fx_rate": null,
+   "retrieved_chunk_ids": [
+    "docling:orsted_2024:00356",
+    "docling:orsted_2024:01125",
+    "docling:orsted_2024:01126",
+    "docling:orsted_2024:01120",
+    "docling:orsted_2024:01115",
+    "docling:orsted_2024:01108",
+    "docling:orsted_2024:01105",
+    "docling:orsted_2024:01119",
+    "docling:orsted_2024:00363"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 3716,
+   "output_tokens": 210,
+   "error": null
+  },
+  "renewable_energy_share": {
+   "kpi": "renewable_energy_share",
+   "company_id": "orsted",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 85.0,
+    "unit": "%",
+    "period": "FY2024",
+    "definition_as_reported": "Share of renewable energy consumption",
+    "source_chunk_id": "docling:orsted_2024:01122",
+    "source_quote": "Share of renewable energy consumption — 2024: 85 | 2023: 69 | Δ: 16 %p (Energy consumption)",
+    "confidence": "high",
+    "notes": "This is the share of renewable energy in the company's own energy consumption, which matches the KPI definition. The 97% figure in the five-year summary and the 'Share of renewable energy generation' section is a share of generation, not own consumption, so it was not used. The unit '%' is inferred from the row's percentage-point change and the generation share; the excerpt does not state it explicitly."
+   },
+   "source_page_start": 93,
+   "source_page_end": 93,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 85.0,
+   "normalized_unit": "%",
+   "fx_rate": null,
+   "retrieved_chunk_ids": [
+    "docling:orsted_2024:00363",
+    "docling:orsted_2024:01122",
+    "docling:orsted_2024:01121",
+    "docling:orsted_2024:01105",
+    "docling:orsted_2024:01335",
+    "docling:orsted_2024:01119"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 3009,
+   "output_tokens": 476,
+   "error": null
+  },
+  "women_in_management": {
+   "kpi": "women_in_management",
+   "company_id": "orsted",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 33.0,
+    "unit": "%",
+    "period": "FY2024",
+    "definition_as_reported": "Gender with lowest representation (female), % for People leaders (Diversity, head count)",
+    "source_chunk_id": "docling:orsted_2024:01734",
+    "source_quote": "| Entity spec. | Gender with lowest representation (female), % | 33 | 33 | 0 %p |",
+    "confidence": "medium",
+    "notes": "The company does not label a single 'women in management' KPI. I used the People leaders population as the management measure. Related figures in the same table: Senior directors and above 24% (2024), Group Executive Team 20% (2024). The table has no explicit row labels for these, so the mapping of each percentage to its population is inferred from row order. The figure is the share of the less-represented gender, which is female in all rows. The 2024 value equals the 2023 value (33%)."
+   },
+   "source_page_start": 135,
+   "source_page_end": 135,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 33.0,
+   "normalized_unit": "%",
+   "fx_rate": null,
+   "retrieved_chunk_ids": [
+    "docling:orsted_2024:01724",
+    "docling:orsted_2024:01722",
+    "docling:orsted_2024:01734",
+    "docling:orsted_2024:01628",
+    "docling:orsted_2024:01715",
+    "docling:orsted_2024:00076",
+    "docling:orsted_2024:01612",
+    "docling:orsted_2024:01646",
+    "docling:orsted_2024:03183",
+    "docling:orsted_2024:02318",
+    "docling:orsted_2024:02814"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 5159,
+   "output_tokens": 842,
+   "error": null
+  },
+  "lost_time_injury_rate": {
+   "kpi": "lost_time_injury_rate",
+   "company_id": "orsted",
+   "year": 2024,
+   "answer": {
+    "found": true,
+    "value": 1.5,
+    "unit": "Injuries per million hours worked",
+    "period": "FY2024",
+    "definition_as_reported": "Lost-time injury frequency (LTIF)",
+    "source_chunk_id": "docling:orsted_2024:01754",
+    "source_quote": "| Entity spec. | Lost-time injury frequency (LTIF) | Injuries per million hours worked | 1.5 | 1.4 | 7 % |",
+    "confidence": "high",
+    "notes": "Group total LTIF as reported in the Safety table; the requested lost-time injury rate is reported as LTIF per million hours worked. Not the TRIR (2.7), which is a different measure that also counts medical treatment injuries. Own employees LTIF is 0.8 and contractor employees LTIF is 2.0; these are segment splits and were not used. Basis: 45 lost-time injuries over 30.9 million hours worked, but the LTIF value was taken as printed, not calculated."
+   },
+   "source_page_start": 136,
+   "source_page_end": 136,
+   "checks": {
+    "chunk_in_context": true,
+    "quote_in_chunk": true,
+    "value_in_quote": true,
+    "unit_parsed": true
+   },
+   "normalized_value": 1.5,
+   "normalized_unit": "Injuries per million hours worked",
+   "fx_rate": null,
+   "retrieved_chunk_ids": [
+    "docling:orsted_2024:00361",
+    "docling:orsted_2024:00369",
+    "docling:orsted_2024:02306",
+    "docling:orsted_2024:02452",
+    "docling:orsted_2024:01754",
+    "docling:orsted_2024:01738",
+    "docling:orsted_2024:02305",
+    "docling:orsted_2024:02307",
+    "docling:orsted_2024:02312",
+    "docling:orsted_2024:03120"
+   ],
+   "model": "claude-haiku-5-5",
+   "input_tokens": 4855,
+   "output_tokens": 681,
+   "error": null
+  }
+ }
+}

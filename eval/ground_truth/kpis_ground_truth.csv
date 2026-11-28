@@ -1,85 +1,85 @@
 company,year,kpi,value,unit,currency,period,definition_as_reported,source_page,source_quote,notes
-novo_nordisk,2024,revenue,290403,DKK million,,FY2024,Net sales,102;7;107;108,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-novo_nordisk,2024,ebit,,,,,,,,
-novo_nordisk,2024,net_profit,,,,,,,,
-novo_nordisk,2024,operating_cash_flow,,,,,,,,
-novo_nordisk,2024,total_assets,,,,,,,,
-novo_nordisk,2024,total_equity,,,,,,,,
-novo_nordisk,2024,employees,,,,,,,,
-novo_nordisk,2024,scope1_emissions,,,,,,,,
-novo_nordisk,2024,scope2_emissions_market,,,,,,,,
-novo_nordisk,2024,scope3_emissions,,,,,,,,
-novo_nordisk,2024,energy_consumption,,,,,,,,
-novo_nordisk,2024,renewable_energy_share,,,,,,,,
-novo_nordisk,2024,women_in_management,,,,,,,,
-novo_nordisk,2024,lost_time_injury_rate,,,,,,,,
-novo_nordisk,2025,revenue,309064,DKK million,,FY2025,Net sales,83;8;88;89,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-novo_nordisk,2025,ebit,127658,DKK million,,FY2025,Operating profit,83;8,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-novo_nordisk,2025,net_profit,102434,DKK million,,FY2025,Net profit,83;8;84;86;100,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-novo_nordisk,2025,operating_cash_flow,,,,,,,,
-novo_nordisk,2025,total_assets,542902,DKK million,,FY2025,Total assets,85;8,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-novo_nordisk,2025,total_equity,194047,DKK million,,FY2025,Total equity,85;8,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-novo_nordisk,2025,employees,,,,,,,,
-novo_nordisk,2025,scope1_emissions,120,thousand tCO2e,,FY2025,Scope 1 GHG emissions,66,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-novo_nordisk,2025,scope2_emissions_market,,,,,,,,
-novo_nordisk,2025,scope3_emissions,,,,,,,,
-novo_nordisk,2025,energy_consumption,,,,,,,,
-novo_nordisk,2025,renewable_energy_share,,,,,,,,
-novo_nordisk,2025,women_in_management,,,,,,,,
-novo_nordisk,2025,lost_time_injury_rate,,,,,,,,
-orsted,2024,revenue,71034,DKK million,,FY2024,Revenue,159;32;169;171,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-orsted,2024,ebit,,,,,,,,
-orsted,2024,net_profit,,,,,,,,
-orsted,2024,operating_cash_flow,,,,,,,,
-orsted,2024,total_assets,,,,,,,,
-orsted,2024,total_equity,,,,,,,,
-orsted,2024,employees,,,,,,,,
-orsted,2024,scope1_emissions,,,,,,,,
-orsted,2024,scope2_emissions_market,,,,,,,,
-orsted,2024,scope3_emissions,,,,,,,,
-orsted,2024,energy_consumption,,,,,,,,
-orsted,2024,renewable_energy_share,,,,,,,,
-orsted,2024,women_in_management,,,,,,,,
-orsted,2024,lost_time_injury_rate,,,,,,,,
-orsted,2025,revenue,73244,DKK million,,FY2025,Revenue,117;29;127;129,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-orsted,2025,ebit,8620,DKK million,,FY2025,Operating profit (loss) (EBIT),117;29;32;127,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-orsted,2025,net_profit,3165,DKK million,,FY2025,Profit (loss) for the year,117;29;32;119;168,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-orsted,2025,operating_cash_flow,,,,,,,,
-orsted,2025,total_assets,,,,,,,,
-orsted,2025,total_equity,148941,DKK million,,FY2025,Equity,118;32;38,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-orsted,2025,employees,,,,,,,,
-orsted,2025,scope1_emissions,184732,tCO2e,,FY2025,Direct GHG emissions (scope 1),78,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-orsted,2025,scope2_emissions_market,,,,,,,,
-orsted,2025,scope3_emissions,,,,,,,,
-orsted,2025,energy_consumption,,,,,,,,
-orsted,2025,renewable_energy_share,,,,,,,,
-orsted,2025,women_in_management,,,,,,,,
-orsted,2025,lost_time_injury_rate,,,,,,,,
-vestas,2024,revenue,17295,EUR million,,FY2024,Revenue,137;10;145,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-vestas,2024,ebit,,,,,,,,
-vestas,2024,net_profit,,,,,,,,
-vestas,2024,operating_cash_flow,,,,,,,,
-vestas,2024,total_assets,,,,,,,,
-vestas,2024,total_equity,,,,,,,,
-vestas,2024,employees,,,,,,,,
-vestas,2024,scope1_emissions,,,,,,,,
-vestas,2024,scope2_emissions_market,,,,,,,,
-vestas,2024,scope3_emissions,,,,,,,,
-vestas,2024,energy_consumption,,,,,,,,
-vestas,2024,renewable_energy_share,,,,,,,,
-vestas,2024,women_in_management,,,,,,,,
-vestas,2024,lost_time_injury_rate,,,,,,,,
-vestas,2025,revenue,18822,EUR million,,FY2025,Revenue,135;8;99;140,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-vestas,2025,ebit,1015,EUR million,,FY2025,Operating profit/(loss) (EBIT),135;8;140,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-vestas,2025,net_profit,780,EUR million,,FY2025,Profit/(loss) for the year,135;8;137;138,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-vestas,2025,operating_cash_flow,,,,,,,,
-vestas,2025,total_assets,25732,EUR million,,FY2025,Total assets,136,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-vestas,2025,total_equity,3881,EUR million,,FY2025,Total equity,136;8,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-vestas,2025,employees,,,,,,,,
-vestas,2025,scope1_emissions,108,thousand tCO2e,,FY2025,Scope 1 GHG emissions,9;89;90,,dev set: labelled by Claude from key-figure tables and consolidated statements - please verify
-vestas,2025,scope2_emissions_market,,,,,,,,
-vestas,2025,scope3_emissions,,,,,,,,
-vestas,2025,energy_consumption,,,,,,,,
-vestas,2025,renewable_energy_share,,,,,,,,
-vestas,2025,women_in_management,,,,,,,,
-vestas,2025,lost_time_injury_rate,,,,,,,,
+novo_nordisk,2024,revenue,290403,DKK million,DKK,FY2024,Net sales,102;7;107;108,"Net sales 290,403",
+novo_nordisk,2024,ebit,128339,DKK million,DKK,FY2024,Operating profit,102;7,"Operating profit 128,339",
+novo_nordisk,2024,net_profit,100988,DKK million,DKK,FY2024,Net profit,102;7;103,"Net profit 100,988",
+novo_nordisk,2024,operating_cash_flow,120968,DKK million,DKK,FY2024,Net cash flows from operating activities,103,"Net cash flows from operating activities 120,968",
+novo_nordisk,2024,total_assets,465795,DKK million,DKK,FY2024,Total assets,104,"Total assets 465,795","restated to 465,630 in the 2025 report"
+novo_nordisk,2024,total_equity,143486,DKK million,DKK,FY2024,Total equity,104,"Total equity 143,486",
+novo_nordisk,2024,employees,77349,headcount,,FY2024,"Year-end employees (total), headcount incl. Catalent",110;82,"Year-end employees (total) 77,349","74,156 excl. Catalent (ESG table p48/82); FTE 76,302"
+novo_nordisk,2024,scope1_emissions,85,"1,000 tCO2e",,FY2024,Scope 1 GHG emissions,58;48,"Scope 1 GHG emissions 1,000 tCO2e 85",
+novo_nordisk,2024,scope2_emissions_market,16,"1,000 tCO2e",,FY2024,Scope 2 GHG emissions - market-based,58;48,"Scope 2 GHG emissions - market-based 1,000 tCO2e 16",
+novo_nordisk,2024,scope3_emissions,2160,"1,000 tCO2e",,FY2024,Scope 3 GHG emissions,58;48,"Scope 3 GHG emissions 1,000 tCO2e 2,160",
+novo_nordisk,2024,energy_consumption,1400228,MWh,,FY2024,Total energy consumption related to own operations,58,"Total energy consumption related to own operations MWh 1,400,228",
+novo_nordisk,2024,renewable_energy_share,54,%,,FY2024,Percentage of renewable sources in total energy consumption,58,Percentage of renewable sources in total energy consumption 54%,restated to 66% in the 2025 report
+novo_nordisk,2024,women_in_management,46,%,,FY2024,"Gender in leadership positions (overall), women",87,Gender in leadership positions (overall) Women 46,senior leadership (CEO-VP) 42%
+novo_nordisk,2024,lost_time_injury_rate,1.2,per million hours,,FY2024,Rate of recordable work-related accidents for own workforce,48,Rate of recordable work-related accidents for own workforce 1.2,"named LTIR (ppm) in the 2025 report, same 2024 value"
+novo_nordisk,2025,revenue,309064,DKK million,DKK,FY2025,Net sales,83;8;88,"Net sales 309,064",
+novo_nordisk,2025,ebit,127658,DKK million,DKK,FY2025,Operating profit,83;8,"Operating profit 127,658",
+novo_nordisk,2025,net_profit,102434,DKK million,DKK,FY2025,Net profit,83;8;84,"Net profit 102,434",
+novo_nordisk,2025,operating_cash_flow,119102,DKK million,DKK,FY2025,Net cash flows from operating activities,84,"Net cash flows from operating activities 119,102",
+novo_nordisk,2025,total_assets,542902,DKK million,DKK,FY2025,Total assets,85;8,"Total assets 542,902",
+novo_nordisk,2025,total_equity,194047,DKK million,DKK,FY2025,Total equity,85;8,"Total equity 194,047",
+novo_nordisk,2025,employees,69505,headcount,,FY2025,Total number of employees (headcount),58;8,"Total number of employees (headcount) 69,505","FTE 68,794 (p58, p91)"
+novo_nordisk,2025,scope1_emissions,120,"1,000 tCO2e",,FY2025,Scope 1 GHG emissions,66,Scope 1 GHG emissions 120,
+novo_nordisk,2025,scope2_emissions_market,63,"1,000 tCO2e",,FY2025,Scope 2 GHG emissions - market-based,66,Scope 2 GHG emissions - market-based 63,
+novo_nordisk,2025,scope3_emissions,2507,"1,000 tCO2e",,FY2025,Scope 3 GHG emissions,66,"Scope 3 GHG emissions 2,507",
+novo_nordisk,2025,energy_consumption,1726,GWh,,FY2025,Total energy consumption related to own operations,65,"Total energy consumption related to own operations 1,726",
+novo_nordisk,2025,renewable_energy_share,57,%,,FY2025,Percentage of renewable sources in total energy consumption,65,Percentage of renewable sources in total energy consumption 57%,
+novo_nordisk,2025,women_in_management,47,%,,FY2025,"Gender in leadership positions (overall), women",61,Gender in leadership positions (overall) Women 47%,senior leadership (CEO-VP) 44%
+novo_nordisk,2025,lost_time_injury_rate,1.2,per million hours,,FY2025,Lost time injury rate (LTIR) (ppm),59,Lost time injury rate (LTIR) (ppm) 1.2,
+orsted,2024,revenue,71034,DKK million,DKK,FY2024,Revenue,159;32,"Revenue 71,034",
+orsted,2024,ebit,6171,DKK million,DKK,FY2024,Operating profit (loss) (EBIT),159;32;36,"Operating profit (loss) (EBIT) 6,171",
+orsted,2024,net_profit,16,DKK million,DKK,FY2024,Profit (loss) for the year,159;32;36,Profit (loss) for the year 16,
+orsted,2024,operating_cash_flow,18356,DKK million,DKK,FY2024,Cash flows from operating activities,162;34;36,"Cash flows from operating activities 18,356",
+orsted,2024,total_assets,298786,DKK million,DKK,FY2024,Assets (total),160;36,"Assets 298,786",
+orsted,2024,total_equity,93484,DKK million,DKK,FY2024,Equity,160;36,"Equity 93,484",includes hybrid capital and non-controlling interests
+orsted,2024,employees,8407,headcount,,FY2024,Total number of employees (as of 31 December),133;135,"Total number of employees (as of 31 December) 8,407","FTE 8,278 (p36)"
+orsted,2024,scope1_emissions,733299,tCO2e,,FY2024,Direct GHG emissions (scope 1),94,"Direct GHG emissions (scope 1) 733,299",
+orsted,2024,scope2_emissions_market,875,tCO2e,,FY2024,"Indirect GHG emissions (scope 2), market-based",94,"Indirect GHG emissions (scope 2), market-based 875",
+orsted,2024,scope3_emissions,9043386,tCO2e,,FY2024,Indirect GHG emissions (scope 3),94;36,"Indirect GHG emissions (scope 3) 9,043,386","restated to 7,405,635 in the 2025 report"
+orsted,2024,energy_consumption,16005467,MWh,,FY2024,Total energy consumption,93,"Total energy consumption 16,005,467",
+orsted,2024,renewable_energy_share,85,%,,FY2024,Share of renewable energy consumption,93,Share of renewable energy consumption 85,renewable share of energy generation 97% (p36) is a different metric
+orsted,2024,women_in_management,33,%,,FY2024,"People leaders, gender with lowest representation (female)",135,"People leaders ... Gender with lowest representation (female), % 33",senior directors and above 24%
+orsted,2024,lost_time_injury_rate,1.5,per million hours,,FY2024,"Lost-time injury frequency (LTIF), employees and contractors",136,Lost-time injury frequency (LTIF) Injuries per million hours worked 1.5,"own employees 0.8, contractors 2.0; TRIR 2.7"
+orsted,2025,revenue,73244,DKK million,DKK,FY2025,Revenue,117;29;127,"Revenue 73,244",
+orsted,2025,ebit,8620,DKK million,DKK,FY2025,Operating profit (loss) (EBIT),117;29;32,"Operating profit (loss) (EBIT) 8,620",
+orsted,2025,net_profit,3165,DKK million,DKK,FY2025,Profit (loss) for the year,117;29;32,"Profit (loss) for the year 3,165",
+orsted,2025,operating_cash_flow,23741,DKK million,DKK,FY2025,Cash flows from operating activities,120;30;32,"Cash flows from operating activities 23,741",
+orsted,2025,total_assets,367922,DKK million,DKK,FY2025,Assets (total),118;32,"Assets 367,922",
+orsted,2025,total_equity,148941,DKK million,DKK,FY2025,Equity,118,"Equity 148,941",includes hybrid capital and non-controlling interests
+orsted,2025,employees,8005,headcount,,FY2025,Total number of employees (as of 31 December),97,"Total number of employees (as of 31 December) 8,005","FTE 7,896 (p97, p32)"
+orsted,2025,scope1_emissions,184732,tCO2e,,FY2025,Direct GHG emissions (scope 1),78,"Direct GHG emissions (scope 1) 184,732",
+orsted,2025,scope2_emissions_market,736,tCO2e,,FY2025,"Indirect GHG emissions (scope 2), market-based",78,"Indirect GHG emissions (scope 2), market-based 736",
+orsted,2025,scope3_emissions,8812092,tCO2e,,FY2025,Indirect GHG emissions (scope 3),78;32,"Indirect GHG emissions (scope 3) 8,812,092",
+orsted,2025,energy_consumption,13495605,MWh,,FY2025,Total energy consumption,77,"Total energy consumption MWh 13,495,605",
+orsted,2025,renewable_energy_share,95,%,,FY2025,Share of renewable energy consumption,77,Share of renewable energy consumption % 95,renewable share of energy generation 99% (p32) is a different metric
+orsted,2025,women_in_management,34,%,,FY2025,"People leaders, gender with lowest representation (female)",98,"People leaders ... Gender with lowest representation (female), % 34",senior directors and above 25%
+orsted,2025,lost_time_injury_rate,1.3,per million hours,,FY2025,"Lost-time injury frequency (LTIF), employees and contractors",99,Lost-time injury frequency (LTIF) Injuries per million hours worked 1.3,TRIR 2.5
+vestas,2024,revenue,17295,EUR million,EUR,FY2024,Revenue,137;10,"Revenue 17,295","parent company revenue 2,436 (p190) is not the group figure"
+vestas,2024,ebit,794,EUR million,EUR,FY2024,Operating profit/(loss) (EBIT),137;10,Operating profit/(loss) (EBIT) 794,before special items 741
+vestas,2024,net_profit,494,EUR million,EUR,FY2024,Profit/(loss) for the year,137;10,Profit/(loss) for the year 494,
+vestas,2024,operating_cash_flow,2332,EUR million,EUR,FY2024,Cash flow from operating activities,142;10,"Cash flow from operating activities 2,332",
+vestas,2024,total_assets,24644,EUR million,EUR,FY2024,Total assets,138,"Total assets 24,644",
+vestas,2024,total_equity,3542,EUR million,EUR,FY2024,Total equity,138;10,"Total equity 3,542",
+vestas,2024,employees,35100,FTE,,FY2024,Number of employees as at 31 December (FTEs),150;11,"Number of employees as at 31 December 35,100","headcount 35,206 (p106)"
+vestas,2024,scope1_emissions,104,"1,000 tCO2e",,FY2024,Gross scope 1 GHG emissions,79;11;78,"Gross scope 1 GHG emissions (1,000 t CO2e) 104",
+vestas,2024,scope2_emissions_market,1,"1,000 tCO2e",,FY2024,Scope 2 GHG emissions market-based,11,"Scope 2 GHG emissions market-based (1,000 t CO2e) 1",rounded in the key figures table; check E1-6 table p79 for a more precise figure
+vestas,2024,scope3_emissions,7.99,million tCO2e,,FY2024,Scope 3 GHG emissions,11,Scope 3 GHG emissions (million t CO2e) 7.99,restated to 8.14 in the 2025 report
+vestas,2024,energy_consumption,640,GWh,,FY2024,Total energy consumption,78,Total energy consumption (GWh) 640,
+vestas,2024,renewable_energy_share,33,%,,FY2024,Share of renewable sources in total energy consumption,78;11,Share of renewable sources in total energy consumption (%) 33,renewable electricity for own activities 100%
+vestas,2024,women_in_management,25,%,,FY2024,Women in leadership positions,108;11,Women in leadership positions 25,women in top management 26%
+vestas,2024,lost_time_injury_rate,1.2,per million hours,,FY2024,Lost Time Injuries per million working hours (LTIR),11;101,Lost Time Injuries per million working hours (LTIR) 1.2,restated to 1.1 in the 2025 report
+vestas,2025,revenue,18822,EUR million,EUR,FY2025,Revenue,135;8,"Revenue 18,822","parent company revenue 3,109 (p179) is not the group figure"
+vestas,2025,ebit,1015,EUR million,EUR,FY2025,Operating profit/(loss) (EBIT),135;8,"Operating profit/(loss) (EBIT) 1,015","before special items 1,067"
+vestas,2025,net_profit,780,EUR million,EUR,FY2025,Profit/(loss) for the year,135;8,Profit/(loss) for the year 780,
+vestas,2025,operating_cash_flow,2286,EUR million,EUR,FY2025,Cash flow from operating activities,138;8;26,"Cash flow from operating activities 2,286",
+vestas,2025,total_assets,25732,EUR million,EUR,FY2025,Total assets,136,"Total assets 25,732",
+vestas,2025,total_equity,3881,EUR million,EUR,FY2025,Total equity,136;8,"Total equity 3,881",
+vestas,2025,employees,36973,FTE,,FY2025,Number of employees as at 31 December (FTEs),144;9,"Number of employees as at 31 December 36,973","headcount 37,089 (p107)"
+vestas,2025,scope1_emissions,108,"1,000 tCO2e",,FY2025,Gross scope 1 GHG emissions,90;9;89,"Gross scope 1 GHG emissions (1,000 t CO2e) 108",
+vestas,2025,scope2_emissions_market,1,"1,000 tCO2e",,FY2025,Scope 2 GHG emissions market-based,9,"Scope 2 GHG emissions market-based (1,000 t CO2e) 1",rounded in the key figures table; check E1-6 table p90 for a more precise figure
+vestas,2025,scope3_emissions,9.34,million tCO2e,,FY2025,Scope 3 GHG emissions,9,Scope 3 GHG emissions (million t CO2e) 9.34,
+vestas,2025,energy_consumption,677,GWh,,FY2025,Total energy consumption,88,Total energy consumption (GWh) 677,
+vestas,2025,renewable_energy_share,35,%,,FY2025,Share of renewable sources in total energy consumption,88;9,Share of renewable sources in total energy consumption (%) 35,renewable electricity for own activities 100%
+vestas,2025,women_in_management,25,%,,FY2025,Women in leadership positions,104;9,Women in leadership positions 25,women in top management 31%
+vestas,2025,lost_time_injury_rate,1.1,per million hours,,FY2025,Lost Time Injuries per million working hours (LTIR),9;102,Lost Time Injuries per million working hours (LTIR) 1.1,

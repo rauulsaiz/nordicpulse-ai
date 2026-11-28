@@ -13,6 +13,7 @@ extraction_details.csv and a readable summary.md.
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -70,6 +71,15 @@ def run_extraction(gt) -> str:
             + _md_table(summary) + "\n")
 
 
+def previous_sections(path: Path) -> dict[str, str]:
+    """'## Retrieval ...' / '## Extraction ...' sections of an existing summary.md."""
+    if not path.exists():
+        return {}
+    chunks = re.split(r"(?m)^(?=## )", path.read_text(encoding="utf-8"))
+    return {c[3:].split(" ", 1)[0].strip(): c.rstrip() + "\n" for c in chunks
+            if c.startswith("## ")}
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("what", choices=["template", "retrieval", "extraction", "all"])
@@ -90,10 +100,16 @@ def main() -> None:
     RESULTS.mkdir(parents=True, exist_ok=True)
     parts = [f"# Evaluation results\n\n_Generated {datetime.now():%Y-%m-%d %H:%M}, "
              f"{len(gt)} labelled KPI values._\n"]
+    # A partial run keeps the other section of the previous summary.
+    previous = previous_sections(RESULTS / "summary.md")
     if args.what in ("retrieval", "all"):
         parts.append(run_retrieval(gt))
+    elif "Retrieval" in previous:
+        parts.append(previous["Retrieval"])
     if args.what in ("extraction", "all"):
         parts.append(run_extraction(gt))
+    elif "Extraction" in previous:
+        parts.append(previous["Extraction"])
     (RESULTS / "summary.md").write_text("\n".join(parts), encoding="utf-8")
     print(f"\nResults written to {RESULTS}")
 
