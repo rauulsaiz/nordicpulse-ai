@@ -126,6 +126,32 @@ def normalize_value(value: float, unit: str, dimension: Dimension,
     if dimension == "money":
         mu = parse_money_unit(unit, default_currency=currency)
         return Normalized(value * mu.scale / 1e6, f"million {mu.currency}", mu.currency)
+    try:
+        return _normalize_physical(value, unit, dimension)
+    except UnitError:
+        # Units with a clarification in brackets: "Number (headcount)",
+        # "Mt CO2e (million t CO2e)". Accept them only if every part that parses
+        # gives the same value, so "1,000 t (t CO2e)" still fails.
+        parts = _bracket_parts(unit)
+        results = []
+        for part in parts:
+            try:
+                results.append(_normalize_physical(value, part, dimension))
+            except UnitError:
+                pass
+        if not results or any(r != results[0] for r in results):
+            raise
+        return results[0]
+
+
+def _bracket_parts(unit: str) -> list[str]:
+    """'Mt CO2e (million t CO2e)' -> ['Mt CO2e', 'million t CO2e'] (empty parts dropped)."""
+    m = re.fullmatch(r"\s*([^()]*?)\s*\(([^()]*)\)\s*", unit)
+    return [p for p in (m.group(1), m.group(2)) if p.strip()] if m else []
+
+
+def _normalize_physical(value: float, unit: str, dimension: Dimension) -> Normalized:
+    """normalize_value for every dimension except money."""
     key = _compact(unit)
     if dimension == "emissions":
         return Normalized(value * _scaled_factor(key, EMISSION_UNITS, unit, "emissions"),

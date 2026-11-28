@@ -49,7 +49,8 @@ kpis:
     fx_basis: average
     description: Net cash flow from operating activities (cash flow statement).
   - name: total_assets
-    queries: ["Total assets consolidated balance sheet", "Total assets statement of financial position", "Financial key figures total assets"]
+    queries: ["Total assets consolidated balance sheet", "Total assets statement of financial position", "Financial key figures total assets",
+              "Assets total consolidated statement of financial position 31 December"]
     label: Total assets
     category: financial
     dimension: money
@@ -109,7 +110,8 @@ kpis:
     dimension: percent
     description: Share of women in management / leadership positions (as defined by the company).
   - name: lost_time_injury_rate
-    queries: ["Lost time injury frequency rate per million hours worked"]
+    queries: ["Lost time injury frequency rate per million hours worked", "Lost time injury rate LTIR ppm",
+              "Rate of recordable work-related accidents own workforce health and safety"]
     label: Lost-time injury rate
     category: social
     dimension: rate

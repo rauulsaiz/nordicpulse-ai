@@ -56,6 +56,11 @@ def test_parse_money_unit_default_and_errors() -> None:
     (45.5, "%", "percent", 45.5, "%"),
     (77.3, "thousand", "count", 77300, "number"),
     (3.1, "per million hours worked", "rate", 3.1, "per million hours worked"),
+    # clarification in brackets (units as written by the LLM extractor)
+    (77349, "Number (headcount)", "count", 77349, "number"),
+    (36973, "Number (FTEs)", "count", 36973, "number"),
+    (1, "1,000 t CO2e (kt CO2e)", "emissions", 1e3, "tCO2e"),
+    (9.34, "Mt CO2e (million t CO2e)", "emissions", 9.34e6, "tCO2e"),
 ])
 def test_normalize_value(value, unit, dim, expected, out_unit) -> None:
     n = normalize_value(value, unit, dim)
@@ -67,6 +72,8 @@ def test_normalize_value_rejects_unknown_units() -> None:
         normalize_value(1, "barrels", "energy")
     with pytest.raises(UnitError):
         normalize_value(1, "kg", "emissions")
+    with pytest.raises(UnitError):  # bracket parts that contradict each other
+        normalize_value(1, "1,000 t CO2e (t CO2e)", "emissions")
 
 
 def test_convert_scale() -> None:

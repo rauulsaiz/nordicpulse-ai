@@ -305,19 +305,51 @@ def extract_one(client: Any, search: SearchFn, kd: KpiDef, info: ReportInfo,
     checks, source = verify(answer, chunks)
     if source is not None:
         result.source_page_start, result.source_page_end = source.page_start, source.page_end
-    if answer.unit:
-        try:
-            norm = normalize_kpi(kd.name, answer.value, answer.unit, info.year,
-                                 reporting_currency=_reporting_currency(info.company_id),
-                                 target_currency=target_currency)
-            checks.unit_parsed = True
-            result.normalized_value = norm.value
-            result.normalized_unit = norm.unit
-            result.fx_rate = norm.fx_rate
-        except (UnitError, LookupError) as exc:
-            result.error = f"normalization: {exc}"
     result.checks = checks
+    apply_normalization(result, kd, info, target_currency)
     return result
+
+
+def apply_normalization(result: KPIValue, kd: KpiDef, info: ReportInfo,
+                        target_currency: str) -> None:
+    """Fill the normalized value of a found answer (or a normalization error) in place."""
+    answer = result.answer
+    result.normalized_value = result.normalized_unit = result.fx_rate = None
+    result.checks.unit_parsed = False
+    if result.error and result.error.startswith("normalization:"):
+        result.error = None
+    if answer is None or not answer.found or answer.value is None or not answer.unit:
+        return
+    try:
+        norm = normalize_kpi(kd.name, answer.value, answer.unit, info.year,
+                             reporting_currency=_reporting_currency(info.company_id),
+                             target_currency=target_currency)
+    except (UnitError, LookupError) as exc:
+        result.error = f"normalization: {exc}"
+        return
+    result.checks.unit_parsed = True
+    result.normalized_value = norm.value
+    result.normalized_unit = norm.unit
+    result.fx_rate = norm.fx_rate
+
+
+def renormalize(model: str = DEFAULT_MODEL, out_root: Path | None = None) -> list[str]:
+    """Re-run unit/FX normalization on saved extractions (no API calls), e.g. after the
+    unit parser learned a new spelling. Returns the remaining normalization errors."""
+    infos, defs = report_infos(), load_kpi_defs()
+    errors: list[str] = []
+    for rid, info in infos.items():
+        path = output_path(model, rid, out_root)
+        report = load_report(path)
+        if report is None:
+            continue
+        for name, value in report.kpis.items():
+            if name in defs:
+                apply_normalization(value, defs[name], info, report.target_currency)
+                if value.error:
+                    errors.append(f"{rid}/{name}: {value.error}")
+        save_report(report, path)
+    return errors
 
 
 def output_path(model: str, report_id: str, root: Path | None = None) -> Path:
@@ -430,6 +462,8 @@ def main() -> None:
     parser.add_argument("--force", action="store_true", help="re-extract existing KPIs")
     parser.add_argument("--dry-run", action="store_true",
                         help="show the prompt and token estimate, no API call")
+    parser.add_argument("--renormalize", action="store_true",
+                        help="redo unit/FX normalization of saved extractions, no API call")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)-7s %(message)s",
                         datefmt="%H:%M:%S")
@@ -441,6 +475,13 @@ def main() -> None:
 
     if args.dry_run:
         dry_run(args.ids, args.kpis, args.model)
+        return
+    if args.renormalize:
+        errors = renormalize(args.model)
+        print(f"Re-normalized saved extractions of {args.model}; "
+              f"{len(errors)} normalization error(s) left.")
+        for err in errors:
+            print(f"  error: {err}")
         return
     try:
         stats = run(args.ids, args.kpis, args.model, args.target_currency, args.effort,
