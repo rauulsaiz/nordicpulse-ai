@@ -13,9 +13,10 @@ METHOD_HELP = ("**Hybrid** combines both rankings with Reciprocal Rank Fusion (d
                "**Dense** is meaning-based: embeddings (bge-small) + FAISS; finds synonyms.\n\n"
                "**BM25** is keyword-based: rewards exact, rare words such as 'Scope 1'.")
 
-st.title("🔎 Search the reports")
-st.caption("Hybrid search over all six annual reports. Pick an example or type your own "
-           "question in English.")
+st.title("🔎 Explore passages")
+st.caption("The raw search results: the passages the chat assistant reads before it answers. "
+           "Hybrid search over all six annual reports — pick an example or type your own "
+           "query in English, and compare the search methods.")
 
 if not stats().index_ready:
     st.warning("The search index has not been built yet "

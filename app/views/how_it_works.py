@@ -8,27 +8,78 @@ from nordicpulse.app.ui import eval_results, stats, theme_mode
 
 s = stats()
 st.title("⚙️ How it works")
+st.write("Two pipelines: the reports are prepared **once** (offline), and every question in "
+         "the chat runs a **live** loop on top of what was prepared.")
 
-STEPS = [
-    ("1 · Parse", "Docling reads every PDF on a GPU of the DTU HPC cluster and recognises "
-                  "headings and tables (PyMuPDF as a fast baseline)."),
-    ("2 · Chunk", "Reports are split into ~500-token passages; each table is kept whole, "
-                  "and every table row is also indexed as a short labelled statement."),
-    ("3 · Search", "Embeddings (bge-small) in FAISS plus BM25 keywords, fused with Reciprocal "
-                   "Rank Fusion; the evaluation decides whether a reranker and a section "
-                   "prior are switched on."),
-    ("4 · Extract", "For each KPI the best passages go to Claude, which answers in a fixed "
-                    "JSON format: value, unit, page and a verbatim quote."),
-    ("5 · Verify", "Code checks that the quote is really in the passage and the number in "
-                   "the quote, then normalizes units and converts currencies (ECB rates)."),
-    ("6 · Serve", "An MCP server exposes search and calculations as tools for AI "
-                  "assistants; this app shows the results."),
+# (icon, title, what happens, technologies)
+OFFLINE = [
+    ("📄", "Parse",
+     f"Docling's deep-learning models (PyTorch) look at each of the {s.n_pages:,} pages on a "
+     "GPU of the DTU HPC cluster and recognise headings, paragraphs and "
+     f"{s.n_tables:,} tables.",
+     ["Docling", "PyTorch", "CUDA GPU", "PyMuPDF baseline"]),
+    ("✂️", "Chunk",
+     "Text is cut into ~500-token passages along the headings. Tables stay whole and every "
+     "row also becomes a short statement: “Revenue — 2025: 73,244 (DKKm)”.",
+     ["Section labels", "Group vs. parent", "Row statements"]),
+    ("🧭", "Embed & index",
+     f"Each of the {s.n_chunks:,} passages becomes a 384-number vector that captures its "
+     "meaning, stored in FAISS, next to a classic keyword index.",
+     ["bge-small-en", "sentence-transformers", "FAISS", "BM25"]),
+    ("🧾", "Extract & verify",
+     "For each KPI, Claude reads the best passages and answers in fixed JSON (value, unit, "
+     "page, quote). Code checks the quote and the number, then converts units and currencies.",
+     ["Claude Haiku 5.5", "Structured outputs", "Pydantic", "ECB FX rates"]),
 ]
-cols = st.columns(3)
-for i, (title, text) in enumerate(STEPS):
-    with cols[i % 3].container(border=True, height="stretch"):
-        st.markdown(f"**{title}**")
-        st.caption(text)
+LIVE = [
+    ("💬", "Ask", "You ask a question in plain English in the chat.", ["Streamlit"]),
+    ("🔎", "Retrieve",
+     "Meaning search and keyword search run together and are fused; a cross-encoder then "
+     "re-reads the top 30 passages to put the best one first.",
+     ["Hybrid search", "Reciprocal Rank Fusion", "MiniLM cross-encoder"]),
+    ("🛠️", "Reason with tools",
+     "Claude decides what to look up and calls the project's tools: search, read a page, "
+     "convert a currency, compare values. It never does arithmetic in its head.",
+     ["Claude agent", "MCP tools", "Tool use"]),
+    ("✅", "Answer with sources",
+     "Every figure cites its passage; code checks the number is really in the source, and "
+     "the PDF page is shown with the figure highlighted.",
+     ["Citations", "Deterministic checks", "PDF highlight"]),
+]
+
+STYLE = ("""
+<style>
+.np-flow{display:flex;align-items:stretch;gap:.4rem;flex-wrap:wrap;margin:.2rem 0 1.4rem}
+.np-step{flex:1 1 0;min-width:190px;border:1px solid rgba(128,128,128,.28);
+  border-radius:.8rem;padding:.9rem 1rem;background:rgba(128,128,128,.04)}
+.np-head{display:flex;align-items:center;gap:.5rem;margin-bottom:.45rem}
+.np-num{font-size:.72rem;font-weight:700;color:#fff;background:#4f6bed;border-radius:999px;
+  padding:.1rem .5rem}
+.np-title{font-weight:650;font-size:1.02rem}
+.np-text{font-size:.88rem;line-height:1.45;opacity:.82;margin-bottom:.6rem}
+.np-chip{display:inline-block;font-size:.72rem;padding:.12rem .5rem;margin:0 .25rem .3rem 0;
+  border-radius:999px;background:rgba(79,107,237,.13);color:#4f6bed;font-weight:600}
+.np-arrow{align-self:center;font-size:1.3rem;opacity:.45}
+.np-label{font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  opacity:.6;margin:.4rem 0 .5rem}
+@media (max-width:900px){.np-arrow{display:none}.np-step{flex-basis:100%}}
+""" + (".np-chip{color:#9db0ff}" if theme_mode() == "dark" else "") + """
+</style>""")
+
+
+def flow(label: str, steps: list, start: int) -> None:
+    cards = []
+    for i, (icon, title, text, tech) in enumerate(steps, start):
+        chips = "".join(f'<span class="np-chip">{t}</span>' for t in tech)
+        cards.append(f'<div class="np-step"><div class="np-head"><span class="np-num">{i}'
+                     f'</span><span class="np-title">{icon} {title}</span></div>'
+                     f'<div class="np-text">{text}</div>{chips}</div>')
+    st.html(STYLE + f'<div class="np-label">{label}</div><div class="np-flow">'
+            + '<div class="np-arrow">→</div>'.join(cards) + "</div>")
+
+
+flow("Offline · once per report", OFFLINE, 1)
+flow("Live · every question in the chat", LIVE, len(OFFLINE) + 1)
 
 st.subheader("What the search index contains")
 st.plotly_chart(chunks_per_report_chart(s.per_report, theme_mode()), width="stretch",
@@ -40,9 +91,10 @@ st.caption(f"{s.n_chunks:,} passages: {s.n_table_chunks:,} whole tables, {n_rows
            f"{s.embedding_model or 'index not built'}.")
 
 st.subheader("Tools for AI assistants (MCP)")
-st.write("The same capabilities are published as a Model Context Protocol server, so an "
-         "assistant such as Claude can search the reports and compute figures itself, "
-         "always citing pages and never doing arithmetic in its head.")
+st.write("The same tools are published as a Model Context Protocol server, so any "
+         "assistant such as Claude Desktop or Claude Code can search the reports and compute "
+         "figures itself, always citing pages and never doing arithmetic in its head. The "
+         "chat in this app uses exactly these tools.")
 st.dataframe(pd.DataFrame([
     ("search_filings", "Hybrid search with company / year / table filters"),
     ("read_pages", "Full text of up to three report pages"),

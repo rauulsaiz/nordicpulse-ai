@@ -10,7 +10,8 @@ from nordicpulse.app.data import (COMPANY_COLORS, load_eval_results, load_extrac
 
 # Page files, relative to app/streamlit_app.py (used by st.page_link).
 PAGE_OVERVIEW = "views/overview.py"
-PAGE_SEARCH = "views/search.py"
+PAGE_CHAT = "views/chat.py"
+PAGE_EXPLORE = "views/search.py"  # raw retrieval results ("Explore passages")
 PAGE_COMPARE = "views/compare.py"
 PAGE_HOW = "views/how_it_works.py"
 

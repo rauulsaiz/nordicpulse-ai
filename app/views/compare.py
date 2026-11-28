@@ -4,7 +4,7 @@ import pandas as pd
 import streamlit as st
 
 from nordicpulse.app.charts import format_value, kpi_bar_chart
-from nordicpulse.app.ui import PAGE_SEARCH, extractions, show_pdf_page, theme_mode
+from nordicpulse.app.ui import PAGE_CHAT, extractions, show_pdf_page, theme_mode
 from nordicpulse.normalization.normalize import load_kpi_defs
 
 UNIT_LABEL = {"money": "million EUR", "emissions": "tonnes CO₂e", "energy": "MWh",
@@ -19,8 +19,8 @@ if df.empty:
         "**No KPIs extracted yet.** The extraction step asks an LLM (Claude Haiku) for each "
         "KPI of each report and verifies the answer against the source. Run:\n\n"
         "`python -m nordicpulse.extraction.extractor`\n\n"
-        "Meanwhile you can find any figure yourself on the **Search** page.")
-    st.page_link(PAGE_SEARCH, label="Go to search", icon=":material/search:")
+        "Meanwhile you can ask for any figure in the **chat**.")
+    st.page_link(PAGE_CHAT, label="Ask the reports", icon=":material/chat:")
     st.subheader("KPIs that will be compared")
     st.dataframe(pd.DataFrame([{"KPI": k.label, "Category": k.category.title(),
                                 "Normalized to": UNIT_LABEL[k.dimension],

@@ -2,7 +2,7 @@
 
 import streamlit as st
 
-from nordicpulse.app.ui import PAGE_COMPARE, PAGE_HOW, PAGE_SEARCH, stats
+from nordicpulse.app.ui import PAGE_CHAT, PAGE_COMPARE, PAGE_HOW, stats
 
 s = stats()
 st.title("NordicPulse AI")
@@ -26,10 +26,10 @@ st.divider()
 st.subheader("Try it")
 c1, c2, c3 = st.columns(3)
 with c1.container(border=True, height="stretch"):
-    st.markdown("**🔎 Search the reports**")
-    st.caption("Ask in plain English and see the exact page of the PDF, with the "
-               "matching words highlighted.")
-    st.page_link(PAGE_SEARCH, label="Open search", icon=":material/arrow_forward:")
+    st.markdown("**💬 Ask the reports**")
+    st.caption("Chat with the reports in English: answers cite the page of every figure, "
+               "with the PDF page one click away.")
+    st.page_link(PAGE_CHAT, label="Open the chat", icon=":material/arrow_forward:")
 with c2.container(border=True, height="stretch"):
     st.markdown("**📊 Compare KPIs**")
     st.caption("Revenue, profit, emissions, energy and more, side by side in one "
