@@ -1,0 +1,1093 @@
+source,method,company,year,kpi,query,gt_pages,first_relevant_rank,n_retrieved,top1_page,top1_type,top1_section,seconds
+docling,hybrid · no rows,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,4.0,10,2,text,101 Consolidated financial statements,0.234
+docling,hybrid · no rows,novo_nordisk,2024,ebit,Operating profit EBIT consolidated income statement,102;7,7.0,10,134,text,Consolidated financial statements > Operating margin,0.063
+docling,hybrid · no rows,novo_nordisk,2024,net_profit,Profit for the year consolidated income statement,102;7;103,1.0,10,102,table,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.058
+docling,hybrid · no rows,novo_nordisk,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,103,8.0,10,137,table,Consolidated financial statements > Cash flow from operating activities/net profit in %,0.066
+docling,hybrid · no rows,novo_nordisk,2024,total_assets,Total assets consolidated balance sheet,104,1.0,10,104,table,Consolidated financial statements > Balance sheet at 31 December,0.148
+docling,hybrid · no rows,novo_nordisk,2024,total_equity,Total equity consolidated balance sheet,104,1.0,10,104,table,Consolidated financial statements > Balance sheet at 31 December,0.055
+docling,hybrid · no rows,novo_nordisk,2024,employees,Number of employees at year end headcount,110;82,2.0,10,83,text,Employees (headcount),0.056
+docling,hybrid · no rows,novo_nordisk,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,58;48,5.0,10,59,text,Scope 1 GHG emissions,0.06
+docling,hybrid · no rows,novo_nordisk,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,58;48,7.0,10,58,table,Progress on GHG emissions,0.065
+docling,hybrid · no rows,novo_nordisk,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,58;48,,10,59,text,Scope 1 GHG emissions,0.06
+docling,hybrid · no rows,novo_nordisk,2024,energy_consumption,Total energy consumption MWh GJ,58,1.0,10,58,table,Progress on energy consumption,0.055
+docling,hybrid · no rows,novo_nordisk,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,58,2.0,10,59,text,Total energy consumption from renewable sources,0.056
+docling,hybrid · no rows,novo_nordisk,2024,women_in_management,Women in management gender diversity %,87,1.0,10,87,text,Performance,0.04
+docling,hybrid · no rows,novo_nordisk,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,48,4.0,10,85,text,Rate of recordable work-related accidents,0.072
+docling,hybrid · no rows,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,4.0,10,82,table,Consolidated financial statements,0.045
+docling,hybrid · no rows,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,6.0,10,114,text,Consolidated financial statements > Operating margin,0.058
+docling,hybrid · no rows,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,2.0,10,92,table,Consolidated financial statements > Income taxes expensed,0.056
+docling,hybrid · no rows,novo_nordisk,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,84,6.0,10,118,text,Consolidated financial statements > Free cash flow,0.068
+docling,hybrid · no rows,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,1.0,10,85,table,Consolidated financial statements > Balance sheet > at 31 December,0.048
+docling,hybrid · no rows,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,2.0,10,107,text,Consolidated financial statements > Financial instruments by measurement category,0.056
+docling,hybrid · no rows,novo_nordisk,2025,employees,Number of employees at year end headcount,58;8,8.0,10,62,text,Number of leavers,0.047
+docling,hybrid · no rows,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,2.0,10,67,text,Scope 1 GHG emissions,0.063
+docling,hybrid · no rows,novo_nordisk,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,66,2.0,10,67,text,Scope 1 GHG emissions,0.064
+docling,hybrid · no rows,novo_nordisk,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,66,3.0,10,67,text,Scope 1 GHG emissions,0.066
+docling,hybrid · no rows,novo_nordisk,2025,energy_consumption,Total energy consumption MWh GJ,65,1.0,10,65,table,4.1.3 Energy consumption and mix,0.06
+docling,hybrid · no rows,novo_nordisk,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,65,2.0,10,67,text,Total energy consumption from renewable sources,0.051
+docling,hybrid · no rows,novo_nordisk,2025,women_in_management,Women in management gender diversity %,61,1.0,10,61,table,3.3.3 Diversity metrics - Management levels,0.051
+docling,hybrid · no rows,novo_nordisk,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,59,3.0,10,59,text,3.2.2 Lost time injury rate,0.096
+docling,hybrid · no rows,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,9.0,10,158,table,Consolidated financial statements,0.049
+docling,hybrid · no rows,orsted,2024,ebit,Operating profit EBIT consolidated income statement,159;32;36,2.0,10,158,table,Consolidated financial statements,0.058
+docling,hybrid · no rows,orsted,2024,net_profit,Profit for the year consolidated income statement,159;32;36,6.0,10,202,table,Consolidated financial statements > Tax on profit (loss) for the year Note 4.2 - continued,0.051
+docling,hybrid · no rows,orsted,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,162;34;36,4.0,10,162,text,Consolidated financial statements > § Accounting policies,0.086
+docling,hybrid · no rows,orsted,2024,total_assets,Total assets consolidated balance sheet,160;36,,10,227,table,Consolidated financial statements > Credit risks,0.056
+docling,hybrid · no rows,orsted,2024,total_equity,Total equity consolidated balance sheet,160;36,,10,7,text,Cash flow and balance sheet,0.049
+docling,hybrid · no rows,orsted,2024,employees,Number of employees at year end headcount,133;135,7.0,10,133,text,Number of employees,0.046
+docling,hybrid · no rows,orsted,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,94,,10,8,text,↓ See more in our 'Corporate governance' section.,0.053
+docling,hybrid · no rows,orsted,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,94,2.0,10,94,table,"Gross scope 1, 2, 3, and total GHG emissions",0.077
+docling,hybrid · no rows,orsted,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,94;36,10.0,10,8,text,↓ See more in our 'Corporate governance' section.,0.063
+docling,hybrid · no rows,orsted,2024,energy_consumption,Total energy consumption MWh GJ,93,2.0,10,93,table,Energy consumption,0.054
+docling,hybrid · no rows,orsted,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,93,4.0,10,102,text,Share of renewable energy generation,0.059
+docling,hybrid · no rows,orsted,2024,women_in_management,Women in management gender diversity %,135,,10,129,text,Unequal gender distribution in management,0.054
+docling,hybrid · no rows,orsted,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,136,2.0,10,136,text,§ Accounting policies,0.078
+docling,hybrid · no rows,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,7.0,10,174,table,Consolidated financial statements > Revenue composition of offshore and onshore assets 2026-2030 1,0.04
+docling,hybrid · no rows,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,3.0,10,5,text,Profits and return,0.061
+docling,hybrid · no rows,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,4.0,10,160,table,Consolidated financial statements > Tax on profit (loss) for the year,0.052
+docling,hybrid · no rows,orsted,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,120;30;32,6.0,10,120,text,Consolidated financial statements > Accounting policies,0.058
+docling,hybrid · no rows,orsted,2025,total_assets,Total assets consolidated balance sheet,118;32,,10,185,table,Consolidated financial statements > Credit risks,0.052
+docling,hybrid · no rows,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,185,table,Consolidated financial statements > Credit risks,0.047
+docling,hybrid · no rows,orsted,2025,employees,Number of employees at year end headcount,97,8.0,10,97,text,Number of employees,0.056
+docling,hybrid · no rows,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,,10,78,text,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.066
+docling,hybrid · no rows,orsted,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,78,1.0,10,78,text,Scope 2,0.076
+docling,hybrid · no rows,orsted,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,78;32,9.0,10,78,text,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.059
+docling,hybrid · no rows,orsted,2025,energy_consumption,Total energy consumption MWh GJ,77,1.0,10,77,table,Energy consumption,0.047
+docling,hybrid · no rows,orsted,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,77,2.0,10,77,text,Share of renewable energy consumption,0.063
+docling,hybrid · no rows,orsted,2025,women_in_management,Women in management gender diversity %,98,8.0,10,98,text,Diversity and remuneration,0.051
+docling,hybrid · no rows,orsted,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,99,3.0,10,99,text,Accounting policies,0.072
+docling,hybrid · no rows,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,,10,165,table,Consolidated financial statements > Summarised financial information for joint ventures and associates,0.041
+docling,hybrid · no rows,vestas,2024,ebit,Operating profit EBIT consolidated income statement,137;10,10.0,10,136,text,Consolidated financial statements > Operating profit (EBIT),0.064
+docling,hybrid · no rows,vestas,2024,net_profit,Profit for the year consolidated income statement,137;10,3.0,10,178,table,Consolidated financial statements > Income tax for the year,0.057
+docling,hybrid · no rows,vestas,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,142;10,5.0,10,141,text,Consolidated financial statements > Cash flow from operating activities,0.07
+docling,hybrid · no rows,vestas,2024,total_assets,Total assets consolidated balance sheet,138,,10,165,table,Consolidated financial statements > Summarised financial information for joint ventures and associates,0.052
+docling,hybrid · no rows,vestas,2024,total_equity,Total equity consolidated balance sheet,138;10,,10,170,table,Consolidated financial statements > Financial instruments and cash deposits,0.051
+docling,hybrid · no rows,vestas,2024,employees,Number of employees at year end headcount,150;11,9.0,10,106,text,'Average number of employees',0.053
+docling,hybrid · no rows,vestas,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,79;11;78,1.0,10,78,text,Scope 1 and 2 GHG emissions,0.059
+docling,hybrid · no rows,vestas,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,11,,10,78,text,Scope 1 and 2 GHG emissions,0.075
+docling,hybrid · no rows,vestas,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,11,,10,9,text,Climate,0.066
+docling,hybrid · no rows,vestas,2024,energy_consumption,Total energy consumption MWh GJ,78,1.0,10,78,table,E1-5,0.045
+docling,hybrid · no rows,vestas,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,78;11,2.0,10,80,text,Energy,0.079
+docling,hybrid · no rows,vestas,2024,women_in_management,Women in management gender diversity %,108;11,3.0,10,111,text,Our parent company diversity target,0.047
+docling,hybrid · no rows,vestas,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,11;101,2.0,10,101,text,'Lost Time Injury Rate (LTIR)',0.081
+docling,hybrid · no rows,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,,10,155,table,Consolidated financial statements > Summarised statement of comprehensive income,0.047
+docling,hybrid · no rows,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,6.0,10,55,text,EBIT margin,0.059
+docling,hybrid · no rows,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,4.0,10,168,table,Consolidated financial statements > Income tax for the year,0.066
+docling,hybrid · no rows,vestas,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,138;8;26,1.0,10,26,text,Cash flow from operating activities,0.073
+docling,hybrid · no rows,vestas,2025,total_assets,Total assets consolidated balance sheet,136,7.0,10,155,table,Consolidated financial statements > Summarised balance sheet,0.046
+docling,hybrid · no rows,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,,10,155,table,Consolidated financial statements > Summarised balance sheet,0.055
+docling,hybrid · no rows,vestas,2025,employees,Number of employees at year end headcount,144;9,,10,107,text,'Employee turnover (Headcount)',0.054
+docling,hybrid · no rows,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,90;9;89,2.0,10,87,table,Target for Scope 1 and 2 GHG emissions,0.055
+docling,hybrid · no rows,vestas,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,9,,10,89,text,Scope 1 and 2 GHG emissions,0.07
+docling,hybrid · no rows,vestas,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,9,,10,89,text,Scope 1 and 2 GHG emissions,0.063
+docling,hybrid · no rows,vestas,2025,energy_consumption,Total energy consumption MWh GJ,88,1.0,10,88,table,E1-5,0.048
+docling,hybrid · no rows,vestas,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,88;9,2.0,10,91,text,Energy,0.054
+docling,hybrid · no rows,vestas,2025,women_in_management,Women in management gender diversity %,104;9,1.0,10,104,table,S1-9,0.046
+docling,hybrid · no rows,vestas,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,9;102,3.0,10,102,text,'Lost Time Injuries per million working hours (LTIR)',0.068
+docling,dense,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,,10,101,row,Consolidated financial statements,0.029
+docling,dense,novo_nordisk,2024,ebit,Operating profit EBIT consolidated income statement,102;7,8.0,10,134,text,Consolidated financial statements > EBITDA,0.031
+docling,dense,novo_nordisk,2024,net_profit,Profit for the year consolidated income statement,102;7;103,3.0,10,102,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.022
+docling,dense,novo_nordisk,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,103,10.0,10,137,row,Consolidated financial statements > Cash flow from operating activities/net profit in %,0.023
+docling,dense,novo_nordisk,2024,total_assets,Total assets consolidated balance sheet,104,2.0,10,101,row,Consolidated financial statements,0.026
+docling,dense,novo_nordisk,2024,total_equity,Total equity consolidated balance sheet,104,6.0,10,101,row,Consolidated financial statements,0.02
+docling,dense,novo_nordisk,2024,employees,Number of employees at year end headcount,110;82,3.0,10,83,text,Employees (headcount),0.026
+docling,dense,novo_nordisk,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,58;48,5.0,10,59,text,Scope 1 GHG emissions,0.028
+docling,dense,novo_nordisk,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,58;48,4.0,10,59,text,Scope 2 emissions,0.03
+docling,dense,novo_nordisk,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,58;48,1.0,10,48,row,Key ESG performance metrics for the year ended 31 December,0.023
+docling,dense,novo_nordisk,2024,energy_consumption,Total energy consumption MWh GJ,58,2.0,10,59,text,2.1.3 Energy consumption and mix,0.021
+docling,dense,novo_nordisk,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,58,1.0,10,58,row,Progress on energy consumption,0.025
+docling,dense,novo_nordisk,2024,women_in_management,Women in management gender diversity %,87,1.0,10,87,row,Performance,0.021
+docling,dense,novo_nordisk,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,48,7.0,10,85,text,Rate of recordable work-related accidents,0.021
+docling,dense,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,,10,82,row,Consolidated financial statements,0.023
+docling,dense,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,8.0,10,114,text,Consolidated financial statements > EBITDA,0.02
+docling,dense,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,2.0,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.025
+docling,dense,novo_nordisk,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,84,1.0,10,84,row,Consolidated financial statements > Cash flow statement for the year ended 31 December,0.022
+docling,dense,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,2.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,0.027
+docling,dense,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,6.0,10,86,row,Consolidated financial statements > Equity statement,0.026
+docling,dense,novo_nordisk,2025,employees,Number of employees at year end headcount,58;8,3.0,10,62,text,Employees (headcount),0.028
+docling,dense,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,4.0,10,67,text,Scope 1 GHG emissions,0.027
+docling,dense,novo_nordisk,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,66,3.0,10,67,text,Scope 1 GHG emissions,0.027
+docling,dense,novo_nordisk,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,66,2.0,10,67,text,Scope 1 GHG emissions,0.023
+docling,dense,novo_nordisk,2025,energy_consumption,Total energy consumption MWh GJ,65,3.0,10,65,row,4.1.3 Energy consumption and mix,0.025
+docling,dense,novo_nordisk,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,65,1.0,10,65,row,4.1.3 Energy consumption and mix,0.029
+docling,dense,novo_nordisk,2025,women_in_management,Women in management gender diversity %,61,1.0,10,61,row,3.3.3 Diversity metrics - Management levels,0.025
+docling,dense,novo_nordisk,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,59,3.0,10,59,text,3.2.2 Lost time injury rate,0.029
+docling,dense,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,10.0,10,158,row,Consolidated financial statements,0.03
+docling,dense,orsted,2024,ebit,Operating profit EBIT consolidated income statement,159;32;36,1.0,10,159,row,Consolidated statement of income,0.023
+docling,dense,orsted,2024,net_profit,Profit for the year consolidated income statement,159;32;36,,10,201,row,Consolidated financial statements > Tax on profit (loss) for the year Note 4.2,0.022
+docling,dense,orsted,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,162;34;36,3.0,10,162,text,Consolidated financial statements > § Accounting policies,0.025
+docling,dense,orsted,2024,total_assets,Total assets consolidated balance sheet,160;36,,10,164,text,Consolidated financial statements > Consolidation,0.029
+docling,dense,orsted,2024,total_equity,Total equity consolidated balance sheet,160;36,,10,164,text,Consolidated financial statements > Consolidation,0.027
+docling,dense,orsted,2024,employees,Number of employees at year end headcount,133;135,1.0,10,133,row,People,0.027
+docling,dense,orsted,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,94,9.0,10,94,row,"Gross scope 1, 2, 3, and total GHG emissions",0.028
+docling,dense,orsted,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,94,2.0,10,94,row,"Gross scope 1, 2, 3, and total GHG emissions",0.025
+docling,dense,orsted,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,94;36,3.0,10,94,row,"Gross scope 1, 2, 3, and total GHG emissions",0.026
+docling,dense,orsted,2024,energy_consumption,Total energy consumption MWh GJ,93,3.0,10,93,table,Energy consumption,0.023
+docling,dense,orsted,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,93,3.0,10,35,text,Renewable share of heat and power generation,0.024
+docling,dense,orsted,2024,women_in_management,Women in management gender diversity %,135,10.0,10,129,text,Unequal gender distribution in management,0.025
+docling,dense,orsted,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,136,4.0,10,136,text,§ Accounting policies,0.027
+docling,dense,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,2.0,10,117,row,Consolidated statement of comprehensive income > 1 January - 31 December,0.027
+docling,dense,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,2.0,10,5,text,Profits and return,0.027
+docling,dense,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,2.0,10,159,row,Consolidated financial statements > Tax on profit (loss) for the year,0.024
+docling,dense,orsted,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,120;30;32,6.0,10,120,text,Consolidated financial statements > Accounting policies,0.027
+docling,dense,orsted,2025,total_assets,Total assets consolidated balance sheet,118;32,,10,147,row,Consolidated financial statements > Contract assets and liabilities,0.026
+docling,dense,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,122,text,Consolidated financial statements > Consolidation,0.025
+docling,dense,orsted,2025,employees,Number of employees at year end headcount,97,1.0,10,97,row,People,0.027
+docling,dense,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,6.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.023
+docling,dense,orsted,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,78,3.0,10,79,row,"Scope 3, category 2 - capital goods allocation methodology change",0.03
+docling,dense,orsted,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,78;32,4.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.023
+docling,dense,orsted,2025,energy_consumption,Total energy consumption MWh GJ,77,1.0,10,77,row,Energy consumption,0.025
+docling,dense,orsted,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,77,1.0,10,77,row,Energy consumption,0.022
+docling,dense,orsted,2025,women_in_management,Women in management gender diversity %,98,7.0,10,98,text,Diversity and remuneration,0.027
+docling,dense,orsted,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,99,4.0,10,99,text,Accounting policies,0.028
+docling,dense,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,2.0,10,146,text,Consolidated financial statements > 1.2 Revenue,0.027
+docling,dense,vestas,2024,ebit,Operating profit EBIT consolidated income statement,137;10,2.0,10,136,text,Consolidated financial statements > Operating profit (EBIT),0.025
+docling,dense,vestas,2024,net_profit,Profit for the year consolidated income statement,137;10,1.0,10,137,row,Consolidated financial statements > Statement of comprehensive income > 1 January - 31 December,0.02
+docling,dense,vestas,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,142;10,2.0,10,141,text,Consolidated financial statements > Cash flow from operating activities,0.025
+docling,dense,vestas,2024,total_assets,Total assets consolidated balance sheet,138,,10,165,table,Consolidated financial statements > Summarised financial information for joint ventures and associates,0.024
+docling,dense,vestas,2024,total_equity,Total equity consolidated balance sheet,138;10,2.0,10,210,text,Solvency ratio,0.024
+docling,dense,vestas,2024,employees,Number of employees at year end headcount,150;11,,10,106,text,'Headcounts',0.029
+docling,dense,vestas,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,79;11;78,1.0,10,78,text,Scope 1 and 2 GHG emissions,0.028
+docling,dense,vestas,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,11,,10,80,text,"Scope 2 GHG emissions market-based (1,000 t CO 2 e)",0.032
+docling,dense,vestas,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,11,,10,77,row,98.8% of our total GHG emissions originate in the value chain,0.028
+docling,dense,vestas,2024,energy_consumption,Total energy consumption MWh GJ,78,1.0,10,78,row,E1-5,0.026
+docling,dense,vestas,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,78;11,1.0,10,78,row,E1-5,0.032
+docling,dense,vestas,2024,women_in_management,Women in management gender diversity %,108;11,5.0,10,108,row,Employee Code of Conduct,0.032
+docling,dense,vestas,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,11;101,1.0,10,101,row,S1-14,0.027
+docling,dense,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,9.0,10,155,table,Consolidated financial statements > Summarised statement of comprehensive income,0.022
+docling,dense,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.028
+docling,dense,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,1.0,10,135,row,Consolidated financial statements > Statement of comprehensive income > 1 January - 31 December,0.022
+docling,dense,vestas,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,138;8;26,1.0,10,26,text,Cash flow from operating activities,0.025
+docling,dense,vestas,2025,total_assets,Total assets consolidated balance sheet,136,,10,155,row,Consolidated financial statements > Summarised balance sheet,0.028
+docling,dense,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,,10,155,row,Consolidated financial statements > Summarised balance sheet,0.027
+docling,dense,vestas,2025,employees,Number of employees at year end headcount,144;9,10.0,10,107,text,'Headcounts',0.023
+docling,dense,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,90;9;89,2.0,10,87,row,Target for Scope 1 and 2 GHG emissions,0.031
+docling,dense,vestas,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,9,,10,87,row,Target for Scope 1 and 2 GHG emissions,0.023
+docling,dense,vestas,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,9,,10,82,row,Scope 3 GHG emissions,0.028
+docling,dense,vestas,2025,energy_consumption,Total energy consumption MWh GJ,88,1.0,10,88,row,E1-5,0.026
+docling,dense,vestas,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,88;9,1.0,10,88,row,E1-5,0.024
+docling,dense,vestas,2025,women_in_management,Women in management gender diversity %,104;9,2.0,10,104,row,S1-9,0.026
+docling,dense,vestas,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,9;102,1.0,10,102,row,S1-14,0.023
+docling,bm25,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,,10,101,row,Consolidated financial statements,0.027
+docling,bm25,novo_nordisk,2024,ebit,Operating profit EBIT consolidated income statement,102;7,1.0,10,102,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.037
+docling,bm25,novo_nordisk,2024,net_profit,Profit for the year consolidated income statement,102;7;103,4.0,10,102,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.036
+docling,bm25,novo_nordisk,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,103,5.0,10,137,row,Consolidated financial statements > Cash flow from operating activities/net profit in %,0.041
+docling,bm25,novo_nordisk,2024,total_assets,Total assets consolidated balance sheet,104,1.0,10,104,row,Consolidated financial statements > Balance sheet at 31 December,0.033
+docling,bm25,novo_nordisk,2024,total_equity,Total equity consolidated balance sheet,104,1.0,10,104,row,Consolidated financial statements > Balance sheet at 31 December,0.03
+docling,bm25,novo_nordisk,2024,employees,Number of employees at year end headcount,110;82,4.0,10,82,table,Actions,0.028
+docling,bm25,novo_nordisk,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,58;48,2.0,10,47,row,1.1 ESG performance,0.034
+docling,bm25,novo_nordisk,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,58;48,2.0,10,47,row,1.1 ESG performance,0.043
+docling,bm25,novo_nordisk,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,58;48,2.0,10,47,table,1.1 ESG performance,0.04
+docling,bm25,novo_nordisk,2024,energy_consumption,Total energy consumption MWh GJ,58,1.0,10,58,table,Progress on energy consumption,0.029
+docling,bm25,novo_nordisk,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,58,1.0,10,58,row,Progress on energy consumption,0.035
+docling,bm25,novo_nordisk,2024,women_in_management,Women in management gender diversity %,87,1.0,10,87,row,Performance,0.026
+docling,bm25,novo_nordisk,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,48,5.0,10,85,text,Rate of recordable work-related accidents,0.059
+docling,bm25,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,,10,82,row,Consolidated financial statements,0.026
+docling,bm25,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,1.0,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.037
+docling,bm25,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,4.0,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.032
+docling,bm25,novo_nordisk,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,84,1.0,10,84,row,Consolidated financial statements > Cash flow statement for the year ended 31 December,0.045
+docling,bm25,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,1.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,0.035
+docling,bm25,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,1.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,0.037
+docling,bm25,novo_nordisk,2025,employees,Number of employees at year end headcount,58;8,9.0,10,62,text,Number of leavers,0.046
+docling,bm25,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,4.0,10,67,text,Scope 1 GHG emissions,0.046
+docling,bm25,novo_nordisk,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,66,2.0,10,8,row,Five-year overview,0.049
+docling,bm25,novo_nordisk,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,66,3.0,10,67,text,Scope 1 GHG emissions,0.044
+docling,bm25,novo_nordisk,2025,energy_consumption,Total energy consumption MWh GJ,65,2.0,10,65,row,4.1.3 Energy consumption and mix,0.033
+docling,bm25,novo_nordisk,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,65,1.0,10,65,table,4.1.3 Energy consumption and mix,0.038
+docling,bm25,novo_nordisk,2025,women_in_management,Women in management gender diversity %,61,2.0,10,61,row,3.3.3 Diversity metrics - Management levels,0.028
+docling,bm25,novo_nordisk,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,59,3.0,10,59,text,3.2.2 Lost time injury rate,0.057
+docling,bm25,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,2.0,10,239,row,Parent company financial statements > Income statement,0.027
+docling,bm25,orsted,2024,ebit,Operating profit EBIT consolidated income statement,159;32;36,2.0,10,239,row,Parent company financial statements > Income statement,0.038
+docling,bm25,orsted,2024,net_profit,Profit for the year consolidated income statement,159;32;36,4.0,10,239,row,Parent company financial statements > Income statement,0.032
+docling,bm25,orsted,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,162;34;36,5.0,10,34,row,Cash flows from operating activities,0.052
+docling,bm25,orsted,2024,total_assets,Total assets consolidated balance sheet,160;36,,10,227,table,Consolidated financial statements > Credit risks,0.033
+docling,bm25,orsted,2024,total_equity,Total equity consolidated balance sheet,160;36,,10,164,text,Consolidated financial statements > Foreign currency translation,0.033
+docling,bm25,orsted,2024,employees,Number of employees at year end headcount,133;135,6.0,10,36,row,Five-year summary,0.033
+docling,bm25,orsted,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,94,4.0,10,94,row,"Gross scope 1, 2, 3, and total GHG emissions",0.036
+docling,bm25,orsted,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,94,2.0,10,94,row,"Gross scope 1, 2, 3, and total GHG emissions",0.047
+docling,bm25,orsted,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,94;36,4.0,10,94,row,"Gross scope 1, 2, 3, and total GHG emissions",0.056
+docling,bm25,orsted,2024,energy_consumption,Total energy consumption MWh GJ,93,1.0,10,93,table,Energy consumption,0.033
+docling,bm25,orsted,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,93,1.0,10,93,row,Energy consumption,0.037
+docling,bm25,orsted,2024,women_in_management,Women in management gender diversity %,135,,10,135,text,Diversity and pay gap,0.029
+docling,bm25,orsted,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,136,1.0,10,136,table,Safety,0.056
+docling,bm25,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,2.0,10,198,row,Parent company financial statements > Statement of income > 1 January - 31 December,0.027
+docling,bm25,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,2.0,10,198,row,Parent company financial statements > Statement of income > 1 January - 31 December,0.036
+docling,bm25,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,4.0,10,198,row,Parent company financial statements > Statement of income > 1 January - 31 December,0.035
+docling,bm25,orsted,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,120;30;32,1.0,10,30,row,Cash flow and net debt,0.059
+docling,bm25,orsted,2025,total_assets,Total assets consolidated balance sheet,118;32,,10,185,table,Consolidated financial statements > Credit risks,0.033
+docling,bm25,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,122,text,Consolidated financial statements > Foreign currency translation,0.037
+docling,bm25,orsted,2025,employees,Number of employees at year end headcount,97,6.0,10,32,row,Financial statements,0.045
+docling,bm25,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,3.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.046
+docling,bm25,orsted,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,78,1.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.056
+docling,bm25,orsted,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,78;32,6.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.05
+docling,bm25,orsted,2025,energy_consumption,Total energy consumption MWh GJ,77,1.0,10,77,table,Energy consumption,0.031
+docling,bm25,orsted,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,77,1.0,10,77,row,Energy consumption,0.035
+docling,bm25,orsted,2025,women_in_management,Women in management gender diversity %,98,10.0,10,94,text,Diversity and inclusion,0.027
+docling,bm25,orsted,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,99,2.0,10,99,text,Accounting policies,0.051
+docling,bm25,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,2.0,10,189,row,Parent company financial statements and notes,0.026
+docling,bm25,vestas,2024,ebit,Operating profit EBIT consolidated income statement,137;10,1.0,10,137,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.036
+docling,bm25,vestas,2024,net_profit,Profit for the year consolidated income statement,137;10,2.0,10,178,table,Consolidated financial statements > Income tax for the year,0.031
+docling,bm25,vestas,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,142;10,6.0,10,210,text,Free cash flow,0.046
+docling,bm25,vestas,2024,total_assets,Total assets consolidated balance sheet,138,,10,170,row,Consolidated financial statements > Financial instruments and cash deposits,0.032
+docling,bm25,vestas,2024,total_equity,Total equity consolidated balance sheet,138;10,,10,187,text,Consolidated financial statements > Translation of Vestas entities,0.032
+docling,bm25,vestas,2024,employees,Number of employees at year end headcount,150;11,,10,219,text,Employee year-end performance assessment rate (%),0.031
+docling,bm25,vestas,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,79;11;78,2.0,10,9,text,Climate,0.037
+docling,bm25,vestas,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,11,,10,78,text,Scope 1 and 2 GHG emissions,0.051
+docling,bm25,vestas,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,11,,10,9,text,Climate,0.046
+docling,bm25,vestas,2024,energy_consumption,Total energy consumption MWh GJ,78,1.0,10,78,table,E1-5,0.033
+docling,bm25,vestas,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,78;11,1.0,10,78,table,E1-5,0.073
+docling,bm25,vestas,2024,women_in_management,Women in management gender diversity %,108;11,2.0,10,111,text,Our parent company diversity target,0.026
+docling,bm25,vestas,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,11;101,2.0,10,101,text,'Lost Time Injury Rate (LTIR)',0.051
+docling,bm25,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,3.0,10,155,row,Consolidated financial statements > Summarised statement of comprehensive income,0.027
+docling,bm25,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.035
+docling,bm25,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,2.0,10,168,table,Consolidated financial statements > Income tax for the year,0.036
+docling,bm25,vestas,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,138;8;26,2.0,10,55,text,Free cash flow,0.053
+docling,bm25,vestas,2025,total_assets,Total assets consolidated balance sheet,136,,10,161,row,Consolidated financial statements > Financial instruments and cash deposits,0.04
+docling,bm25,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,,10,175,text,Consolidated financial statements > Translation of Vestas entities,0.037
+docling,bm25,vestas,2025,employees,Number of employees at year end headcount,144;9,,10,104,row,S1-9,0.033
+docling,bm25,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,90;9;89,7.0,10,87,table,Target for Scope 1 and 2 GHG emissions,0.036
+docling,bm25,vestas,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,9,,10,87,table,Target for Scope 1 and 2 GHG emissions,0.048
+docling,bm25,vestas,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,9,,10,87,table,Target for Scope 1 and 2 GHG emissions,0.045
+docling,bm25,vestas,2025,energy_consumption,Total energy consumption MWh GJ,88,1.0,10,88,table,E1-5,0.029
+docling,bm25,vestas,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,88;9,1.0,10,88,row,E1-5,0.034
+docling,bm25,vestas,2025,women_in_management,Women in management gender diversity %,104;9,5.0,10,44,table,"Management composition and diversity, end of year",0.026
+docling,bm25,vestas,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,9;102,2.0,10,102,text,'Lost Time Injuries per million working hours (LTIR)',0.076
+docling,hybrid,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,,10,101,row,Consolidated financial statements,0.071
+docling,hybrid,novo_nordisk,2024,ebit,Operating profit EBIT consolidated income statement,102;7,2.0,10,135,row,Consolidated financial statements > EBITDA and EBITDA at constant exchange rates,0.057
+docling,hybrid,novo_nordisk,2024,net_profit,Profit for the year consolidated income statement,102;7;103,3.0,10,102,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.047
+docling,hybrid,novo_nordisk,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,103,6.0,10,137,row,Consolidated financial statements > Cash flow from operating activities/net profit in %,0.072
+docling,hybrid,novo_nordisk,2024,total_assets,Total assets consolidated balance sheet,104,1.0,10,104,row,Consolidated financial statements > Balance sheet at 31 December,0.059
+docling,hybrid,novo_nordisk,2024,total_equity,Total equity consolidated balance sheet,104,2.0,10,104,row,Consolidated financial statements > Balance sheet at 31 December,0.052
+docling,hybrid,novo_nordisk,2024,employees,Number of employees at year end headcount,110;82,2.0,10,83,text,Employees (headcount),0.052
+docling,hybrid,novo_nordisk,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,58;48,2.0,10,59,text,Scope 1 GHG emissions,0.053
+docling,hybrid,novo_nordisk,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,58;48,2.0,10,58,row,Progress on GHG emissions,0.073
+docling,hybrid,novo_nordisk,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,58;48,1.0,10,48,row,Key ESG performance metrics for the year ended 31 December,0.064
+docling,hybrid,novo_nordisk,2024,energy_consumption,Total energy consumption MWh GJ,58,1.0,10,58,table,Progress on energy consumption,0.054
+docling,hybrid,novo_nordisk,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,58,1.0,10,58,row,Progress on energy consumption,0.063
+docling,hybrid,novo_nordisk,2024,women_in_management,Women in management gender diversity %,87,1.0,10,87,row,Performance,0.047
+docling,hybrid,novo_nordisk,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,48,4.0,10,85,text,Rate of recordable work-related accidents,0.102
+docling,hybrid,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,,10,82,row,Consolidated financial statements,0.056
+docling,hybrid,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,3.0,10,82,row,Consolidated financial statements,0.062
+docling,hybrid,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,3.0,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.061
+docling,hybrid,novo_nordisk,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,84,1.0,10,84,row,Consolidated financial statements > Cash flow statement for the year ended 31 December,0.074
+docling,hybrid,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,2.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,0.065
+docling,hybrid,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,1.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,0.059
+docling,hybrid,novo_nordisk,2025,employees,Number of employees at year end headcount,58;8,7.0,10,62,text,Number of leavers,0.066
+docling,hybrid,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,3.0,10,67,text,Scope 1 GHG emissions,0.061
+docling,hybrid,novo_nordisk,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,66,3.0,10,67,text,Scope 1 GHG emissions,0.07
+docling,hybrid,novo_nordisk,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,66,2.0,10,67,text,Scope 1 GHG emissions,0.062
+docling,hybrid,novo_nordisk,2025,energy_consumption,Total energy consumption MWh GJ,65,2.0,10,65,row,4.1.3 Energy consumption and mix,0.051
+docling,hybrid,novo_nordisk,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,65,1.0,10,65,row,4.1.3 Energy consumption and mix,0.068
+docling,hybrid,novo_nordisk,2025,women_in_management,Women in management gender diversity %,61,1.0,10,61,row,3.3.3 Diversity metrics - Management levels,0.048
+docling,hybrid,novo_nordisk,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,59,3.0,10,59,text,3.2.2 Lost time injury rate,0.073
+docling,hybrid,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,2.0,10,158,row,Consolidated financial statements,0.053
+docling,hybrid,orsted,2024,ebit,Operating profit EBIT consolidated income statement,159;32;36,1.0,10,159,row,Consolidated statement of income,0.064
+docling,hybrid,orsted,2024,net_profit,Profit for the year consolidated income statement,159;32;36,3.0,10,159,row,Consolidated statement of income,0.053
+docling,hybrid,orsted,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,162;34;36,2.0,10,38,row,Cash flows from operating activities,0.074
+docling,hybrid,orsted,2024,total_assets,Total assets consolidated balance sheet,160;36,,10,227,row,Consolidated financial statements > Credit risks,0.059
+docling,hybrid,orsted,2024,total_equity,Total equity consolidated balance sheet,160;36,,10,213,row,Consolidated financial statements > Note 5.4,0.055
+docling,hybrid,orsted,2024,employees,Number of employees at year end headcount,133;135,3.0,10,36,row,Five-year summary,0.055
+docling,hybrid,orsted,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,94,5.0,10,94,row,"Gross scope 1, 2, 3, and total GHG emissions",0.063
+docling,hybrid,orsted,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,94,2.0,10,94,row,"Gross scope 1, 2, 3, and total GHG emissions",0.078
+docling,hybrid,orsted,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,94;36,3.0,10,94,row,"Gross scope 1, 2, 3, and total GHG emissions",0.082
+docling,hybrid,orsted,2024,energy_consumption,Total energy consumption MWh GJ,93,2.0,10,93,table,Energy consumption,0.069
+docling,hybrid,orsted,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,93,1.0,10,93,row,Energy consumption,0.073
+docling,hybrid,orsted,2024,women_in_management,Women in management gender diversity %,135,,10,129,text,Unequal gender distribution in management,0.059
+docling,hybrid,orsted,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,136,2.0,10,136,text,§ Accounting policies,0.078
+docling,hybrid,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,0.049
+docling,hybrid,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,0.059
+docling,hybrid,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,1.0,10,117,row,Consolidated statement of comprehensive income > 1 January - 31 December,0.063
+docling,hybrid,orsted,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,120;30;32,2.0,10,34,row,Cash flow and net debt,0.072
+docling,hybrid,orsted,2025,total_assets,Total assets consolidated balance sheet,118;32,,10,185,row,Consolidated financial statements > Credit risks,0.054
+docling,hybrid,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,185,table,Consolidated financial statements > Credit risks,0.052
+docling,hybrid,orsted,2025,employees,Number of employees at year end headcount,97,1.0,10,97,row,People,0.047
+docling,hybrid,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,4.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.062
+docling,hybrid,orsted,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,78,1.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.068
+docling,hybrid,orsted,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,78;32,4.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.073
+docling,hybrid,orsted,2025,energy_consumption,Total energy consumption MWh GJ,77,1.0,10,77,table,Energy consumption,0.05
+docling,hybrid,orsted,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,77,1.0,10,77,row,Energy consumption,0.06
+docling,hybrid,orsted,2025,women_in_management,Women in management gender diversity %,98,9.0,10,98,text,Diversity and remuneration,0.05
+docling,hybrid,orsted,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,99,3.0,10,99,text,Accounting policies,0.087
+docling,hybrid,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,1.0,10,137,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.043
+docling,hybrid,vestas,2024,ebit,Operating profit EBIT consolidated income statement,137;10,1.0,10,137,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.057
+docling,hybrid,vestas,2024,net_profit,Profit for the year consolidated income statement,137;10,1.0,10,137,row,Consolidated financial statements > Statement of comprehensive income > 1 January - 31 December,0.054
+docling,hybrid,vestas,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,142;10,3.0,10,141,text,Consolidated financial statements > Cash flow from operating activities,0.069
+docling,hybrid,vestas,2024,total_assets,Total assets consolidated balance sheet,138,,10,174,row,Consolidated financial statements > 4.3 Financial assets and liabilities,0.056
+docling,hybrid,vestas,2024,total_equity,Total equity consolidated balance sheet,138;10,,10,170,row,Consolidated financial statements > Financial instruments and cash deposits,0.069
+docling,hybrid,vestas,2024,employees,Number of employees at year end headcount,150;11,,10,106,text,'Average number of employees',0.057
+docling,hybrid,vestas,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,79;11;78,1.0,10,78,text,Scope 1 and 2 GHG emissions,0.062
+docling,hybrid,vestas,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,11,,10,78,text,Scope 1 and 2 GHG emissions,0.073
+docling,hybrid,vestas,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,11,,10,77,row,98.8% of our total GHG emissions originate in the value chain,0.065
+docling,hybrid,vestas,2024,energy_consumption,Total energy consumption MWh GJ,78,1.0,10,78,row,E1-5,0.055
+docling,hybrid,vestas,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,78;11,1.0,10,78,row,E1-5,0.05
+docling,hybrid,vestas,2024,women_in_management,Women in management gender diversity %,108;11,3.0,10,111,text,Our parent company diversity target,0.054
+docling,hybrid,vestas,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,11;101,1.0,10,101,row,S1-14,0.07
+docling,hybrid,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,3.0,10,155,row,Consolidated financial statements > Summarised statement of comprehensive income,0.044
+docling,hybrid,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.051
+docling,hybrid,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.049
+docling,hybrid,vestas,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,138;8;26,1.0,10,26,text,Cash flow from operating activities,0.066
+docling,hybrid,vestas,2025,total_assets,Total assets consolidated balance sheet,136,,10,155,row,Consolidated financial statements > Summarised balance sheet,0.052
+docling,hybrid,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,,10,155,row,Consolidated financial statements > Summarised balance sheet,0.046
+docling,hybrid,vestas,2025,employees,Number of employees at year end headcount,144;9,,10,104,row,S1-9,0.051
+docling,hybrid,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,90;9;89,4.0,10,87,row,Target for Scope 1 and 2 GHG emissions,0.058
+docling,hybrid,vestas,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,9,,10,87,row,Target for Scope 1 and 2 GHG emissions,0.072
+docling,hybrid,vestas,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,9,,10,82,row,Scope 3 GHG emissions,0.062
+docling,hybrid,vestas,2025,energy_consumption,Total energy consumption MWh GJ,88,1.0,10,88,table,E1-5,0.055
+docling,hybrid,vestas,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,88;9,1.0,10,88,row,E1-5,0.065
+docling,hybrid,vestas,2025,women_in_management,Women in management gender diversity %,104;9,2.0,10,44,table,"Management composition and diversity, end of year",0.043
+docling,hybrid,vestas,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,9;102,1.0,10,102,row,S1-14,0.079
+docling,hybrid + prior,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,,10,101,row,Consolidated financial statements,0.043
+docling,hybrid + prior,novo_nordisk,2024,ebit,Operating profit EBIT consolidated income statement,102;7,2.0,10,135,row,Consolidated financial statements > EBITDA and EBITDA at constant exchange rates,0.064
+docling,hybrid + prior,novo_nordisk,2024,net_profit,Profit for the year consolidated income statement,102;7;103,3.0,10,102,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.054
+docling,hybrid + prior,novo_nordisk,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,103,6.0,10,137,row,Consolidated financial statements > Cash flow from operating activities/net profit in %,0.079
+docling,hybrid + prior,novo_nordisk,2024,total_assets,Total assets consolidated balance sheet,104,1.0,10,104,row,Consolidated financial statements > Balance sheet at 31 December,0.054
+docling,hybrid + prior,novo_nordisk,2024,total_equity,Total equity consolidated balance sheet,104,2.0,10,104,row,Consolidated financial statements > Balance sheet at 31 December,0.05
+docling,hybrid + prior,novo_nordisk,2024,employees,Number of employees at year end headcount,110;82,1.0,10,110,row,Consolidated financial statements > Number of employees,0.053
+docling,hybrid + prior,novo_nordisk,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,58;48,2.0,10,59,text,Scope 1 GHG emissions,0.062
+docling,hybrid + prior,novo_nordisk,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,58;48,2.0,10,58,row,Progress on GHG emissions,0.067
+docling,hybrid + prior,novo_nordisk,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,58;48,1.0,10,48,row,Key ESG performance metrics for the year ended 31 December,0.062
+docling,hybrid + prior,novo_nordisk,2024,energy_consumption,Total energy consumption MWh GJ,58,1.0,10,58,table,Progress on energy consumption,0.052
+docling,hybrid + prior,novo_nordisk,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,58,1.0,10,58,row,Progress on energy consumption,0.062
+docling,hybrid + prior,novo_nordisk,2024,women_in_management,Women in management gender diversity %,87,1.0,10,87,row,Performance,0.045
+docling,hybrid + prior,novo_nordisk,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,48,10.0,10,120,table,Consolidated financial statements > Exchange rates applied for selected currencies,0.076
+docling,hybrid + prior,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,,10,82,row,Consolidated financial statements,0.047
+docling,hybrid + prior,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,3.0,10,82,row,Consolidated financial statements,0.065
+docling,hybrid + prior,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,3.0,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.057
+docling,hybrid + prior,novo_nordisk,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,84,1.0,10,84,row,Consolidated financial statements > Cash flow statement for the year ended 31 December,0.071
+docling,hybrid + prior,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,2.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,0.063
+docling,hybrid + prior,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,1.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,0.058
+docling,hybrid + prior,novo_nordisk,2025,employees,Number of employees at year end headcount,58;8,3.0,10,91,row,Consolidated financial statements > Number of employees,0.06
+docling,hybrid + prior,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,4.0,10,8,row,Five-year overview,0.054
+docling,hybrid + prior,novo_nordisk,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,66,4.0,10,8,row,Five-year overview,0.067
+docling,hybrid + prior,novo_nordisk,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,66,3.0,10,8,row,Five-year overview,0.063
+docling,hybrid + prior,novo_nordisk,2025,energy_consumption,Total energy consumption MWh GJ,65,2.0,10,65,row,4.1.3 Energy consumption and mix,0.048
+docling,hybrid + prior,novo_nordisk,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,65,1.0,10,65,row,4.1.3 Energy consumption and mix,0.065
+docling,hybrid + prior,novo_nordisk,2025,women_in_management,Women in management gender diversity %,61,1.0,10,61,row,3.3.3 Diversity metrics - Management levels,0.05
+docling,hybrid + prior,novo_nordisk,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,59,,10,8,row,Five-year overview,0.079
+docling,hybrid + prior,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,2.0,10,158,row,Consolidated financial statements,0.047
+docling,hybrid + prior,orsted,2024,ebit,Operating profit EBIT consolidated income statement,159;32;36,1.0,10,159,row,Consolidated statement of income,0.055
+docling,hybrid + prior,orsted,2024,net_profit,Profit for the year consolidated income statement,159;32;36,3.0,10,159,row,Consolidated statement of income,0.055
+docling,hybrid + prior,orsted,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,162;34;36,2.0,10,162,text,Consolidated financial statements > § Accounting policies,0.076
+docling,hybrid + prior,orsted,2024,total_assets,Total assets consolidated balance sheet,160;36,,10,227,row,Consolidated financial statements > Credit risks,0.049
+docling,hybrid + prior,orsted,2024,total_equity,Total equity consolidated balance sheet,160;36,,10,213,row,Consolidated financial statements > Note 5.4,0.047
+docling,hybrid + prior,orsted,2024,employees,Number of employees at year end headcount,133;135,5.0,10,36,row,Five-year summary,0.061
+docling,hybrid + prior,orsted,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,94,5.0,10,94,row,"Gross scope 1, 2, 3, and total GHG emissions",0.053
+docling,hybrid + prior,orsted,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,94,2.0,10,94,row,"Gross scope 1, 2, 3, and total GHG emissions",0.084
+docling,hybrid + prior,orsted,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,94;36,3.0,10,94,row,"Gross scope 1, 2, 3, and total GHG emissions",0.063
+docling,hybrid + prior,orsted,2024,energy_consumption,Total energy consumption MWh GJ,93,2.0,10,93,table,Energy consumption,0.054
+docling,hybrid + prior,orsted,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,93,2.0,10,36,row,Five-year summary,0.062
+docling,hybrid + prior,orsted,2024,women_in_management,Women in management gender diversity %,135,,10,129,text,Unequal gender distribution in management,0.054
+docling,hybrid + prior,orsted,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,136,7.0,10,36,row,Five-year summary,0.08
+docling,hybrid + prior,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,0.055
+docling,hybrid + prior,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,0.058
+docling,hybrid + prior,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,1.0,10,117,row,Consolidated statement of comprehensive income > 1 January - 31 December,0.06
+docling,hybrid + prior,orsted,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,120;30;32,2.0,10,120,text,Consolidated financial statements > Accounting policies,0.078
+docling,hybrid + prior,orsted,2025,total_assets,Total assets consolidated balance sheet,118;32,,10,185,row,Consolidated financial statements > Credit risks,0.057
+docling,hybrid + prior,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,185,table,Consolidated financial statements > Credit risks,0.047
+docling,hybrid + prior,orsted,2025,employees,Number of employees at year end headcount,97,2.0,10,135,text,Consolidated financial statements > Pension plans and number of employees,0.054
+docling,hybrid + prior,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,4.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.059
+docling,hybrid + prior,orsted,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,78,1.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.082
+docling,hybrid + prior,orsted,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,78;32,4.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.059
+docling,hybrid + prior,orsted,2025,energy_consumption,Total energy consumption MWh GJ,77,1.0,10,77,table,Energy consumption,0.047
+docling,hybrid + prior,orsted,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,77,1.0,10,77,row,Energy consumption,0.056
+docling,hybrid + prior,orsted,2025,women_in_management,Women in management gender diversity %,98,9.0,10,98,text,Diversity and remuneration,0.043
+docling,hybrid + prior,orsted,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,99,4.0,10,99,text,Accounting policies,0.077
+docling,hybrid + prior,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,1.0,10,137,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.046
+docling,hybrid + prior,vestas,2024,ebit,Operating profit EBIT consolidated income statement,137;10,1.0,10,137,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.057
+docling,hybrid + prior,vestas,2024,net_profit,Profit for the year consolidated income statement,137;10,1.0,10,137,row,Consolidated financial statements > Statement of comprehensive income > 1 January - 31 December,0.058
+docling,hybrid + prior,vestas,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,142;10,2.0,10,141,text,Consolidated financial statements > Cash flow from operating activities,0.076
+docling,hybrid + prior,vestas,2024,total_assets,Total assets consolidated balance sheet,138,,10,174,row,Consolidated financial statements > 4.3 Financial assets and liabilities,0.05
+docling,hybrid + prior,vestas,2024,total_equity,Total equity consolidated balance sheet,138;10,,10,170,row,Consolidated financial statements > Financial instruments and cash deposits,0.047
+docling,hybrid + prior,vestas,2024,employees,Number of employees at year end headcount,150;11,1.0,10,150,row,Consolidated financial statements > Staff costs,0.055
+docling,hybrid + prior,vestas,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,79;11;78,1.0,10,78,text,Scope 1 and 2 GHG emissions,0.056
+docling,hybrid + prior,vestas,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,11,1.0,10,11,row,Sustainability key figures,0.071
+docling,hybrid + prior,vestas,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,11,,10,77,row,98.8% of our total GHG emissions originate in the value chain,0.071
+docling,hybrid + prior,vestas,2024,energy_consumption,Total energy consumption MWh GJ,78,1.0,10,78,row,E1-5,0.056
+docling,hybrid + prior,vestas,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,78;11,1.0,10,78,row,E1-5,0.061
+docling,hybrid + prior,vestas,2024,women_in_management,Women in management gender diversity %,108;11,3.0,10,11,row,Sustainability key figures,0.048
+docling,hybrid + prior,vestas,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,11;101,1.0,10,11,row,Sustainability key figures,0.071
+docling,hybrid + prior,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.052
+docling,hybrid + prior,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.057
+docling,hybrid + prior,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.056
+docling,hybrid + prior,vestas,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,138;8;26,1.0,10,138,row,Consolidated financial statements > Statement of cash flows > 1 January - 31 December,0.077
+docling,hybrid + prior,vestas,2025,total_assets,Total assets consolidated balance sheet,136,,10,161,row,Consolidated financial statements > Financial instruments and cash deposits,0.055
+docling,hybrid + prior,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,,10,161,row,Consolidated financial statements > Financial instruments and cash deposits,0.049
+docling,hybrid + prior,vestas,2025,employees,Number of employees at year end headcount,144;9,1.0,10,144,row,Consolidated financial statements > Staff costs,0.06
+docling,hybrid + prior,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,90;9;89,4.0,10,87,row,Target for Scope 1 and 2 GHG emissions,0.052
+docling,hybrid + prior,vestas,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,9,1.0,10,9,row,Sustainability key figures,0.067
+docling,hybrid + prior,vestas,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,9,,10,82,row,Scope 3 GHG emissions,0.059
+docling,hybrid + prior,vestas,2025,energy_consumption,Total energy consumption MWh GJ,88,1.0,10,88,table,E1-5,0.047
+docling,hybrid + prior,vestas,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,88;9,1.0,10,88,row,E1-5,0.049
+docling,hybrid + prior,vestas,2025,women_in_management,Women in management gender diversity %,104;9,3.0,10,44,table,"Management composition and diversity, end of year",0.044
+docling,hybrid + prior,vestas,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,9;102,1.0,10,9,row,Sustainability key figures,0.072
+docling,hybrid + rerank minilm,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,,10,102,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,1.45
+docling,hybrid + rerank minilm,novo_nordisk,2024,ebit,Operating profit EBIT consolidated income statement,102;7,4.0,10,135,row,Consolidated financial statements > EBITDA and EBITDA at constant exchange rates,1.239
+docling,hybrid + rerank minilm,novo_nordisk,2024,net_profit,Profit for the year consolidated income statement,102;7;103,1.0,10,102,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,1.649
+docling,hybrid + rerank minilm,novo_nordisk,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,103,2.0,10,137,table,Consolidated financial statements > Cash flow from operating activities/net profit in %,0.961
+docling,hybrid + rerank minilm,novo_nordisk,2024,total_assets,Total assets consolidated balance sheet,104,2.0,10,104,row,Consolidated financial statements > Balance sheet at 31 December,2.265
+docling,hybrid + rerank minilm,novo_nordisk,2024,total_equity,Total equity consolidated balance sheet,104,1.0,10,104,row,Consolidated financial statements > Balance sheet at 31 December,2.194
+docling,hybrid + rerank minilm,novo_nordisk,2024,employees,Number of employees at year end headcount,110;82,1.0,10,110,row,Consolidated financial statements > Number of employees,2.023
+docling,hybrid + rerank minilm,novo_nordisk,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,58;48,1.0,10,48,row,Key ESG performance metrics for the year ended 31 December,2.529
+docling,hybrid + rerank minilm,novo_nordisk,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,58;48,1.0,10,48,row,Key ESG performance metrics for the year ended 31 December,2.364
+docling,hybrid + rerank minilm,novo_nordisk,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,58;48,1.0,10,48,row,Key ESG performance metrics for the year ended 31 December,2.658
+docling,hybrid + rerank minilm,novo_nordisk,2024,energy_consumption,Total energy consumption MWh GJ,58,1.0,10,58,table,Progress on energy consumption,2.412
+docling,hybrid + rerank minilm,novo_nordisk,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,58,1.0,10,58,row,Progress on energy consumption,2.824
+docling,hybrid + rerank minilm,novo_nordisk,2024,women_in_management,Women in management gender diversity %,87,1.0,10,87,table,Performance,2.455
+docling,hybrid + rerank minilm,novo_nordisk,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,48,4.0,10,85,text,Rate of recordable work-related accidents,2.41
+docling,hybrid + rerank minilm,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,1.479
+docling,hybrid + rerank minilm,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,4.0,10,115,row,Consolidated financial statements > EBITDA and EBITDA growth at constant exchange rates,1.787
+docling,hybrid + rerank minilm,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,2.0,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,2.109
+docling,hybrid + rerank minilm,novo_nordisk,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,84,1.0,10,84,row,Consolidated financial statements > Cash flow statement for the year ended 31 December,1.499
+docling,hybrid + rerank minilm,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,2.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,2.162
+docling,hybrid + rerank minilm,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,1.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,2.3
+docling,hybrid + rerank minilm,novo_nordisk,2025,employees,Number of employees at year end headcount,58;8,3.0,10,91,row,Consolidated financial statements > Number of employees,1.611
+docling,hybrid + rerank minilm,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,3.0,10,67,text,Scope 1 GHG emissions,2.483
+docling,hybrid + rerank minilm,novo_nordisk,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,66,2.0,10,67,text,Scope 2 emissions,2.403
+docling,hybrid + rerank minilm,novo_nordisk,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,66,8.0,10,66,row,"4.1.4 Scope 1, 2 and 3 GHG emissions",2.351
+docling,hybrid + rerank minilm,novo_nordisk,2025,energy_consumption,Total energy consumption MWh GJ,65,2.0,10,65,row,4.1.3 Energy consumption and mix,2.384
+docling,hybrid + rerank minilm,novo_nordisk,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,65,1.0,10,65,row,4.1.3 Energy consumption and mix,2.689
+docling,hybrid + rerank minilm,novo_nordisk,2025,women_in_management,Women in management gender diversity %,61,1.0,10,61,row,3.3.3 Diversity metrics - Management levels,2.892
+docling,hybrid + rerank minilm,novo_nordisk,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,59,3.0,10,62,text,Lost time injury rate (LTIR),2.122
+docling,hybrid + rerank minilm,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,1.0,10,159,row,Consolidated statement of income,2.294
+docling,hybrid + rerank minilm,orsted,2024,ebit,Operating profit EBIT consolidated income statement,159;32;36,1.0,10,159,row,Consolidated statement of income,2.608
+docling,hybrid + rerank minilm,orsted,2024,net_profit,Profit for the year consolidated income statement,159;32;36,2.0,10,159,row,Consolidated statement of income,1.878
+docling,hybrid + rerank minilm,orsted,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,162;34;36,1.0,10,162,row,Consolidated statement of cash flows,1.613
+docling,hybrid + rerank minilm,orsted,2024,total_assets,Total assets consolidated balance sheet,160;36,,10,204,row,Consolidated financial statements > Deferred tax,2.192
+docling,hybrid + rerank minilm,orsted,2024,total_equity,Total equity consolidated balance sheet,160;36,,10,214,row,Consolidated financial statements > Note 5.5,2.257
+docling,hybrid + rerank minilm,orsted,2024,employees,Number of employees at year end headcount,133;135,9.0,10,36,row,Five-year summary,2.637
+docling,hybrid + rerank minilm,orsted,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,94,4.0,10,94,row,"Gross scope 1, 2, 3, and total GHG emissions",0.886
+docling,hybrid + rerank minilm,orsted,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,94,2.0,10,94,row,"Gross scope 1, 2, 3, and total GHG emissions",2.455
+docling,hybrid + rerank minilm,orsted,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,94;36,5.0,10,94,row,"Gross scope 1, 2, 3, and total GHG emissions",1.039
+docling,hybrid + rerank minilm,orsted,2024,energy_consumption,Total energy consumption MWh GJ,93,1.0,10,93,table,Energy consumption,2.668
+docling,hybrid + rerank minilm,orsted,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,93,2.0,10,93,text,Share of renewable energy consumption,2.859
+docling,hybrid + rerank minilm,orsted,2024,women_in_management,Women in management gender diversity %,135,,10,129,text,Tracking effectiveness of actions,2.323
+docling,hybrid + rerank minilm,orsted,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,136,2.0,10,136,text,§ Accounting policies,2.573
+docling,hybrid + rerank minilm,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,2.333
+docling,hybrid + rerank minilm,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,2.269
+docling,hybrid + rerank minilm,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,2.356
+docling,hybrid + rerank minilm,orsted,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,120;30;32,1.0,10,120,row,Consolidated statement of cash flows > 1 January - 31 December,2.151
+docling,hybrid + rerank minilm,orsted,2025,total_assets,Total assets consolidated balance sheet,118;32,,10,147,row,Consolidated financial statements > Contract assets and liabilities,2.153
+docling,hybrid + rerank minilm,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,172,row,Consolidated financial statements > Maturity analysis of financial liabilities,2.361
+docling,hybrid + rerank minilm,orsted,2025,employees,Number of employees at year end headcount,97,,10,32,row,Financial statements,1.446
+docling,hybrid + rerank minilm,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,3.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",1.606
+docling,hybrid + rerank minilm,orsted,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,78,1.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",2.436
+docling,hybrid + rerank minilm,orsted,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,78;32,6.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",2.407
+docling,hybrid + rerank minilm,orsted,2025,energy_consumption,Total energy consumption MWh GJ,77,2.0,10,77,table,Energy consumption,2.244
+docling,hybrid + rerank minilm,orsted,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,77,2.0,10,77,text,Share of renewable energy consumption,2.296
+docling,hybrid + rerank minilm,orsted,2025,women_in_management,Women in management gender diversity %,98,7.0,10,98,text,Diversity and remuneration,1.843
+docling,hybrid + rerank minilm,orsted,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,99,2.0,10,99,text,Accounting policies,2.583
+docling,hybrid + rerank minilm,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,1.0,10,137,row,Consolidated financial statements > Income statement > 1 January - 31 December,1.676
+docling,hybrid + rerank minilm,vestas,2024,ebit,Operating profit EBIT consolidated income statement,137;10,4.0,10,136,text,Consolidated financial statements > Operating profit (EBIT) after special items,2.367
+docling,hybrid + rerank minilm,vestas,2024,net_profit,Profit for the year consolidated income statement,137;10,2.0,10,136,text,Consolidated financial statements > Net profit for the year,2.134
+docling,hybrid + rerank minilm,vestas,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,142;10,2.0,10,141,text,Consolidated financial statements > Cash flow from operating activities,2.032
+docling,hybrid + rerank minilm,vestas,2024,total_assets,Total assets consolidated balance sheet,138,,10,174,row,Consolidated financial statements > 4.3 Financial assets and liabilities,1.424
+docling,hybrid + rerank minilm,vestas,2024,total_equity,Total equity consolidated balance sheet,138;10,1.0,10,138,row,Consolidated financial statements > Equity and liabilities,2.618
+docling,hybrid + rerank minilm,vestas,2024,employees,Number of employees at year end headcount,150;11,,10,106,row,Contract type and Regions 2024,2.368
+docling,hybrid + rerank minilm,vestas,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,79;11;78,1.0,10,78,text,Scope 1 and 2 GHG emissions,2.449
+docling,hybrid + rerank minilm,vestas,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,11,,10,78,text,Scope 1 and 2 GHG emissions,2.547
+docling,hybrid + rerank minilm,vestas,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,11,,10,73,text,Scope 3 GHG emissions,2.97
+docling,hybrid + rerank minilm,vestas,2024,energy_consumption,Total energy consumption MWh GJ,78,1.0,10,78,row,E1-5,1.91
+docling,hybrid + rerank minilm,vestas,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,78;11,1.0,10,78,row,E1-5,2.57
+docling,hybrid + rerank minilm,vestas,2024,women_in_management,Women in management gender diversity %,108;11,3.0,10,111,text,Our parent company diversity target,2.026
+docling,hybrid + rerank minilm,vestas,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,11;101,2.0,10,101,text,'Lost Time Injury Rate (LTIR)',2.484
+docling,hybrid + rerank minilm,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,2.0,10,155,row,Consolidated financial statements > Summarised statement of comprehensive income,1.425
+docling,hybrid + rerank minilm,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,2.416
+docling,hybrid + rerank minilm,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,2.272
+docling,hybrid + rerank minilm,vestas,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,138;8;26,1.0,10,138,row,Consolidated financial statements > Statement of cash flows > 1 January - 31 December,2.052
+docling,hybrid + rerank minilm,vestas,2025,total_assets,Total assets consolidated balance sheet,136,,10,155,row,Consolidated financial statements > Summarised balance sheet,2.643
+docling,hybrid + rerank minilm,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,1.0,10,136,row,Consolidated financial statements > Equity and liabilities,2.534
+docling,hybrid + rerank minilm,vestas,2025,employees,Number of employees at year end headcount,144;9,,10,104,table,S1-9,2.089
+docling,hybrid + rerank minilm,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,90;9;89,3.0,10,87,row,Target for Scope 1 and 2 GHG emissions,2.717
+docling,hybrid + rerank minilm,vestas,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,9,,10,87,row,Target for Scope 1 and 2 GHG emissions,2.695
+docling,hybrid + rerank minilm,vestas,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,9,,10,89,text,Scope 3 GHG emissions,2.705
+docling,hybrid + rerank minilm,vestas,2025,energy_consumption,Total energy consumption MWh GJ,88,1.0,10,88,row,E1-5,2.513
+docling,hybrid + rerank minilm,vestas,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,88;9,1.0,10,88,row,E1-5,2.576
+docling,hybrid + rerank minilm,vestas,2025,women_in_management,Women in management gender diversity %,104;9,1.0,10,104,text,Diversity targets,1.921
+docling,hybrid + rerank minilm,vestas,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,9;102,1.0,10,102,text,Performance overview,2.479
+docling,hybrid + prior + rerank minilm,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,,10,102,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.472
+docling,hybrid + prior + rerank minilm,novo_nordisk,2024,ebit,Operating profit EBIT consolidated income statement,102;7,4.0,10,135,row,Consolidated financial statements > EBITDA and EBITDA at constant exchange rates,1.84
+docling,hybrid + prior + rerank minilm,novo_nordisk,2024,net_profit,Profit for the year consolidated income statement,102;7;103,1.0,10,102,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,2.426
+docling,hybrid + prior + rerank minilm,novo_nordisk,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,103,2.0,10,137,table,Consolidated financial statements > Cash flow from operating activities/net profit in %,1.413
+docling,hybrid + prior + rerank minilm,novo_nordisk,2024,total_assets,Total assets consolidated balance sheet,104,2.0,10,104,row,Consolidated financial statements > Balance sheet at 31 December,2.96
+docling,hybrid + prior + rerank minilm,novo_nordisk,2024,total_equity,Total equity consolidated balance sheet,104,1.0,10,104,row,Consolidated financial statements > Balance sheet at 31 December,2.549
+docling,hybrid + prior + rerank minilm,novo_nordisk,2024,employees,Number of employees at year end headcount,110;82,1.0,10,110,row,Consolidated financial statements > Number of employees,2.222
+docling,hybrid + prior + rerank minilm,novo_nordisk,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,58;48,1.0,10,48,row,Key ESG performance metrics for the year ended 31 December,2.649
+docling,hybrid + prior + rerank minilm,novo_nordisk,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,58;48,1.0,10,48,row,Key ESG performance metrics for the year ended 31 December,2.588
+docling,hybrid + prior + rerank minilm,novo_nordisk,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,58;48,1.0,10,48,row,Key ESG performance metrics for the year ended 31 December,2.466
+docling,hybrid + prior + rerank minilm,novo_nordisk,2024,energy_consumption,Total energy consumption MWh GJ,58,1.0,10,58,table,Progress on energy consumption,2.223
+docling,hybrid + prior + rerank minilm,novo_nordisk,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,58,1.0,10,58,row,Progress on energy consumption,2.354
+docling,hybrid + prior + rerank minilm,novo_nordisk,2024,women_in_management,Women in management gender diversity %,87,1.0,10,87,table,Performance,2.842
+docling,hybrid + prior + rerank minilm,novo_nordisk,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,48,9.0,10,85,text,Rate of recordable work-related accidents,2.834
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,1.623
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,4.0,10,115,row,Consolidated financial statements > EBITDA and EBITDA growth at constant exchange rates,1.953
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,2.0,10,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,2.189
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,84,1.0,10,84,row,Consolidated financial statements > Cash flow statement for the year ended 31 December,1.482
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,2.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,1.94
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,1.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,2.086
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,employees,Number of employees at year end headcount,58;8,3.0,10,91,row,Consolidated financial statements > Number of employees,1.68
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,4.0,10,67,text,Scope 1 GHG emissions,2.506
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,66,3.0,10,8,row,Five-year overview,2.46
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,66,9.0,10,66,row,"4.1.4 Scope 1, 2 and 3 GHG emissions",2.357
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,energy_consumption,Total energy consumption MWh GJ,65,3.0,10,65,row,4.1.3 Energy consumption and mix,2.423
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,65,1.0,10,65,row,4.1.3 Energy consumption and mix,2.44
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,women_in_management,Women in management gender diversity %,61,1.0,10,61,row,3.3.3 Diversity metrics - Management levels,2.386
+docling,hybrid + prior + rerank minilm,novo_nordisk,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,59,,10,95,text,Consolidated financial statements > Impairment losses on intellectual property rights,1.764
+docling,hybrid + prior + rerank minilm,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,1.0,10,159,row,Consolidated statement of income,2.149
+docling,hybrid + prior + rerank minilm,orsted,2024,ebit,Operating profit EBIT consolidated income statement,159;32;36,1.0,10,159,row,Consolidated statement of income,2.45
+docling,hybrid + prior + rerank minilm,orsted,2024,net_profit,Profit for the year consolidated income statement,159;32;36,2.0,10,159,row,Consolidated statement of income,1.648
+docling,hybrid + prior + rerank minilm,orsted,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,162;34;36,1.0,10,162,row,Consolidated statement of cash flows,1.508
+docling,hybrid + prior + rerank minilm,orsted,2024,total_assets,Total assets consolidated balance sheet,160;36,,10,204,row,Consolidated financial statements > Deferred tax,2.146
+docling,hybrid + prior + rerank minilm,orsted,2024,total_equity,Total equity consolidated balance sheet,160;36,,10,214,row,Consolidated financial statements > Note 5.5,2.225
+docling,hybrid + prior + rerank minilm,orsted,2024,employees,Number of employees at year end headcount,133;135,,10,36,row,Five-year summary,2.156
+docling,hybrid + prior + rerank minilm,orsted,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,94,4.0,10,94,row,"Gross scope 1, 2, 3, and total GHG emissions",0.748
+docling,hybrid + prior + rerank minilm,orsted,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,94,2.0,10,94,row,"Gross scope 1, 2, 3, and total GHG emissions",3.336
+docling,hybrid + prior + rerank minilm,orsted,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,94;36,5.0,10,94,row,"Gross scope 1, 2, 3, and total GHG emissions",1.197
+docling,hybrid + prior + rerank minilm,orsted,2024,energy_consumption,Total energy consumption MWh GJ,93,1.0,10,93,table,Energy consumption,2.891
+docling,hybrid + prior + rerank minilm,orsted,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,93,3.0,10,36,row,Five-year summary,2.607
+docling,hybrid + prior + rerank minilm,orsted,2024,women_in_management,Women in management gender diversity %,135,,10,129,text,Tracking effectiveness of actions,2.133
+docling,hybrid + prior + rerank minilm,orsted,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,136,4.0,10,36,row,Five-year summary,2.712
+docling,hybrid + prior + rerank minilm,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,2.834
+docling,hybrid + prior + rerank minilm,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,2.367
+docling,hybrid + prior + rerank minilm,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,2.389
+docling,hybrid + prior + rerank minilm,orsted,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,120;30;32,1.0,10,120,row,Consolidated statement of cash flows > 1 January - 31 December,2.11
+docling,hybrid + prior + rerank minilm,orsted,2025,total_assets,Total assets consolidated balance sheet,118;32,,10,147,row,Consolidated financial statements > Contract assets and liabilities,2.305
+docling,hybrid + prior + rerank minilm,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,172,row,Consolidated financial statements > Maturity analysis of financial liabilities,2.347
+docling,hybrid + prior + rerank minilm,orsted,2025,employees,Number of employees at year end headcount,97,,10,135,text,Consolidated financial statements > Pension plans and number of employees,1.569
+docling,hybrid + prior + rerank minilm,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,4.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",1.766
+docling,hybrid + prior + rerank minilm,orsted,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,78,1.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",2.454
+docling,hybrid + prior + rerank minilm,orsted,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,78;32,6.0,10,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",2.488
+docling,hybrid + prior + rerank minilm,orsted,2025,energy_consumption,Total energy consumption MWh GJ,77,2.0,10,77,table,Energy consumption,2.351
+docling,hybrid + prior + rerank minilm,orsted,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,77,2.0,10,77,text,Share of renewable energy consumption,2.44
+docling,hybrid + prior + rerank minilm,orsted,2025,women_in_management,Women in management gender diversity %,98,7.0,10,98,text,Diversity and remuneration,1.83
+docling,hybrid + prior + rerank minilm,orsted,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,99,3.0,10,144,row,Consolidated financial statements > Impairments,2.639
+docling,hybrid + prior + rerank minilm,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,1.0,10,137,row,Consolidated financial statements > Income statement > 1 January - 31 December,1.679
+docling,hybrid + prior + rerank minilm,vestas,2024,ebit,Operating profit EBIT consolidated income statement,137;10,4.0,10,136,text,Consolidated financial statements > Operating profit (EBIT) after special items,2.452
+docling,hybrid + prior + rerank minilm,vestas,2024,net_profit,Profit for the year consolidated income statement,137;10,2.0,10,136,text,Consolidated financial statements > Net profit for the year,2.41
+docling,hybrid + prior + rerank minilm,vestas,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,142;10,2.0,10,141,text,Consolidated financial statements > Cash flow from operating activities,2.657
+docling,hybrid + prior + rerank minilm,vestas,2024,total_assets,Total assets consolidated balance sheet,138,,10,174,row,Consolidated financial statements > 4.3 Financial assets and liabilities,2.074
+docling,hybrid + prior + rerank minilm,vestas,2024,total_equity,Total equity consolidated balance sheet,138;10,1.0,10,138,row,Consolidated financial statements > Equity and liabilities,2.986
+docling,hybrid + prior + rerank minilm,vestas,2024,employees,Number of employees at year end headcount,150;11,2.0,10,106,row,Contract type and Regions 2024,2.779
+docling,hybrid + prior + rerank minilm,vestas,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,79;11;78,1.0,10,78,text,Scope 1 and 2 GHG emissions,2.919
+docling,hybrid + prior + rerank minilm,vestas,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,11,1.0,10,11,row,Sustainability key figures,2.601
+docling,hybrid + prior + rerank minilm,vestas,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,11,,10,73,text,Scope 3 GHG emissions,16.773
+docling,hybrid + prior + rerank minilm,vestas,2024,energy_consumption,Total energy consumption MWh GJ,78,2.0,10,11,row,Sustainability key figures,1.505
+docling,hybrid + prior + rerank minilm,vestas,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,78;11,1.0,10,11,table,Sustainability key figures,3.552
+docling,hybrid + prior + rerank minilm,vestas,2024,women_in_management,Women in management gender diversity %,108;11,3.0,10,11,row,Sustainability key figures,3.517
+docling,hybrid + prior + rerank minilm,vestas,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,11;101,1.0,10,11,row,Sustainability key figures,3.317
+docling,hybrid + prior + rerank minilm,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,2.329
+docling,hybrid + prior + rerank minilm,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,5.744
+docling,hybrid + prior + rerank minilm,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,1.0,10,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,3.91
+docling,hybrid + prior + rerank minilm,vestas,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,138;8;26,1.0,10,138,row,Consolidated financial statements > Statement of cash flows > 1 January - 31 December,3.278
+docling,hybrid + prior + rerank minilm,vestas,2025,total_assets,Total assets consolidated balance sheet,136,,10,165,row,Consolidated financial statements > 4.3 Financial assets and liabilities,4.379
+docling,hybrid + prior + rerank minilm,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,1.0,10,136,row,Consolidated financial statements > Equity and liabilities,3.636
+docling,hybrid + prior + rerank minilm,vestas,2025,employees,Number of employees at year end headcount,144;9,1.0,10,9,row,Sustainability key figures,2.747
+docling,hybrid + prior + rerank minilm,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,90;9;89,3.0,10,87,row,Target for Scope 1 and 2 GHG emissions,3.764
+docling,hybrid + prior + rerank minilm,vestas,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,9,1.0,10,9,row,Sustainability key figures,3.984
+docling,hybrid + prior + rerank minilm,vestas,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,9,,10,89,text,Scope 3 GHG emissions,7.624
+docling,hybrid + prior + rerank minilm,vestas,2025,energy_consumption,Total energy consumption MWh GJ,88,3.0,10,9,table,Sustainability key figures,4.465
+docling,hybrid + prior + rerank minilm,vestas,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,88;9,1.0,10,9,table,Sustainability key figures,4.366
+docling,hybrid + prior + rerank minilm,vestas,2025,women_in_management,Women in management gender diversity %,104;9,2.0,10,9,row,Sustainability key figures,3.514
+docling,hybrid + prior + rerank minilm,vestas,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,9;102,1.0,10,9,row,Sustainability key figures,4.14
+docling,extractor context · baseline,novo_nordisk,2024,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,102;7;107;108,4.0,12,101,table,Consolidated financial statements,0.573
+docling,extractor context · baseline,novo_nordisk,2024,ebit,Operating profit EBIT consolidated income statement | Financial key figures operating profit EBIT,102;7,,7,136,table,Consolidated financial statements > Reconciliation of operating profit to operating profit after tax,0.518
+docling,extractor context · baseline,novo_nordisk,2024,net_profit,Profit for the year consolidated income statement | Financial key figures net profit for the year,102;7;103,1.0,12,102,table,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.565
+docling,extractor context · baseline,novo_nordisk,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement | Financial key figures cash flow from operating activities,103,3.0,7,137,table,Consolidated financial statements > Cash flow from operating activities/net profit in %,0.677
+docling,extractor context · baseline,novo_nordisk,2024,total_assets,Total assets consolidated balance sheet | Total assets statement of financial position | Financial key figures total assets | Assets total consolidated statement of financial position 31 December,104,1.0,12,104,table,Consolidated financial statements > Balance sheet at 31 December,0.707
+docling,extractor context · baseline,novo_nordisk,2024,total_equity,Total equity consolidated balance sheet | Equity statement of financial position | Financial key figures total equity,104,1.0,12,104,table,Consolidated financial statements > Balance sheet at 31 December,0.68
+docling,extractor context · baseline,novo_nordisk,2024,employees,Number of employees at year end headcount | Number of full-time employees FTE,110;82,1.0,7,110,table,Consolidated financial statements > Number of employees,0.618
+docling,extractor context · baseline,novo_nordisk,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,58;48,2.0,6,58,table,Progress on GHG emissions,0.513
+docling,extractor context · baseline,novo_nordisk,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,58;48,3.0,6,58,table,Progress on GHG emissions,0.57
+docling,extractor context · baseline,novo_nordisk,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,58;48,7.0,7,58,table,Progress on GHG emissions,0.528
+docling,extractor context · baseline,novo_nordisk,2024,energy_consumption,Total energy consumption MWh GJ,58,1.0,7,58,table,Progress on energy consumption,0.449
+docling,extractor context · baseline,novo_nordisk,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,58,1.0,8,58,table,Progress on energy consumption,0.651
+docling,extractor context · baseline,novo_nordisk,2024,women_in_management,Women in management gender diversity %,87,1.0,6,87,table,Performance,0.485
+docling,extractor context · baseline,novo_nordisk,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked | Lost time injury rate LTIR ppm | Rate of recordable work-related accidents own workforce health and safety,48,2.0,10,84,table,Performance,1.063
+docling,extractor context · baseline,novo_nordisk,2025,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,83;8;88;89,3.0,11,82,table,Consolidated financial statements,0.499
+docling,extractor context · baseline,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement | Financial key figures operating profit EBIT,83;8,,8,117,table,Consolidated financial statements > Reconciliation of operating profit to operating profit after tax,0.561
+docling,extractor context · baseline,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement | Financial key figures net profit for the year,83;8;84;86;100,2.0,11,92,table,Consolidated financial statements > Income taxes expensed,0.562
+docling,extractor context · baseline,novo_nordisk,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement | Financial key figures cash flow from operating activities,84,3.0,8,116,table,Consolidated financial statements > Free Cash Flow,0.635
+docling,extractor context · baseline,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet | Total assets statement of financial position | Financial key figures total assets | Assets total consolidated statement of financial position 31 December,85;8,1.0,12,85,table,Consolidated financial statements > Balance sheet > at 31 December,0.808
+docling,extractor context · baseline,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet | Equity statement of financial position | Financial key figures total equity,85;8,1.0,12,85,table,Consolidated financial statements > Balance sheet > at 31 December,0.63
+docling,extractor context · baseline,novo_nordisk,2025,employees,Number of employees at year end headcount | Number of full-time employees FTE,58;8,,9,91,table,Consolidated financial statements > Number of employees,0.539
+docling,extractor context · baseline,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,1.0,7,66,table,"4.1.4 Scope 1, 2 and 3 GHG emissions",0.457
+docling,extractor context · baseline,novo_nordisk,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,66,1.0,6,66,table,"4.1.4 Scope 1, 2 and 3 GHG emissions",0.564
+docling,extractor context · baseline,novo_nordisk,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,66,1.0,6,66,table,"4.1.4 Scope 1, 2 and 3 GHG emissions",0.494
+docling,extractor context · baseline,novo_nordisk,2025,energy_consumption,Total energy consumption MWh GJ,65,1.0,9,65,table,4.1.3 Energy consumption and mix,0.414
+docling,extractor context · baseline,novo_nordisk,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,65,1.0,8,65,table,4.1.3 Energy consumption and mix,0.484
+docling,extractor context · baseline,novo_nordisk,2025,women_in_management,Women in management gender diversity %,61,1.0,8,61,table,3.3.3 Diversity metrics - Management levels,0.384
+docling,extractor context · baseline,novo_nordisk,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked | Lost time injury rate LTIR ppm | Rate of recordable work-related accidents own workforce health and safety,59,1.0,11,59,table,3.2.1 Health and safety (own employees),0.785
+docling,extractor context · baseline,orsted,2024,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,159;32;169;171,11.0,12,158,table,Consolidated financial statements,0.54
+docling,extractor context · baseline,orsted,2024,ebit,Operating profit EBIT consolidated income statement | Financial key figures operating profit EBIT,159;32;36,1.0,8,159,table,Consolidated statement of income,0.612
+docling,extractor context · baseline,orsted,2024,net_profit,Profit for the year consolidated income statement | Financial key figures net profit for the year,159;32;36,3.0,11,202,table,Consolidated financial statements > Tax on profit (loss) for the year Note 4.2 - continued,0.56
+docling,extractor context · baseline,orsted,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement | Financial key figures cash flow from operating activities,162;34;36,1.0,6,34,table,Cash flows from operating activities,0.666
+docling,extractor context · baseline,orsted,2024,total_assets,Total assets consolidated balance sheet | Total assets statement of financial position | Financial key figures total assets | Assets total consolidated statement of financial position 31 December,160;36,6.0,12,227,table,Consolidated financial statements > Credit risks,0.775
+docling,extractor context · baseline,orsted,2024,total_equity,Total equity consolidated balance sheet | Equity statement of financial position | Financial key figures total equity,160;36,,12,192,table,Consolidated financial statements > Tax equity liabilities,0.662
+docling,extractor context · baseline,orsted,2024,employees,Number of employees at year end headcount | Number of full-time employees FTE,133;135,2.0,8,133,table,People,0.567
+docling,extractor context · baseline,orsted,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,94,3.0,8,94,table,"Gross scope 1, 2, 3, and total GHG emissions",0.478
+docling,extractor context · baseline,orsted,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,94,3.0,8,94,table,"Gross scope 1, 2, 3, and total GHG emissions",0.562
+docling,extractor context · baseline,orsted,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,94;36,,8,94,table,"Gross scope 1, 2, 3, and total GHG emissions",0.521
+docling,extractor context · baseline,orsted,2024,energy_consumption,Total energy consumption MWh GJ,93,2.0,7,93,table,Energy consumption,0.391
+docling,extractor context · baseline,orsted,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,93,1.0,8,93,table,Energy consumption,0.495
+docling,extractor context · baseline,orsted,2024,women_in_management,Women in management gender diversity %,135,1.0,10,135,table,Diversity and pay gap,0.452
+docling,extractor context · baseline,orsted,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked | Lost time injury rate LTIR ppm | Rate of recordable work-related accidents own workforce health and safety,136,1.0,9,136,table,Safety,0.854
+docling,extractor context · baseline,orsted,2025,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,117;29;127;129,9.0,9,174,table,Consolidated financial statements > Revenue composition of offshore and onshore assets 2026-2030 1,0.519
+docling,extractor context · baseline,orsted,2025,ebit,Operating profit EBIT consolidated income statement | Financial key figures operating profit EBIT,117;29;32;127,1.0,9,29,table,EBITDA excluding new partnerships and cancellation fees,0.525
+docling,extractor context · baseline,orsted,2025,net_profit,Profit for the year consolidated income statement | Financial key figures net profit for the year,117;29;32;119;168,2.0,10,160,table,Consolidated financial statements > Tax on profit (loss) for the year,0.606
+docling,extractor context · baseline,orsted,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement | Financial key figures cash flow from operating activities,120;30;32,2.0,9,120,table,Consolidated statement of cash flows > 1 January - 31 December,0.588
+docling,extractor context · baseline,orsted,2025,total_assets,Total assets consolidated balance sheet | Total assets statement of financial position | Financial key figures total assets | Assets total consolidated statement of financial position 31 December,118;32,5.0,8,185,table,Consolidated financial statements > Credit risks,0.731
+docling,extractor context · baseline,orsted,2025,total_equity,Total equity consolidated balance sheet | Equity statement of financial position | Financial key figures total equity,118;32;38,,12,185,table,Consolidated financial statements > Credit risks,0.647
+docling,extractor context · baseline,orsted,2025,employees,Number of employees at year end headcount | Number of full-time employees FTE,97,3.0,8,97,table,People,0.547
+docling,extractor context · baseline,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,2.0,10,79,table,"Scope 3, category 2 - capital goods allocation methodology change",0.472
+docling,extractor context · baseline,orsted,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,78,3.0,8,79,table,"Scope 3, category 2 - capital goods allocation methodology change",0.576
+docling,extractor context · baseline,orsted,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,78;32,3.0,10,79,table,"Scope 3, category 2 - capital goods allocation methodology change",0.507
+docling,extractor context · baseline,orsted,2025,energy_consumption,Total energy consumption MWh GJ,77,1.0,8,77,table,Energy consumption,0.397
+docling,extractor context · baseline,orsted,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,77,1.0,8,77,table,Share of renewable energy consumption,0.474
+docling,extractor context · baseline,orsted,2025,women_in_management,Women in management gender diversity %,98,1.0,11,98,table,Diversity and remuneration,0.405
+docling,extractor context · baseline,orsted,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked | Lost time injury rate LTIR ppm | Rate of recordable work-related accidents own workforce health and safety,99,1.0,11,99,table,Safety,0.842
+docling,extractor context · baseline,vestas,2024,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,137;10;145,5.0,12,165,table,Consolidated financial statements > Summarised financial information for joint ventures and associates,0.505
+docling,extractor context · baseline,vestas,2024,ebit,Operating profit EBIT consolidated income statement | Financial key figures operating profit EBIT,137;10,3.0,11,164,table,Consolidated financial statements > Income/(loss) from investments in joint ventures and associates,0.538
+docling,extractor context · baseline,vestas,2024,net_profit,Profit for the year consolidated income statement | Financial key figures net profit for the year,137;10,2.0,12,178,table,Consolidated financial statements > Income tax for the year,0.552
+docling,extractor context · baseline,vestas,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement | Financial key figures cash flow from operating activities,142;10,2.0,6,141,table,Consolidated financial statements > Adjusted free cash flow,0.599
+docling,extractor context · baseline,vestas,2024,total_assets,Total assets consolidated balance sheet | Total assets statement of financial position | Financial key figures total assets | Assets total consolidated statement of financial position 31 December,138,,12,165,table,Consolidated financial statements > Summarised financial information for joint ventures and associates,0.948
+docling,extractor context · baseline,vestas,2024,total_equity,Total equity consolidated balance sheet | Equity statement of financial position | Financial key figures total equity,138;10,8.0,12,170,table,Consolidated financial statements > Financial instruments and cash deposits,0.611
+docling,extractor context · baseline,vestas,2024,employees,Number of employees at year end headcount | Number of full-time employees FTE,150;11,,9,106,table,"Characteristics of employees, end of year",0.539
+docling,extractor context · baseline,vestas,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,79;11;78,2.0,8,77,table,98.8% of our total GHG emissions originate in the value chain,0.477
+docling,extractor context · baseline,vestas,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,11,,8,77,table,98.8% of our total GHG emissions originate in the value chain,0.556
+docling,extractor context · baseline,vestas,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,11,,8,77,table,98.8% of our total GHG emissions originate in the value chain,0.512
+docling,extractor context · baseline,vestas,2024,energy_consumption,Total energy consumption MWh GJ,78,1.0,8,78,table,E1-5,0.391
+docling,extractor context · baseline,vestas,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,78;11,1.0,8,78,table,E1-5,0.493
+docling,extractor context · baseline,vestas,2024,women_in_management,Women in management gender diversity %,108;11,1.0,9,108,table,Employee Code of Conduct,0.392
+docling,extractor context · baseline,vestas,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked | Lost time injury rate LTIR ppm | Rate of recordable work-related accidents own workforce health and safety,11;101,1.0,10,101,table,S1-14,1.081
+docling,extractor context · baseline,vestas,2025,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,135;8;99;140,5.0,12,155,table,Consolidated financial statements > Summarised statement of comprehensive income,0.516
+docling,extractor context · baseline,vestas,2025,ebit,Operating profit EBIT consolidated income statement | Financial key figures operating profit EBIT,135;8;140,4.0,11,155,table,Consolidated financial statements > Summarised statement of comprehensive income,0.517
+docling,extractor context · baseline,vestas,2025,net_profit,Profit for the year consolidated income statement | Financial key figures net profit for the year,135;8;137;138,3.0,11,168,table,Consolidated financial statements > Income tax for the year,0.543
+docling,extractor context · baseline,vestas,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement | Financial key figures cash flow from operating activities,138;8;26,1.0,7,26,table,Adjusted free cash flow,0.612
+docling,extractor context · baseline,vestas,2025,total_assets,Total assets consolidated balance sheet | Total assets statement of financial position | Financial key figures total assets | Assets total consolidated statement of financial position 31 December,136,,11,155,table,Consolidated financial statements > Summarised balance sheet,0.863
+docling,extractor context · baseline,vestas,2025,total_equity,Total equity consolidated balance sheet | Equity statement of financial position | Financial key figures total equity,136;8,8.0,12,155,table,Consolidated financial statements > Summarised balance sheet,0.715
+docling,extractor context · baseline,vestas,2025,employees,Number of employees at year end headcount | Number of full-time employees FTE,144;9,,10,107,table,"SBM-1, S1-6",0.522
+docling,extractor context · baseline,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,90;9;89,8.0,9,87,table,Target for Scope 1 and 2 GHG emissions,0.463
+docling,extractor context · baseline,vestas,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,9,,6,87,table,Target for Scope 1 and 2 GHG emissions,0.552
+docling,extractor context · baseline,vestas,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,9,,9,82,table,Scope 3 GHG emissions,0.525
+docling,extractor context · baseline,vestas,2025,energy_consumption,Total energy consumption MWh GJ,88,1.0,8,88,table,E1-5,0.425
+docling,extractor context · baseline,vestas,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,88;9,1.0,7,88,table,E1-5,0.496
+docling,extractor context · baseline,vestas,2025,women_in_management,Women in management gender diversity %,104;9,1.0,7,104,table,S1-9,0.409
+docling,extractor context · baseline,vestas,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked | Lost time injury rate LTIR ppm | Rate of recordable work-related accidents own workforce health and safety,9;102,2.0,8,82,table,and Lost Time Injuries per million working hours (LTIR),0.844
+docling,extractor context · default,novo_nordisk,2024,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,102;7;107;108,4.0,11,101,row,Consolidated financial statements,0.53
+docling,extractor context · default,novo_nordisk,2024,ebit,Operating profit EBIT consolidated income statement | Financial key figures operating profit EBIT,102;7,2.0,9,135,row,Consolidated financial statements > EBITDA and EBITDA at constant exchange rates,0.535
+docling,extractor context · default,novo_nordisk,2024,net_profit,Profit for the year consolidated income statement | Financial key figures net profit for the year,102;7;103,3.0,11,102,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.555
+docling,extractor context · default,novo_nordisk,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement | Financial key figures cash flow from operating activities,103,,5,137,row,Consolidated financial statements > Cash flow from operating activities/net profit in %,0.595
+docling,extractor context · default,novo_nordisk,2024,total_assets,Total assets consolidated balance sheet | Total assets statement of financial position | Financial key figures total assets | Assets total consolidated statement of financial position 31 December,104,1.0,9,104,row,Consolidated financial statements > Balance sheet at 31 December,0.745
+docling,extractor context · default,novo_nordisk,2024,total_equity,Total equity consolidated balance sheet | Equity statement of financial position | Financial key figures total equity,104,2.0,12,104,row,Consolidated financial statements > Balance sheet at 31 December,0.649
+docling,extractor context · default,novo_nordisk,2024,employees,Number of employees at year end headcount | Number of full-time employees FTE,110;82,1.0,5,110,row,Consolidated financial statements > Number of employees,0.533
+docling,extractor context · default,novo_nordisk,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,58;48,2.0,7,58,row,Progress on GHG emissions,0.476
+docling,extractor context · default,novo_nordisk,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,58;48,2.0,6,58,row,Progress on GHG emissions,0.557
+docling,extractor context · default,novo_nordisk,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,58;48,1.0,7,48,row,Key ESG performance metrics for the year ended 31 December,0.528
+docling,extractor context · default,novo_nordisk,2024,energy_consumption,Total energy consumption MWh GJ,58,1.0,7,58,table,Progress on energy consumption,0.399
+docling,extractor context · default,novo_nordisk,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,58,2.0,8,133,row,Consolidated financial statements > 5.7 Companies in the Novo Nordisk Group,0.462
+docling,extractor context · default,novo_nordisk,2024,women_in_management,Women in management gender diversity %,87,1.0,9,87,row,Performance,0.382
+docling,extractor context · default,novo_nordisk,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked | Lost time injury rate LTIR ppm | Rate of recordable work-related accidents own workforce health and safety,48,,10,120,table,Consolidated financial statements > Exchange rates applied for selected currencies,0.819
+docling,extractor context · default,novo_nordisk,2025,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,83;8;88;89,4.0,11,82,row,Consolidated financial statements,0.488
+docling,extractor context · default,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement | Financial key figures operating profit EBIT,83;8,2.0,10,82,row,Consolidated financial statements,0.505
+docling,extractor context · default,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement | Financial key figures net profit for the year,83;8;84;86;100,3.0,12,83,row,Consolidated financial statements > Income statement and Statement of comprehensive income for the year ended 31 December,0.531
+docling,extractor context · default,novo_nordisk,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement | Financial key figures cash flow from operating activities,84,1.0,6,84,row,Consolidated financial statements > Cash flow statement for the year ended 31 December,0.612
+docling,extractor context · default,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet | Total assets statement of financial position | Financial key figures total assets | Assets total consolidated statement of financial position 31 December,85;8,2.0,10,85,row,Consolidated financial statements > Balance sheet > at 31 December,0.764
+docling,extractor context · default,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet | Equity statement of financial position | Financial key figures total equity,85;8,1.0,11,85,row,Consolidated financial statements > Balance sheet > at 31 December,0.656
+docling,extractor context · default,novo_nordisk,2025,employees,Number of employees at year end headcount | Number of full-time employees FTE,58;8,5.0,5,91,row,Consolidated financial statements > Number of employees,0.525
+docling,extractor context · default,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,3.0,6,8,row,Five-year overview,0.43
+docling,extractor context · default,novo_nordisk,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,66,3.0,5,8,row,Five-year overview,0.643
+docling,extractor context · default,novo_nordisk,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,66,2.0,8,8,row,Five-year overview,0.51
+docling,extractor context · default,novo_nordisk,2025,energy_consumption,Total energy consumption MWh GJ,65,3.0,7,65,row,4.1.3 Energy consumption and mix,0.409
+docling,extractor context · default,novo_nordisk,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,65,2.0,9,113,row,Consolidated financial statements > 5.6 Companies in the Novo Nordisk Group,0.461
+docling,extractor context · default,novo_nordisk,2025,women_in_management,Women in management gender diversity %,61,6.0,6,109,row,Consolidated financial statements > Management Board,0.407
+docling,extractor context · default,novo_nordisk,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked | Lost time injury rate LTIR ppm | Rate of recordable work-related accidents own workforce health and safety,59,,11,8,row,Five-year overview,0.884
+docling,extractor context · default,orsted,2024,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,159;32;169;171,2.0,11,158,row,Consolidated financial statements,0.518
+docling,extractor context · default,orsted,2024,ebit,Operating profit EBIT consolidated income statement | Financial key figures operating profit EBIT,159;32;36,1.0,5,159,row,Consolidated statement of income,0.489
+docling,extractor context · default,orsted,2024,net_profit,Profit for the year consolidated income statement | Financial key figures net profit for the year,159;32;36,3.0,9,202,row,Consolidated financial statements > Tax on profit (loss) for the year Note 4.2 - continued,0.602
+docling,extractor context · default,orsted,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement | Financial key figures cash flow from operating activities,162;34;36,1.0,6,162,row,Consolidated statement of cash flows,0.657
+docling,extractor context · default,orsted,2024,total_assets,Total assets consolidated balance sheet | Total assets statement of financial position | Financial key figures total assets | Assets total consolidated statement of financial position 31 December,160;36,4.0,12,227,row,Consolidated financial statements > Credit risks,0.799
+docling,extractor context · default,orsted,2024,total_equity,Total equity consolidated balance sheet | Equity statement of financial position | Financial key figures total equity,160;36,4.0,12,213,row,Consolidated financial statements > Note 5.4,0.69
+docling,extractor context · default,orsted,2024,employees,Number of employees at year end headcount | Number of full-time employees FTE,133;135,3.0,8,36,row,Five-year summary,0.597
+docling,extractor context · default,orsted,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,94,4.0,6,94,row,"Gross scope 1, 2, 3, and total GHG emissions",0.547
+docling,extractor context · default,orsted,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,94,2.0,8,94,row,"Gross scope 1, 2, 3, and total GHG emissions",0.602
+docling,extractor context · default,orsted,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,94;36,3.0,5,94,row,"Gross scope 1, 2, 3, and total GHG emissions",0.57
+docling,extractor context · default,orsted,2024,energy_consumption,Total energy consumption MWh GJ,93,3.0,9,36,row,Five-year summary,0.444
+docling,extractor context · default,orsted,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,93,2.0,6,36,row,Five-year summary,0.531
+docling,extractor context · default,orsted,2024,women_in_management,Women in management gender diversity %,135,3.0,11,135,row,Diversity and pay gap,0.429
+docling,extractor context · default,orsted,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked | Lost time injury rate LTIR ppm | Rate of recordable work-related accidents own workforce health and safety,136,5.0,10,36,row,Five-year summary,0.887
+docling,extractor context · default,orsted,2025,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,117;29;127;129,1.0,10,117,row,Consolidated statement of income > 1 January - 31 December,0.564
+docling,extractor context · default,orsted,2025,ebit,Operating profit EBIT consolidated income statement | Financial key figures operating profit EBIT,117;29;32;127,1.0,5,117,row,Consolidated statement of income > 1 January - 31 December,0.582
+docling,extractor context · default,orsted,2025,net_profit,Profit for the year consolidated income statement | Financial key figures net profit for the year,117;29;32;119;168,1.0,10,117,row,Consolidated statement of comprehensive income > 1 January - 31 December,0.612
+docling,extractor context · default,orsted,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement | Financial key figures cash flow from operating activities,120;30;32,1.0,8,120,row,Consolidated statement of cash flows > 1 January - 31 December,0.666
+docling,extractor context · default,orsted,2025,total_assets,Total assets consolidated balance sheet | Total assets statement of financial position | Financial key figures total assets | Assets total consolidated statement of financial position 31 December,118;32,10.0,11,185,row,Consolidated financial statements > Credit risks,0.808
+docling,extractor context · default,orsted,2025,total_equity,Total equity consolidated balance sheet | Equity statement of financial position | Financial key figures total equity,118;32;38,6.0,12,185,table,Consolidated financial statements > Credit risks,0.695
+docling,extractor context · default,orsted,2025,employees,Number of employees at year end headcount | Number of full-time employees FTE,97,1.0,9,97,row,People,0.602
+docling,extractor context · default,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,3.0,8,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.5
+docling,extractor context · default,orsted,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,78,1.0,9,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.589
+docling,extractor context · default,orsted,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,78;32,5.0,6,78,row,"Scope 1, 2, and 3 greenhouse gas (GHG) emissions",0.56
+docling,extractor context · default,orsted,2025,energy_consumption,Total energy consumption MWh GJ,77,1.0,7,77,table,Energy consumption,0.447
+docling,extractor context · default,orsted,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,77,1.0,6,77,row,Energy consumption,0.855
+docling,extractor context · default,orsted,2025,women_in_management,Women in management gender diversity %,98,2.0,11,98,row,Diversity and remuneration,0.445
+docling,extractor context · default,orsted,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked | Lost time injury rate LTIR ppm | Rate of recordable work-related accidents own workforce health and safety,99,,12,194,table,Consolidated financial statements > Non-IFRS financial measures,0.89
+docling,extractor context · default,vestas,2024,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,137;10;145,1.0,12,137,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.551
+docling,extractor context · default,vestas,2024,ebit,Operating profit EBIT consolidated income statement | Financial key figures operating profit EBIT,137;10,1.0,10,137,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.56
+docling,extractor context · default,vestas,2024,net_profit,Profit for the year consolidated income statement | Financial key figures net profit for the year,137;10,1.0,10,137,row,Consolidated financial statements > Statement of comprehensive income > 1 January - 31 December,0.586
+docling,extractor context · default,vestas,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement | Financial key figures cash flow from operating activities,142;10,1.0,8,142,row,Consolidated financial statements > Statement of cash flows > 1 January - 31 December,0.671
+docling,extractor context · default,vestas,2024,total_assets,Total assets consolidated balance sheet | Total assets statement of financial position | Financial key figures total assets | Assets total consolidated statement of financial position 31 December,138,4.0,12,174,row,Consolidated financial statements > 4.3 Financial assets and liabilities,0.806
+docling,extractor context · default,vestas,2024,total_equity,Total equity consolidated balance sheet | Equity statement of financial position | Financial key figures total equity,138;10,5.0,12,170,row,Consolidated financial statements > Financial instruments and cash deposits,0.685
+docling,extractor context · default,vestas,2024,employees,Number of employees at year end headcount | Number of full-time employees FTE,150;11,1.0,9,150,row,Consolidated financial statements > Staff costs,0.623
+docling,extractor context · default,vestas,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,79;11;78,2.0,9,11,row,Sustainability key figures,0.523
+docling,extractor context · default,vestas,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,11,1.0,6,11,row,Sustainability key figures,0.605
+docling,extractor context · default,vestas,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,11,9.0,9,11,row,Sustainability key figures,0.545
+docling,extractor context · default,vestas,2024,energy_consumption,Total energy consumption MWh GJ,78,1.0,5,78,row,E1-5,0.401
+docling,extractor context · default,vestas,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,78;11,1.0,7,11,table,Sustainability key figures,0.487
+docling,extractor context · default,vestas,2024,women_in_management,Women in management gender diversity %,108;11,2.0,7,11,row,Sustainability key figures,0.436
+docling,extractor context · default,vestas,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked | Lost time injury rate LTIR ppm | Rate of recordable work-related accidents own workforce health and safety,11;101,1.0,6,11,row,Sustainability key figures,0.868
+docling,extractor context · default,vestas,2025,revenue,Revenue consolidated income statement | Financial key figures revenue net sales,135;8;99;140,1.0,12,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.551
+docling,extractor context · default,vestas,2025,ebit,Operating profit EBIT consolidated income statement | Financial key figures operating profit EBIT,135;8;140,1.0,9,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.57
+docling,extractor context · default,vestas,2025,net_profit,Profit for the year consolidated income statement | Financial key figures net profit for the year,135;8;137;138,1.0,9,135,row,Consolidated financial statements > Income statement > 1 January - 31 December,0.583
+docling,extractor context · default,vestas,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement | Financial key figures cash flow from operating activities,138;8;26,1.0,8,138,row,Consolidated financial statements > Statement of cash flows > 1 January - 31 December,0.664
+docling,extractor context · default,vestas,2025,total_assets,Total assets consolidated balance sheet | Total assets statement of financial position | Financial key figures total assets | Assets total consolidated statement of financial position 31 December,136,5.0,12,161,row,Consolidated financial statements > Financial instruments and cash deposits,0.736
+docling,extractor context · default,vestas,2025,total_equity,Total equity consolidated balance sheet | Equity statement of financial position | Financial key figures total equity,136;8,4.0,12,161,row,Consolidated financial statements > Financial instruments and cash deposits,0.676
+docling,extractor context · default,vestas,2025,employees,Number of employees at year end headcount | Number of full-time employees FTE,144;9,1.0,10,144,row,Consolidated financial statements > Staff costs,0.642
+docling,extractor context · default,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,90;9;89,7.0,9,87,row,Target for Scope 1 and 2 GHG emissions,0.479
+docling,extractor context · default,vestas,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,9,1.0,6,9,row,Sustainability key figures,0.641
+docling,extractor context · default,vestas,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,9,,9,9,row,Sustainability key figures,0.532
+docling,extractor context · default,vestas,2025,energy_consumption,Total energy consumption MWh GJ,88,3.0,7,9,row,Sustainability key figures,0.428
+docling,extractor context · default,vestas,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,88;9,1.0,7,9,table,Sustainability key figures,0.491
+docling,extractor context · default,vestas,2025,women_in_management,Women in management gender diversity %,104;9,3.0,8,9,row,Sustainability key figures,0.415
+docling,extractor context · default,vestas,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked | Lost time injury rate LTIR ppm | Rate of recordable work-related accidents own workforce health and safety,9;102,1.0,6,9,row,Sustainability key figures,0.879
+pymupdf_baseline,hybrid,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,5.0,10,126,text,,0.052
+pymupdf_baseline,hybrid,novo_nordisk,2024,ebit,Operating profit EBIT consolidated income statement,102;7,5.0,10,135,text,,0.053
+pymupdf_baseline,hybrid,novo_nordisk,2024,net_profit,Profit for the year consolidated income statement,102;7;103,2.0,10,147,text,,0.06
+pymupdf_baseline,hybrid,novo_nordisk,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,103,4.0,10,137,text,,0.067
+pymupdf_baseline,hybrid,novo_nordisk,2024,total_assets,Total assets consolidated balance sheet,104,1.0,10,104,text,,0.05
+pymupdf_baseline,hybrid,novo_nordisk,2024,total_equity,Total equity consolidated balance sheet,104,1.0,10,104,text,,0.058
+pymupdf_baseline,hybrid,novo_nordisk,2024,employees,Number of employees at year end headcount,110;82,1.0,10,82,text,,0.067
+pymupdf_baseline,hybrid,novo_nordisk,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,58;48,7.0,10,55,text,,0.097
+pymupdf_baseline,hybrid,novo_nordisk,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,58;48,6.0,10,59,text,,0.076
+pymupdf_baseline,hybrid,novo_nordisk,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,58;48,7.0,10,59,text,,0.069
+pymupdf_baseline,hybrid,novo_nordisk,2024,energy_consumption,Total energy consumption MWh GJ,58,1.0,10,58,text,,0.059
+pymupdf_baseline,hybrid,novo_nordisk,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,58,2.0,10,59,text,,0.065
+pymupdf_baseline,hybrid,novo_nordisk,2024,women_in_management,Women in management gender diversity %,87,1.0,10,87,text,,0.053
+pymupdf_baseline,hybrid,novo_nordisk,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,48,4.0,10,84,text,,0.06
+pymupdf_baseline,hybrid,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,5.0,10,87,text,,0.051
+pymupdf_baseline,hybrid,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,6.0,10,115,text,,0.059
+pymupdf_baseline,hybrid,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,3.0,10,87,text,,0.051
+pymupdf_baseline,hybrid,novo_nordisk,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,84,7.0,10,116,text,,0.064
+pymupdf_baseline,hybrid,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,7.0,10,84,text,,0.057
+pymupdf_baseline,hybrid,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,,10,107,text,,0.057
+pymupdf_baseline,hybrid,novo_nordisk,2025,employees,Number of employees at year end headcount,58;8,1.0,10,58,text,,0.057
+pymupdf_baseline,hybrid,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,5.0,10,67,text,,0.058
+pymupdf_baseline,hybrid,novo_nordisk,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,66,4.0,10,67,text,,0.064
+pymupdf_baseline,hybrid,novo_nordisk,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,66,5.0,10,67,text,,0.063
+pymupdf_baseline,hybrid,novo_nordisk,2025,energy_consumption,Total energy consumption MWh GJ,65,1.0,10,65,text,,0.053
+pymupdf_baseline,hybrid,novo_nordisk,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,65,1.0,10,65,text,,0.056
+pymupdf_baseline,hybrid,novo_nordisk,2025,women_in_management,Women in management gender diversity %,61,1.0,10,60,text,,0.191
+pymupdf_baseline,hybrid,novo_nordisk,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,59,1.0,10,59,text,,0.097
+pymupdf_baseline,hybrid,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,4.0,10,241,text,,0.066
+pymupdf_baseline,hybrid,orsted,2024,ebit,Operating profit EBIT consolidated income statement,159;32;36,1.0,10,159,text,,0.074
+pymupdf_baseline,hybrid,orsted,2024,net_profit,Profit for the year consolidated income statement,159;32;36,2.0,10,164,text,,0.06
+pymupdf_baseline,hybrid,orsted,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,162;34;36,3.0,10,162,text,,0.079
+pymupdf_baseline,hybrid,orsted,2024,total_assets,Total assets consolidated balance sheet,160;36,,10,164,text,,0.058
+pymupdf_baseline,hybrid,orsted,2024,total_equity,Total equity consolidated balance sheet,160;36,,10,164,text,,0.062
+pymupdf_baseline,hybrid,orsted,2024,employees,Number of employees at year end headcount,133;135,2.0,10,133,text,,0.057
+pymupdf_baseline,hybrid,orsted,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,94,8.0,10,95,text,,0.166
+pymupdf_baseline,hybrid,orsted,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,94,1.0,10,94,text,,0.065
+pymupdf_baseline,hybrid,orsted,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,94;36,5.0,10,95,text,,0.07
+pymupdf_baseline,hybrid,orsted,2024,energy_consumption,Total energy consumption MWh GJ,93,1.0,10,93,text,,0.057
+pymupdf_baseline,hybrid,orsted,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,93,1.0,10,93,text,,0.066
+pymupdf_baseline,hybrid,orsted,2024,women_in_management,Women in management gender diversity %,135,7.0,10,129,text,,0.085
+pymupdf_baseline,hybrid,orsted,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,136,1.0,10,136,text,,0.074
+pymupdf_baseline,hybrid,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,,10,200,text,,0.127
+pymupdf_baseline,hybrid,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,1.0,10,117,text,,0.073
+pymupdf_baseline,hybrid,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,4.0,10,201,text,,0.069
+pymupdf_baseline,hybrid,orsted,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,120;30;32,1.0,10,30,text,,0.058
+pymupdf_baseline,hybrid,orsted,2025,total_assets,Total assets consolidated balance sheet,118;32,,10,184,text,,0.06
+pymupdf_baseline,hybrid,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,122,text,,0.06
+pymupdf_baseline,hybrid,orsted,2025,employees,Number of employees at year end headcount,97,1.0,10,96,text,,0.063
+pymupdf_baseline,hybrid,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,,10,79,text,,0.063
+pymupdf_baseline,hybrid,orsted,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,78,3.0,10,79,text,,0.063
+pymupdf_baseline,hybrid,orsted,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,78;32,,10,79,text,,0.063
+pymupdf_baseline,hybrid,orsted,2025,energy_consumption,Total energy consumption MWh GJ,77,1.0,10,77,text,,0.054
+pymupdf_baseline,hybrid,orsted,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,77,1.0,10,77,text,,0.056
+pymupdf_baseline,hybrid,orsted,2025,women_in_management,Women in management gender diversity %,98,4.0,10,98,text,,0.056
+pymupdf_baseline,hybrid,orsted,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,99,2.0,10,98,text,,0.068
+pymupdf_baseline,hybrid,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,,10,145,text,,0.053
+pymupdf_baseline,hybrid,vestas,2024,ebit,Operating profit EBIT consolidated income statement,137;10,2.0,10,136,text,,0.055
+pymupdf_baseline,hybrid,vestas,2024,net_profit,Profit for the year consolidated income statement,137;10,1.0,10,137,text,,0.055
+pymupdf_baseline,hybrid,vestas,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,142;10,3.0,10,210,text,,0.068
+pymupdf_baseline,hybrid,vestas,2024,total_assets,Total assets consolidated balance sheet,138,,10,173,text,,0.054
+pymupdf_baseline,hybrid,vestas,2024,total_equity,Total equity consolidated balance sheet,138;10,1.0,10,10,text,,0.05
+pymupdf_baseline,hybrid,vestas,2024,employees,Number of employees at year end headcount,150;11,3.0,10,219,text,,0.053
+pymupdf_baseline,hybrid,vestas,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,79;11;78,2.0,10,79,text,,0.061
+pymupdf_baseline,hybrid,vestas,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,11,,10,79,text,,0.076
+pymupdf_baseline,hybrid,vestas,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,11,,10,79,text,,0.065
+pymupdf_baseline,hybrid,vestas,2024,energy_consumption,Total energy consumption MWh GJ,78,1.0,10,78,text,,0.058
+pymupdf_baseline,hybrid,vestas,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,78;11,1.0,10,78,text,,0.063
+pymupdf_baseline,hybrid,vestas,2024,women_in_management,Women in management gender diversity %,108;11,6.0,10,111,text,,0.054
+pymupdf_baseline,hybrid,vestas,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,11;101,1.0,10,101,text,,0.062
+pymupdf_baseline,hybrid,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,7.0,10,180,text,,0.051
+pymupdf_baseline,hybrid,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,2.0,10,25,text,,0.058
+pymupdf_baseline,hybrid,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,1.0,10,135,text,,0.056
+pymupdf_baseline,hybrid,vestas,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,138;8;26,2.0,10,39,text,,0.061
+pymupdf_baseline,hybrid,vestas,2025,total_assets,Total assets consolidated balance sheet,136,1.0,10,135,text,,0.06
+pymupdf_baseline,hybrid,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,4.0,10,184,text,,0.058
+pymupdf_baseline,hybrid,vestas,2025,employees,Number of employees at year end headcount,144;9,6.0,10,107,text,,0.068
+pymupdf_baseline,hybrid,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,90;9;89,2.0,10,87,text,,0.059
+pymupdf_baseline,hybrid,vestas,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,9,9.0,10,89,text,,0.069
+pymupdf_baseline,hybrid,vestas,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,9,8.0,10,87,text,,0.054
+pymupdf_baseline,hybrid,vestas,2025,energy_consumption,Total energy consumption MWh GJ,88,1.0,10,87,text,,0.061
+pymupdf_baseline,hybrid,vestas,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,88;9,2.0,10,91,text,,0.061
+pymupdf_baseline,hybrid,vestas,2025,women_in_management,Women in management gender diversity %,104;9,2.0,10,104,text,,0.053
+pymupdf_baseline,hybrid,vestas,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,9;102,1.0,10,102,text,,0.075
+pymupdf_baseline,dense,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,3.0,10,102,text,,0.047
+pymupdf_baseline,dense,novo_nordisk,2024,ebit,Operating profit EBIT consolidated income statement,102;7,,10,135,text,,0.045
+pymupdf_baseline,dense,novo_nordisk,2024,net_profit,Profit for the year consolidated income statement,102;7;103,4.0,10,105,text,,0.049
+pymupdf_baseline,dense,novo_nordisk,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,103,3.0,10,137,text,,0.053
+pymupdf_baseline,dense,novo_nordisk,2024,total_assets,Total assets consolidated balance sheet,104,1.0,10,104,text,,0.046
+pymupdf_baseline,dense,novo_nordisk,2024,total_equity,Total equity consolidated balance sheet,104,1.0,10,104,text,,0.049
+pymupdf_baseline,dense,novo_nordisk,2024,employees,Number of employees at year end headcount,110;82,1.0,10,82,text,,0.047
+pymupdf_baseline,dense,novo_nordisk,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,58;48,3.0,10,59,text,,0.044
+pymupdf_baseline,dense,novo_nordisk,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,58;48,5.0,10,59,text,,0.049
+pymupdf_baseline,dense,novo_nordisk,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,58;48,4.0,10,59,text,,0.052
+pymupdf_baseline,dense,novo_nordisk,2024,energy_consumption,Total energy consumption MWh GJ,58,2.0,10,59,text,,0.049
+pymupdf_baseline,dense,novo_nordisk,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,58,2.0,10,59,text,,0.047
+pymupdf_baseline,dense,novo_nordisk,2024,women_in_management,Women in management gender diversity %,87,1.0,10,87,text,,0.049
+pymupdf_baseline,dense,novo_nordisk,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,48,4.0,10,84,text,,0.045
+pymupdf_baseline,dense,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,5.0,10,87,text,,0.045
+pymupdf_baseline,dense,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,,10,8,text,,0.046
+pymupdf_baseline,dense,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,5.0,10,114,text,,0.041
+pymupdf_baseline,dense,novo_nordisk,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,84,,10,116,text,,0.05
+pymupdf_baseline,dense,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,4.0,10,86,text,,0.046
+pymupdf_baseline,dense,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,9.0,10,117,text,,0.048
+pymupdf_baseline,dense,novo_nordisk,2025,employees,Number of employees at year end headcount,58;8,2.0,10,62,text,,0.048
+pymupdf_baseline,dense,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,6.0,10,67,text,,0.084
+pymupdf_baseline,dense,novo_nordisk,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,66,6.0,10,67,text,,0.051
+pymupdf_baseline,dense,novo_nordisk,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,66,6.0,10,67,text,,0.047
+pymupdf_baseline,dense,novo_nordisk,2025,energy_consumption,Total energy consumption MWh GJ,65,1.0,10,65,text,,0.046
+pymupdf_baseline,dense,novo_nordisk,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,65,1.0,10,65,text,,0.046
+pymupdf_baseline,dense,novo_nordisk,2025,women_in_management,Women in management gender diversity %,61,1.0,10,60,text,,0.042
+pymupdf_baseline,dense,novo_nordisk,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,59,1.0,10,59,text,,0.051
+pymupdf_baseline,dense,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,4.0,10,241,text,,0.044
+pymupdf_baseline,dense,orsted,2024,ebit,Operating profit EBIT consolidated income statement,159;32;36,4.0,10,164,text,,0.046
+pymupdf_baseline,dense,orsted,2024,net_profit,Profit for the year consolidated income statement,159;32;36,4.0,10,164,text,,0.049
+pymupdf_baseline,dense,orsted,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,162;34;36,4.0,10,162,text,,0.044
+pymupdf_baseline,dense,orsted,2024,total_assets,Total assets consolidated balance sheet,160;36,,10,164,text,,0.04
+pymupdf_baseline,dense,orsted,2024,total_equity,Total equity consolidated balance sheet,160;36,,10,164,text,,0.045
+pymupdf_baseline,dense,orsted,2024,employees,Number of employees at year end headcount,133;135,1.0,10,133,text,,0.048
+pymupdf_baseline,dense,orsted,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,94,,10,95,text,,0.042
+pymupdf_baseline,dense,orsted,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,94,2.0,10,95,text,,0.046
+pymupdf_baseline,dense,orsted,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,94;36,,10,95,text,,0.046
+pymupdf_baseline,dense,orsted,2024,energy_consumption,Total energy consumption MWh GJ,93,1.0,10,93,text,,0.042
+pymupdf_baseline,dense,orsted,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,93,2.0,10,102,text,,0.05
+pymupdf_baseline,dense,orsted,2024,women_in_management,Women in management gender diversity %,135,2.0,10,129,text,,0.048
+pymupdf_baseline,dense,orsted,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,136,1.0,10,136,text,,0.052
+pymupdf_baseline,dense,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,,10,122,text,,0.045
+pymupdf_baseline,dense,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,2.0,10,122,text,,0.038
+pymupdf_baseline,dense,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,3.0,10,201,text,,0.048
+pymupdf_baseline,dense,orsted,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,120;30;32,3.0,10,120,text,,0.047
+pymupdf_baseline,dense,orsted,2025,total_assets,Total assets consolidated balance sheet,118;32,,10,122,text,,0.046
+pymupdf_baseline,dense,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,122,text,,0.044
+pymupdf_baseline,dense,orsted,2025,employees,Number of employees at year end headcount,97,1.0,10,96,text,,0.046
+pymupdf_baseline,dense,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,,10,79,text,,0.052
+pymupdf_baseline,dense,orsted,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,78,6.0,10,79,text,,0.049
+pymupdf_baseline,dense,orsted,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,78;32,,10,79,text,,0.05
+pymupdf_baseline,dense,orsted,2025,energy_consumption,Total energy consumption MWh GJ,77,1.0,10,77,text,,0.049
+pymupdf_baseline,dense,orsted,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,77,2.0,10,83,text,,0.048
+pymupdf_baseline,dense,orsted,2025,women_in_management,Women in management gender diversity %,98,2.0,10,98,text,,0.045
+pymupdf_baseline,dense,orsted,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,99,2.0,10,98,text,,0.059
+pymupdf_baseline,dense,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,,10,208,text,,0.051
+pymupdf_baseline,dense,vestas,2024,ebit,Operating profit EBIT consolidated income statement,137;10,2.0,10,136,text,,0.057
+pymupdf_baseline,dense,vestas,2024,net_profit,Profit for the year consolidated income statement,137;10,1.0,10,137,text,,0.047
+pymupdf_baseline,dense,vestas,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,142;10,3.0,10,210,text,,0.05
+pymupdf_baseline,dense,vestas,2024,total_assets,Total assets consolidated balance sheet,138,2.0,10,94,text,,0.052
+pymupdf_baseline,dense,vestas,2024,total_equity,Total equity consolidated balance sheet,138;10,1.0,10,138,text,,0.049
+pymupdf_baseline,dense,vestas,2024,employees,Number of employees at year end headcount,150;11,5.0,10,106,text,,0.07
+pymupdf_baseline,dense,vestas,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,79;11;78,3.0,10,79,text,,0.051
+pymupdf_baseline,dense,vestas,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,11,,10,79,text,,0.049
+pymupdf_baseline,dense,vestas,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,11,,10,79,text,,0.048
+pymupdf_baseline,dense,vestas,2024,energy_consumption,Total energy consumption MWh GJ,78,1.0,10,78,text,,0.04
+pymupdf_baseline,dense,vestas,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,78;11,1.0,10,78,text,,0.057
+pymupdf_baseline,dense,vestas,2024,women_in_management,Women in management gender diversity %,108;11,,10,110,text,,0.143
+pymupdf_baseline,dense,vestas,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,11;101,1.0,10,101,text,,0.048
+pymupdf_baseline,dense,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,,10,135,text,,0.045
+pymupdf_baseline,dense,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,2.0,10,25,text,,0.038
+pymupdf_baseline,dense,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,2.0,10,178,text,,0.047
+pymupdf_baseline,dense,vestas,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,138;8;26,3.0,10,138,text,,0.052
+pymupdf_baseline,dense,vestas,2025,total_assets,Total assets consolidated balance sheet,136,1.0,10,135,text,,0.043
+pymupdf_baseline,dense,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,1.0,10,135,text,,0.045
+pymupdf_baseline,dense,vestas,2025,employees,Number of employees at year end headcount,144;9,,10,107,text,,0.057
+pymupdf_baseline,dense,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,90;9;89,2.0,10,87,text,,0.051
+pymupdf_baseline,dense,vestas,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,9,,10,89,text,,0.058
+pymupdf_baseline,dense,vestas,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,9,7.0,10,87,text,,0.051
+pymupdf_baseline,dense,vestas,2025,energy_consumption,Total energy consumption MWh GJ,88,2.0,10,9,text,,0.051
+pymupdf_baseline,dense,vestas,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,88;9,3.0,10,91,text,,0.05
+pymupdf_baseline,dense,vestas,2025,women_in_management,Women in management gender diversity %,104;9,2.0,10,104,text,,0.046
+pymupdf_baseline,dense,vestas,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,9;102,1.0,10,102,text,,0.048
+pymupdf_baseline,bm25,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,,10,107,text,,0.008
+pymupdf_baseline,bm25,novo_nordisk,2024,ebit,Operating profit EBIT consolidated income statement,102;7,4.0,10,110,text,,0.014
+pymupdf_baseline,bm25,novo_nordisk,2024,net_profit,Profit for the year consolidated income statement,102;7;103,2.0,10,110,text,,0.012
+pymupdf_baseline,bm25,novo_nordisk,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,103,5.0,10,137,text,,0.016
+pymupdf_baseline,bm25,novo_nordisk,2024,total_assets,Total assets consolidated balance sheet,104,1.0,10,104,text,,0.013
+pymupdf_baseline,bm25,novo_nordisk,2024,total_equity,Total equity consolidated balance sheet,104,1.0,10,104,text,,0.013
+pymupdf_baseline,bm25,novo_nordisk,2024,employees,Number of employees at year end headcount,110;82,1.0,10,82,text,,0.013
+pymupdf_baseline,bm25,novo_nordisk,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,58;48,2.0,10,55,text,,0.016
+pymupdf_baseline,bm25,novo_nordisk,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,58;48,2.0,10,55,text,,0.019
+pymupdf_baseline,bm25,novo_nordisk,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,58;48,2.0,10,55,text,,0.013
+pymupdf_baseline,bm25,novo_nordisk,2024,energy_consumption,Total energy consumption MWh GJ,58,1.0,10,58,text,,0.015
+pymupdf_baseline,bm25,novo_nordisk,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,58,2.0,10,59,text,,0.013
+pymupdf_baseline,bm25,novo_nordisk,2024,women_in_management,Women in management gender diversity %,87,1.0,10,87,text,,0.013
+pymupdf_baseline,bm25,novo_nordisk,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,48,4.0,10,85,text,,0.019
+pymupdf_baseline,bm25,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,1.0,10,80,text,,0.009
+pymupdf_baseline,bm25,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,7.0,10,115,text,,0.013
+pymupdf_baseline,bm25,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,5.0,10,87,text,,0.013
+pymupdf_baseline,bm25,novo_nordisk,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,84,4.0,10,116,text,,0.015
+pymupdf_baseline,bm25,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,4.0,10,109,text,,0.01
+pymupdf_baseline,bm25,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,,10,109,text,,0.009
+pymupdf_baseline,bm25,novo_nordisk,2025,employees,Number of employees at year end headcount,58;8,3.0,10,61,text,,0.012
+pymupdf_baseline,bm25,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,5.0,10,67,text,,0.016
+pymupdf_baseline,bm25,novo_nordisk,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,66,3.0,10,67,text,,0.018
+pymupdf_baseline,bm25,novo_nordisk,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,66,5.0,10,67,text,,0.018
+pymupdf_baseline,bm25,novo_nordisk,2025,energy_consumption,Total energy consumption MWh GJ,65,1.0,10,65,text,,0.012
+pymupdf_baseline,bm25,novo_nordisk,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,65,1.0,10,65,text,,0.014
+pymupdf_baseline,bm25,novo_nordisk,2025,women_in_management,Women in management gender diversity %,61,1.0,10,60,text,,0.01
+pymupdf_baseline,bm25,novo_nordisk,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,59,2.0,10,62,text,,0.015
+pymupdf_baseline,bm25,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,2.0,10,241,text,,0.009
+pymupdf_baseline,bm25,orsted,2024,ebit,Operating profit EBIT consolidated income statement,159;32;36,1.0,10,158,text,,0.012
+pymupdf_baseline,bm25,orsted,2024,net_profit,Profit for the year consolidated income statement,159;32;36,2.0,10,158,text,,0.009
+pymupdf_baseline,bm25,orsted,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,162;34;36,5.0,10,34,text,,0.015
+pymupdf_baseline,bm25,orsted,2024,total_assets,Total assets consolidated balance sheet,160;36,,10,164,text,,0.009
+pymupdf_baseline,bm25,orsted,2024,total_equity,Total equity consolidated balance sheet,160;36,,10,164,text,,0.008
+pymupdf_baseline,bm25,orsted,2024,employees,Number of employees at year end headcount,133;135,5.0,10,133,text,,0.011
+pymupdf_baseline,bm25,orsted,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,94,4.0,10,95,text,,0.011
+pymupdf_baseline,bm25,orsted,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,94,2.0,10,95,text,,0.015
+pymupdf_baseline,bm25,orsted,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,94;36,2.0,10,95,text,,0.013
+pymupdf_baseline,bm25,orsted,2024,energy_consumption,Total energy consumption MWh GJ,93,1.0,10,93,text,,0.012
+pymupdf_baseline,bm25,orsted,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,93,1.0,10,93,text,,0.015
+pymupdf_baseline,bm25,orsted,2024,women_in_management,Women in management gender diversity %,135,,10,129,text,,0.011
+pymupdf_baseline,bm25,orsted,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,136,1.0,10,136,text,,0.016
+pymupdf_baseline,bm25,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,7.0,10,114,text,,0.007
+pymupdf_baseline,bm25,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,1.0,10,117,text,,0.009
+pymupdf_baseline,bm25,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,5.0,10,114,text,,0.009
+pymupdf_baseline,bm25,orsted,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,120;30;32,1.0,10,30,text,,0.015
+pymupdf_baseline,bm25,orsted,2025,total_assets,Total assets consolidated balance sheet,118;32,,10,184,text,,0.008
+pymupdf_baseline,bm25,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,122,text,,0.008
+pymupdf_baseline,bm25,orsted,2025,employees,Number of employees at year end headcount,97,1.0,10,96,text,,0.008
+pymupdf_baseline,bm25,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,8.0,10,79,text,,0.011
+pymupdf_baseline,bm25,orsted,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,78,2.0,10,79,text,,0.015
+pymupdf_baseline,bm25,orsted,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,78;32,7.0,10,79,text,,0.012
+pymupdf_baseline,bm25,orsted,2025,energy_consumption,Total energy consumption MWh GJ,77,1.0,10,77,text,,0.009
+pymupdf_baseline,bm25,orsted,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,77,1.0,10,77,text,,0.01
+pymupdf_baseline,bm25,orsted,2025,women_in_management,Women in management gender diversity %,98,9.0,10,94,text,,0.008
+pymupdf_baseline,bm25,orsted,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,99,2.0,10,98,text,,0.014
+pymupdf_baseline,bm25,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,,10,164,text,,0.009
+pymupdf_baseline,bm25,vestas,2024,ebit,Operating profit EBIT consolidated income statement,137;10,1.0,10,136,text,,0.01
+pymupdf_baseline,bm25,vestas,2024,net_profit,Profit for the year consolidated income statement,137;10,7.0,10,164,text,,0.01
+pymupdf_baseline,bm25,vestas,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,142;10,2.0,10,141,text,,0.013
+pymupdf_baseline,bm25,vestas,2024,total_assets,Total assets consolidated balance sheet,138,,10,187,text,,0.008
+pymupdf_baseline,bm25,vestas,2024,total_equity,Total equity consolidated balance sheet,138;10,8.0,10,187,text,,0.01
+pymupdf_baseline,bm25,vestas,2024,employees,Number of employees at year end headcount,150;11,3.0,10,219,text,,0.01
+pymupdf_baseline,bm25,vestas,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,79;11;78,2.0,10,79,text,,0.01
+pymupdf_baseline,bm25,vestas,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,11,,10,79,text,,0.012
+pymupdf_baseline,bm25,vestas,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,11,,10,79,text,,0.012
+pymupdf_baseline,bm25,vestas,2024,energy_consumption,Total energy consumption MWh GJ,78,3.0,10,78,text,,0.01
+pymupdf_baseline,bm25,vestas,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,78;11,1.0,10,78,text,,0.01
+pymupdf_baseline,bm25,vestas,2024,women_in_management,Women in management gender diversity %,108;11,4.0,10,111,text,,0.007
+pymupdf_baseline,bm25,vestas,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,11;101,1.0,10,101,text,,0.015
+pymupdf_baseline,bm25,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,2.0,10,176,text,,0.009
+pymupdf_baseline,bm25,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,2.0,10,139,text,,0.011
+pymupdf_baseline,bm25,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,7.0,10,176,text,,0.011
+pymupdf_baseline,bm25,vestas,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,138;8;26,2.0,10,39,text,,0.014
+pymupdf_baseline,bm25,vestas,2025,total_assets,Total assets consolidated balance sheet,136,,10,175,text,,0.008
+pymupdf_baseline,bm25,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,10.0,10,175,text,,0.009
+pymupdf_baseline,bm25,vestas,2025,employees,Number of employees at year end headcount,144;9,4.0,10,107,text,,0.01
+pymupdf_baseline,bm25,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,90;9;89,2.0,10,87,text,,0.01
+pymupdf_baseline,bm25,vestas,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,9,,10,89,text,,0.014
+pymupdf_baseline,bm25,vestas,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,9,,10,87,text,,0.014
+pymupdf_baseline,bm25,vestas,2025,energy_consumption,Total energy consumption MWh GJ,88,1.0,10,87,text,,0.009
+pymupdf_baseline,bm25,vestas,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,88;9,1.0,10,87,text,,0.01
+pymupdf_baseline,bm25,vestas,2025,women_in_management,Women in management gender diversity %,104;9,2.0,10,104,text,,0.008
+pymupdf_baseline,bm25,vestas,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,9;102,1.0,10,102,text,,0.015
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2024,revenue,Revenue consolidated income statement,102;7;107;108,3.0,10,126,text,,7.304
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2024,ebit,Operating profit EBIT consolidated income statement,102;7,5.0,10,133,text,,5.706
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2024,net_profit,Profit for the year consolidated income statement,102;7;103,5.0,10,147,text,,5.691
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,103,2.0,10,137,text,,5.714
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2024,total_assets,Total assets consolidated balance sheet,104,1.0,10,104,text,,5.868
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2024,total_equity,Total equity consolidated balance sheet,104,1.0,10,104,text,,5.758
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2024,employees,Number of employees at year end headcount,110;82,1.0,10,82,text,,5.957
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,58;48,8.0,10,47,text,,5.718
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,58;48,6.0,10,59,text,,5.97
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,58;48,2.0,10,47,text,,5.739
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2024,energy_consumption,Total energy consumption MWh GJ,58,1.0,10,58,text,,5.757
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,58,1.0,10,58,text,,5.762
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2024,women_in_management,Women in management gender diversity %,87,1.0,10,87,text,,5.741
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,48,4.0,10,84,text,,5.686
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,revenue,Revenue consolidated income statement,83;8;88;89,6.0,10,87,text,,5.722
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,ebit,Operating profit EBIT consolidated income statement,83;8,8.0,10,8,text,,6.032
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,net_profit,Profit for the year consolidated income statement,83;8;84;86;100,3.0,10,87,text,,5.868
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,84,1.0,10,83,text,,5.945
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,total_assets,Total assets consolidated balance sheet,85;8,7.0,10,84,text,,6.058
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,total_equity,Total equity consolidated balance sheet,85;8,,10,86,text,,5.76
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,employees,Number of employees at year end headcount,58;8,1.0,10,58,text,,5.898
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,66,4.0,10,67,text,,5.578
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,66,2.0,10,67,text,,5.471
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,66,4.0,10,64,text,,5.667
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,energy_consumption,Total energy consumption MWh GJ,65,1.0,10,65,text,,5.758
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,65,1.0,10,65,text,,5.937
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,women_in_management,Women in management gender diversity %,61,1.0,10,60,text,,5.514
+pymupdf_baseline,hybrid + prior + rerank minilm,novo_nordisk,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,59,1.0,10,59,text,,5.598
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2024,revenue,Revenue consolidated income statement,159;32;169;171,4.0,10,2,text,,5.659
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2024,ebit,Operating profit EBIT consolidated income statement,159;32;36,1.0,10,159,text,,5.465
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2024,net_profit,Profit for the year consolidated income statement,159;32;36,2.0,10,164,text,,5.511
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,162;34;36,2.0,10,170,text,,5.456
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2024,total_assets,Total assets consolidated balance sheet,160;36,,10,164,text,,5.539
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2024,total_equity,Total equity consolidated balance sheet,160;36,,10,195,text,,5.485
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2024,employees,Number of employees at year end headcount,133;135,2.0,10,133,text,,5.567
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,94,10.0,10,95,text,,5.575
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,94,1.0,10,94,text,,5.897
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,94;36,6.0,10,92,text,,5.6
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2024,energy_consumption,Total energy consumption MWh GJ,93,1.0,10,93,text,,5.701
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,93,2.0,10,102,text,,5.551
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2024,women_in_management,Women in management gender diversity %,135,6.0,10,50,text,,5.513
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,136,1.0,10,136,text,,5.705
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,revenue,Revenue consolidated income statement,117;29;127;129,,10,122,text,,5.483
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,ebit,Operating profit EBIT consolidated income statement,117;29;32;127,1.0,10,117,text,,5.563
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,net_profit,Profit for the year consolidated income statement,117;29;32;119;168,7.0,10,122,text,,5.604
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,120;30;32,2.0,10,120,text,,5.704
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,total_assets,Total assets consolidated balance sheet,118;32,,10,205,text,,5.809
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,total_equity,Total equity consolidated balance sheet,118;32;38,,10,153,text,,5.498
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,employees,Number of employees at year end headcount,97,2.0,10,97,text,,5.765
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,78,,10,79,text,,5.64
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,78,5.0,10,79,text,,5.494
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,78;32,,10,79,text,,5.53
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,energy_consumption,Total energy consumption MWh GJ,77,1.0,10,77,text,,5.643
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,77,1.0,10,77,text,,5.617
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,women_in_management,Women in management gender diversity %,98,4.0,10,98,text,,5.502
+pymupdf_baseline,hybrid + prior + rerank minilm,orsted,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,99,1.0,10,99,text,,5.594
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2024,revenue,Revenue consolidated income statement,137;10;145,,10,133,text,,5.819
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2024,ebit,Operating profit EBIT consolidated income statement,137;10,4.0,10,208,text,,5.728
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2024,net_profit,Profit for the year consolidated income statement,137;10,6.0,10,187,text,,6.156
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2024,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,142;10,3.0,10,141,text,,6.102
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2024,total_assets,Total assets consolidated balance sheet,138,2.0,10,174,text,,5.578
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2024,total_equity,Total equity consolidated balance sheet,138;10,1.0,10,138,text,,6.429
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2024,employees,Number of employees at year end headcount,150;11,8.0,10,105,text,,5.635
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2024,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,79;11;78,3.0,10,80,text,,5.622
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2024,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,11,,10,73,text,,5.458
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2024,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,11,9.0,10,79,text,,5.751
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2024,energy_consumption,Total energy consumption MWh GJ,78,1.0,10,78,text,,5.494
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2024,renewable_energy_share,Share of renewable energy in total energy consumption %,78;11,1.0,10,78,text,,5.704
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2024,women_in_management,Women in management gender diversity %,108;11,,10,111,text,,5.767
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2024,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,11;101,1.0,10,101,text,,5.566
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,revenue,Revenue consolidated income statement,135;8;99;140,1.0,10,132,text,,5.591
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,ebit,Operating profit EBIT consolidated income statement,135;8;140,3.0,10,53,text,,5.826
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,net_profit,Profit for the year consolidated income statement,135;8;137;138,,10,132,text,,5.466
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,operating_cash_flow,Cash flow from operating activities consolidated cash flow statement,138;8;26,2.0,10,54,text,,5.733
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,total_assets,Total assets consolidated balance sheet,136,2.0,10,180,text,,5.436
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,total_equity,Total equity consolidated balance sheet,136;8,4.0,10,180,text,,5.669
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,employees,Number of employees at year end headcount,144;9,9.0,10,107,text,,5.494
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,scope1_emissions,Scope 1 GHG emissions tonnes CO2e,90;9;89,2.0,10,92,text,,5.289
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,scope2_emissions_market,Scope 2 market-based GHG emissions tonnes CO2e,9,,10,89,text,,5.526
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,scope3_emissions,Total Scope 3 GHG emissions tonnes CO2e,9,,10,85,text,,5.413
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,energy_consumption,Total energy consumption MWh GJ,88,2.0,10,9,text,,5.545
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,renewable_energy_share,Share of renewable energy in total energy consumption %,88;9,1.0,10,87,text,,8.333
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,women_in_management,Women in management gender diversity %,104;9,2.0,10,104,text,,6.466
+pymupdf_baseline,hybrid + prior + rerank minilm,vestas,2025,lost_time_injury_rate,Lost time injury frequency rate per million hours worked,9;102,1.0,10,102,text,,6.458

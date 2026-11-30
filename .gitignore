@@ -18,6 +18,18 @@ indexes/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 !indexes/.gitkeep
+
+# Small derived files the deployed demo app needs (~23 MB). The PDFs stay out of git:
+# the app downloads them from the official URLs in config/companies.yaml when needed.
+!data/processed/processing_summary.csv
+!data/processed/chunks/
+data/processed/chunks/*
+!data/processed/chunks/docling/
+!data/processed/extractions/
+data/processed/extractions/_uploaded_files.json
+# Plain text per page (PyMuPDF): the chat's read_pages tool needs it in the hosted app
+!data/processed/pymupdf/
+!indexes/docling/
 .env
 *.pdf
 logs/

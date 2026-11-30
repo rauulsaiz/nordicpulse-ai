@@ -1,0 +1,8 @@
+# Dependencies for deploying the demo app (Streamlit Community Cloud reads this file).
+# Local development: pip install -e ".[app,dev]"  (see README).
+#
+# CPU-only PyTorch for the query embeddings: the default Linux wheel bundles CUDA
+# libraries the app does not need.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+.[app]

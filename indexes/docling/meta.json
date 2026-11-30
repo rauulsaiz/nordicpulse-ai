@@ -1,0 +1,11 @@
+{
+ "source": "docling",
+ "embedding_model": "BAAI/bge-small-en-v1.5",
+ "dim": 384,
+ "n_chunks": 16933,
+ "n_reports": 6,
+ "chunks_sha256": "8ec3bf28f48899e68396534a39eb28a1042cc02eaddc25b60b4ca82b201fe987",
+ "embedding_seconds": 529.2,
+ "n_embedded": 9957,
+ "built_at": "2026-11-22T21:55:50+00:00"
+}

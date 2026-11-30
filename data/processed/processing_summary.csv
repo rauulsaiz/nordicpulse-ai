@@ -1,0 +1,7 @@
+id,n_pages,device,docling_seconds,pymupdf_seconds,n_tables_docling,status
+novo_nordisk_2024,152,cuda,98.2,0.7,192,ok
+novo_nordisk_2025,137,cuda,78.4,0.5,154,ok
+orsted_2024,258,cuda,125.4,1.1,173,ok
+orsted_2025,218,cuda,118.4,0.8,170,ok
+vestas_2024,221,cuda,103.8,0.8,190,ok
+vestas_2025,195,cuda,97.1,0.7,181,ok

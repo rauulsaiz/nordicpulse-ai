@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "nordicpulse": {
+      "type": "stdio",
+      "command": ".venv/Scripts/python.exe",
+      "args": ["-m", "nordicpulse.mcp_server.server"],
+      "env": {}
+    }
+  }
+}

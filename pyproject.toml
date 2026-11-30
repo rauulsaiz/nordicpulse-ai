@@ -12,17 +12,20 @@ dependencies = [
     "requests",
     "pyyaml",
     "pypdf[crypto]",  # AES-encrypted PDFs (e.g. Vestas) need cryptography
-    # TODO: uncomment when implementing
-    # "pydantic>=2",
-    # "docling",
-    # "pymupdf",
-    # "faiss-cpu",
-    # "rank-bm25",
-    # "numpy",
-    # "openai",
-    # "anthropic",
-    # "mcp",
-    # "python-dotenv",
+    "pydantic>=2",
+    # Chunking: DoclingDocument + HybridChunker without the full docling/torch stack.
+    "docling-core[chunking]",
+    "transformers",  # tokenizer of the embedding model
+    # Retrieval: embeddings (pulls in torch; the CPU build is enough), FAISS, BM25.
+    "sentence-transformers",
+    "faiss-cpu",
+    "rank-bm25",
+    "numpy",
+    # MCP server (mcp 2.x API: mcp.server.mcpserver.MCPServer)
+    "mcp>=2",
+    # KPI extraction with Claude (structured outputs via messages.parse)
+    "anthropic>=2",
+    "python-dotenv",  # reads ANTHROPIC_API_KEY from .env
 ]
 
 [project.optional-dependencies]
@@ -31,9 +34,19 @@ parsing = [
     "docling",
     "pymupdf",
 ]
+# Streamlit demo app (pymupdf renders PDF pages with highlights)
+app = [
+    "streamlit>=1.50",
+    "plotly",
+    "pymupdf",
+]
 dev = [
-    # TODO: "pytest", "ruff"
+    "pytest",
+    # TODO: "ruff"
 ]
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
