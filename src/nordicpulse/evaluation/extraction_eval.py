@@ -1,4 +1,4 @@
-"""Extraction evaluation: extracted KPI values vs the hand-labelled ground truth.
+"""Extraction evaluation: extracted KPI values vs the labelled ground truth.
 
 Every *system* is one folder of data/processed/extractions/ (e.g. ``claude-haiku-5-5``
 for the RAG pipeline, ``claude-haiku-5-5__fullpdf`` for the long-context baseline).

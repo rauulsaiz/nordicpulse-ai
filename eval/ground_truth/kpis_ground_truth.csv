@@ -13,9 +13,9 @@ novo_nordisk,2024,energy_consumption,1400228,MWh,,FY2024,Total energy consumptio
 novo_nordisk,2024,renewable_energy_share,54,%,,FY2024,Percentage of renewable sources in total energy consumption,58,Percentage of renewable sources in total energy consumption 54%,restated to 66% in the 2025 report
 novo_nordisk,2024,women_in_management,46,%,,FY2024,"Gender in leadership positions (overall), women",87,Gender in leadership positions (overall) Women 46,senior leadership (CEO-VP) 42%
 novo_nordisk,2024,lost_time_injury_rate,1.2,per million hours,,FY2024,Rate of recordable work-related accidents for own workforce,48,Rate of recordable work-related accidents for own workforce 1.2,"named LTIR (ppm) in the 2025 report, same 2024 value"
-novo_nordisk,2025,revenue,309064,DKK million,DKK,FY2025,Net sales,83;8;88,"Net sales 309,064",
+novo_nordisk,2025,revenue,309064,DKK million,DKK,FY2025,Net sales,83;8;88;89,"Net sales 309,064",
 novo_nordisk,2025,ebit,127658,DKK million,DKK,FY2025,Operating profit,83;8,"Operating profit 127,658",
-novo_nordisk,2025,net_profit,102434,DKK million,DKK,FY2025,Net profit,83;8;84,"Net profit 102,434",
+novo_nordisk,2025,net_profit,102434,DKK million,DKK,FY2025,Net profit,83;8;84;86;100,"Net profit 102,434",
 novo_nordisk,2025,operating_cash_flow,119102,DKK million,DKK,FY2025,Net cash flows from operating activities,84,"Net cash flows from operating activities 119,102",
 novo_nordisk,2025,total_assets,542902,DKK million,DKK,FY2025,Total assets,85;8,"Total assets 542,902",
 novo_nordisk,2025,total_equity,194047,DKK million,DKK,FY2025,Total equity,85;8,"Total equity 194,047",
@@ -27,7 +27,7 @@ novo_nordisk,2025,energy_consumption,1726,GWh,,FY2025,Total energy consumption r
 novo_nordisk,2025,renewable_energy_share,57,%,,FY2025,Percentage of renewable sources in total energy consumption,65,Percentage of renewable sources in total energy consumption 57%,
 novo_nordisk,2025,women_in_management,47,%,,FY2025,"Gender in leadership positions (overall), women",61,Gender in leadership positions (overall) Women 47%,senior leadership (CEO-VP) 44%
 novo_nordisk,2025,lost_time_injury_rate,1.2,per million hours,,FY2025,Lost time injury rate (LTIR) (ppm),59,Lost time injury rate (LTIR) (ppm) 1.2,
-orsted,2024,revenue,71034,DKK million,DKK,FY2024,Revenue,159;32,"Revenue 71,034",
+orsted,2024,revenue,71034,DKK million,DKK,FY2024,Revenue,159;32;169;171,"Revenue 71,034",
 orsted,2024,ebit,6171,DKK million,DKK,FY2024,Operating profit (loss) (EBIT),159;32;36,"Operating profit (loss) (EBIT) 6,171",
 orsted,2024,net_profit,16,DKK million,DKK,FY2024,Profit (loss) for the year,159;32;36,Profit (loss) for the year 16,
 orsted,2024,operating_cash_flow,18356,DKK million,DKK,FY2024,Cash flows from operating activities,162;34;36,"Cash flows from operating activities 18,356",
@@ -41,12 +41,12 @@ orsted,2024,energy_consumption,16005467,MWh,,FY2024,Total energy consumption,93,
 orsted,2024,renewable_energy_share,85,%,,FY2024,Share of renewable energy consumption,93,Share of renewable energy consumption 85,renewable share of energy generation 97% (p36) is a different metric
 orsted,2024,women_in_management,33,%,,FY2024,"People leaders, gender with lowest representation (female)",135,"People leaders ... Gender with lowest representation (female), % 33",senior directors and above 24%
 orsted,2024,lost_time_injury_rate,1.5,per million hours,,FY2024,"Lost-time injury frequency (LTIF), employees and contractors",136,Lost-time injury frequency (LTIF) Injuries per million hours worked 1.5,"own employees 0.8, contractors 2.0; TRIR 2.7"
-orsted,2025,revenue,73244,DKK million,DKK,FY2025,Revenue,117;29;127,"Revenue 73,244",
-orsted,2025,ebit,8620,DKK million,DKK,FY2025,Operating profit (loss) (EBIT),117;29;32,"Operating profit (loss) (EBIT) 8,620",
-orsted,2025,net_profit,3165,DKK million,DKK,FY2025,Profit (loss) for the year,117;29;32,"Profit (loss) for the year 3,165",
+orsted,2025,revenue,73244,DKK million,DKK,FY2025,Revenue,117;29;127;129,"Revenue 73,244",
+orsted,2025,ebit,8620,DKK million,DKK,FY2025,Operating profit (loss) (EBIT),117;29;32;127,"Operating profit (loss) (EBIT) 8,620",
+orsted,2025,net_profit,3165,DKK million,DKK,FY2025,Profit (loss) for the year,117;29;32;119;168,"Profit (loss) for the year 3,165",
 orsted,2025,operating_cash_flow,23741,DKK million,DKK,FY2025,Cash flows from operating activities,120;30;32,"Cash flows from operating activities 23,741",
 orsted,2025,total_assets,367922,DKK million,DKK,FY2025,Assets (total),118;32,"Assets 367,922",
-orsted,2025,total_equity,148941,DKK million,DKK,FY2025,Equity,118,"Equity 148,941",includes hybrid capital and non-controlling interests
+orsted,2025,total_equity,148941,DKK million,DKK,FY2025,Equity,118;32;38,"Equity 148,941",includes hybrid capital and non-controlling interests
 orsted,2025,employees,8005,headcount,,FY2025,Total number of employees (as of 31 December),97,"Total number of employees (as of 31 December) 8,005","FTE 7,896 (p97, p32)"
 orsted,2025,scope1_emissions,184732,tCO2e,,FY2025,Direct GHG emissions (scope 1),78,"Direct GHG emissions (scope 1) 184,732",
 orsted,2025,scope2_emissions_market,736,tCO2e,,FY2025,"Indirect GHG emissions (scope 2), market-based",78,"Indirect GHG emissions (scope 2), market-based 736",
@@ -55,7 +55,7 @@ orsted,2025,energy_consumption,13495605,MWh,,FY2025,Total energy consumption,77,
 orsted,2025,renewable_energy_share,95,%,,FY2025,Share of renewable energy consumption,77,Share of renewable energy consumption % 95,renewable share of energy generation 99% (p32) is a different metric
 orsted,2025,women_in_management,34,%,,FY2025,"People leaders, gender with lowest representation (female)",98,"People leaders ... Gender with lowest representation (female), % 34",senior directors and above 25%
 orsted,2025,lost_time_injury_rate,1.3,per million hours,,FY2025,"Lost-time injury frequency (LTIF), employees and contractors",99,Lost-time injury frequency (LTIF) Injuries per million hours worked 1.3,TRIR 2.5
-vestas,2024,revenue,17295,EUR million,EUR,FY2024,Revenue,137;10,"Revenue 17,295","parent company revenue 2,436 (p190) is not the group figure"
+vestas,2024,revenue,17295,EUR million,EUR,FY2024,Revenue,137;10;145,"Revenue 17,295","parent company revenue 2,436 (p190) is not the group figure"
 vestas,2024,ebit,794,EUR million,EUR,FY2024,Operating profit/(loss) (EBIT),137;10,Operating profit/(loss) (EBIT) 794,before special items 741
 vestas,2024,net_profit,494,EUR million,EUR,FY2024,Profit/(loss) for the year,137;10,Profit/(loss) for the year 494,
 vestas,2024,operating_cash_flow,2332,EUR million,EUR,FY2024,Cash flow from operating activities,142;10,"Cash flow from operating activities 2,332",
@@ -69,9 +69,9 @@ vestas,2024,energy_consumption,640,GWh,,FY2024,Total energy consumption,78,Total
 vestas,2024,renewable_energy_share,33,%,,FY2024,Share of renewable sources in total energy consumption,78;11,Share of renewable sources in total energy consumption (%) 33,renewable electricity for own activities 100%
 vestas,2024,women_in_management,25,%,,FY2024,Women in leadership positions,108;11,Women in leadership positions 25,women in top management 26%
 vestas,2024,lost_time_injury_rate,1.2,per million hours,,FY2024,Lost Time Injuries per million working hours (LTIR),11;101,Lost Time Injuries per million working hours (LTIR) 1.2,restated to 1.1 in the 2025 report
-vestas,2025,revenue,18822,EUR million,EUR,FY2025,Revenue,135;8,"Revenue 18,822","parent company revenue 3,109 (p179) is not the group figure"
-vestas,2025,ebit,1015,EUR million,EUR,FY2025,Operating profit/(loss) (EBIT),135;8,"Operating profit/(loss) (EBIT) 1,015","before special items 1,067"
-vestas,2025,net_profit,780,EUR million,EUR,FY2025,Profit/(loss) for the year,135;8,Profit/(loss) for the year 780,
+vestas,2025,revenue,18822,EUR million,EUR,FY2025,Revenue,135;8;99;140,"Revenue 18,822","parent company revenue 3,109 (p179) is not the group figure"
+vestas,2025,ebit,1015,EUR million,EUR,FY2025,Operating profit/(loss) (EBIT),135;8;140,"Operating profit/(loss) (EBIT) 1,015","before special items 1,067"
+vestas,2025,net_profit,780,EUR million,EUR,FY2025,Profit/(loss) for the year,135;8;137;138,Profit/(loss) for the year 780,
 vestas,2025,operating_cash_flow,2286,EUR million,EUR,FY2025,Cash flow from operating activities,138;8;26,"Cash flow from operating activities 2,286",
 vestas,2025,total_assets,25732,EUR million,EUR,FY2025,Total assets,136,"Total assets 25,732",
 vestas,2025,total_equity,3881,EUR million,EUR,FY2025,Total equity,136;8,"Total equity 3,881",

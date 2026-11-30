@@ -37,7 +37,7 @@ RERANKED = st.toggle(
     "Precise ranking (reranker)", value=True,
     help="A second model (cross-encoder) reads your question together with the 30 best "
          "candidates and reorders them. In the evaluation it raised the share of questions "
-         "answered by the first result from 40 % to 50 %. Takes a few seconds.")
+         "answered by the first result from 42 % to 44 %. Takes a few seconds.")
 
 if not query.strip():
     st.info("Type a question or choose one of the examples above.")

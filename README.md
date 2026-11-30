@@ -1,52 +1,67 @@
 # NordicPulse AI
 
-**Financial and ESG KPIs from Nordic annual reports — found by AI, checked by code, every
-number traced back to its page.**
+**Ask questions about Nordic annual reports and get answers you can check: every figure
+links to the page it came from.**
 
-NordicPulse reads the annual reports of **Novo Nordisk, Ørsted and Vestas (2024 and 2025)**
-— six PDFs, 1,181 pages, 1,060 tables — and turns them into comparable, verifiable KPIs:
-revenue, EBIT, net profit, cash flow, assets, equity, employees, Scope 1/2/3 emissions,
-energy, renewable share, women in management and injury rate.
+## Summary
 
-- **Hybrid search** over the reports (dense embeddings + BM25, fused with RRF), with
-  company / year / table filters.
-- **LLM extraction** with Claude and structured outputs: value, unit, page and a verbatim
-  quote for every KPI.
-- **Deterministic verification and normalization**: the quote must occur in the source
-  passage and the number in the quote; units and currencies (ECB reference rates) are
-  converted in code, never by the LLM.
-- **MCP server**: the same capabilities as tools any AI assistant can call.
-- **Streamlit app**: search with highlighted PDF pages, KPI comparison, pipeline overview.
-- **Evaluation with ablations**: chunking (Docling vs PyMuPDF), retrieval method (hybrid vs
-  dense vs BM25) and RAG vs giving the whole PDF to the model.
+Annual reports hold the numbers investors and sustainability teams need, but they are long,
+and every company uses its own layout, units and currency. Asking a language model directly
+is risky: it can pick the wrong year, quote the parent company instead of the group, or get
+the arithmetic wrong.
 
-## Architecture
+NordicPulse reads six annual reports (**Novo Nordisk, Ørsted and Vestas, 2024 and 2025**;
+1,181 pages, 1,060 tables) and turns them into comparable financial and ESG figures. The
+language model finds and reads; **ordinary code checks the quotes, converts units and
+currencies, and does the maths**.
+
+The Streamlit app lets you:
+
+- **Ask the reports**: chat in English. An agent searches the reports, converts and compares
+  values with tools, and shows the highlighted PDF page behind each cited figure.
+- **Compare KPIs**: 14 KPIs (revenue, profit, emissions, energy, diversity, safety, ...) side
+  by side in one currency.
+- **Explore passages**: inspect what the search engine returns.
+- **How it works**: the pipeline and its measured results.
+
+### Results at a glance
+
+| Question | Result |
+|---|---|
+| Are the extracted KPIs right? | **79 of 84 (94 %)** within 1 % of the label; 97.5 % when it gives an answer |
+| Is the cited page right? | 94 % of the answers |
+| What does a full extraction cost? | About **$0.04** (84 KPIs, Claude Haiku 5.5) |
+| Why not give the model the whole PDF? | Same accuracy on the same 28 KPIs (25/28), at about **40 times the cost** ($0.62 vs $0.015) |
+| Is the code tested? | Automated pytest suite that needs no GPU, network or API key |
+
+These are development-set results with labels prepared with LLM assistance; see
+[how to read them](#how-to-read-these-numbers).
+
+### Skills and technologies
+
+| Area | Used here |
+|---|---|
+| Document AI | Docling and PyTorch on a GPU cluster (DTU HPC, LSF), PyMuPDF |
+| Search | sentence-transformers (bge-small), FAISS, BM25, Reciprocal Rank Fusion, cross-encoder reranking |
+| LLM engineering | Claude API, structured outputs, tool-using agent, streaming, citations, MCP server |
+| Data quality | Pydantic, quote checks, unit parsing, ECB exchange rates |
+| Evaluation | Labelled KPI set, search ablations, whole-PDF baseline, cost tracking |
+| App | Streamlit, Plotly |
+
+## How it works
 
 ```mermaid
 flowchart LR
-    PDF[Annual report PDFs] -->|Docling on DTU HPC GPU| P[Parsed documents<br/>headings + tables]
-    P --> C[Chunks<br/>tables kept whole,<br/>section path + page]
-    C --> I[Index<br/>bge-small + FAISS<br/>+ BM25 → RRF]
-    I --> E[Extraction<br/>Claude, structured output]
-    E --> V[Verification +<br/>normalization<br/>units, ECB FX, ratios]
-    I --> M[MCP server<br/>tools for assistants]
-    V --> M
-    I --> A[Streamlit app]
-    V --> A
-    V --> EV[Evaluation<br/>vs hand-labelled ground truth]
+    PDF[Annual report PDFs] -->|Docling on a GPU| C[Passages, tables<br/>and table rows]
+    C --> I[Search index<br/>FAISS + BM25]
+    I --> E[KPI extraction<br/>Claude, structured output]
+    E --> V[Checks and<br/>normalization in code]
+    V --> K[KPI comparison]
+    V --> EV[Evaluation]
+    I --> T[MCP tools<br/>search, read, convert, compare]
+    T --> A[Chat agent]
+    T --> X[Other AI assistants]
 ```
-
-| Stage | Module | Output |
-|---|---|---|
-| Download | `nordicpulse.ingestion.download` | `data/raw/{company}_{year}.pdf` |
-| Parse | `nordicpulse.ingestion.parse` (GPU, see [docs/hpc.md](docs/hpc.md)) | `data/processed/docling/`, `data/processed/pymupdf/` |
-| Chunk | `nordicpulse.ingestion.chunking` | `data/processed/chunks/{docling,pymupdf_baseline}/` |
-| Index | `nordicpulse.retrieval.index` | `indexes/{source}/` |
-| Search | `nordicpulse.retrieval.search` (CLI), `Retriever` | ranked passages |
-| Extract | `nordicpulse.extraction.extractor` | `data/processed/extractions/{model}/` |
-| Normalize | `nordicpulse.normalization` | canonical units, EUR, ratios |
-| Serve | `nordicpulse.mcp_server.server`, `app/streamlit_app.py` | MCP tools, web app |
-| Evaluate | `eval/run_eval.py`, `nordicpulse.evaluation` | `eval/results/` |
 
 ## Setup
 
@@ -62,7 +77,7 @@ PDF parsing with Docling needs a GPU and the `[parsing]` extra; it runs on the D
 cluster (instructions in [docs/hpc.md](docs/hpc.md)). Everything after parsing runs on a
 laptop CPU.
 
-For LLM extraction, put an Anthropic API key in a `.env` file (never committed):
+For LLM extraction and the chat, put an Anthropic API key in a `.env` file (never committed):
 
 ```
 ANTHROPIC_API_KEY=sk-ant-...
@@ -92,8 +107,8 @@ reports in [config/companies.yaml](config/companies.yaml).
 
 ```bash
 python eval/run_eval.py template      # empty ground-truth rows for every report x KPI
-# fill in value, unit and source_page by hand in eval/ground_truth/kpis_ground_truth.csv
-python -m nordicpulse.evaluation.long_context    # baseline: whole PDF to the model
+# fill in value, unit and source_page in eval/ground_truth/kpis_ground_truth.csv
+python -m nordicpulse.evaluation.long_context --ids orsted_2025 vestas_2025   # paid; try --dry-run
 python eval/run_eval.py all           # retrieval + extraction metrics -> eval/results/
 ```
 
@@ -136,41 +151,58 @@ python eval/run_eval.py all           # retrieval + extraction metrics -> eval/r
   fixed with a pinned CUDA 12.6 build and a GPU smoke test before every job.
 - **Non-ASCII paths** — FAISS could not write to a Windows folder containing "ú"; the index
   is now written from Python, with a regression test.
+- **Units written freely** — correct values were lost because of units such as
+  "Mt CO2e (million t CO2e)". The parser now accepts a clarification only if it agrees with
+  the unit.
+- **A wrong label** — Ørsted's lost-time injury rate was labelled as not reported; the
+  extractor found the 2024 value, and checking the page confirmed it.
 
 ## Results
 
-### Retrieval (20 labelled KPI values, development set)
+### Extraction
 
-A passage counts as found if it is on a page that states the labelled figure and contains
-the number. One query per KPI, filtered by company and year; laptop CPU timings.
+| System | KPIs | Correct | Precision when answered | Right page | Cost |
+|---|---|---|---|---|---|
+| RAG pipeline, all six reports | 84 | 94.0 % | 97.5 % | 93.8 % | $0.043 |
+| RAG pipeline, Ørsted + Vestas 2025 | 28 | 89.3 % | 92.6 % | 96.3 % | $0.015 |
+| Whole PDF, Ørsted + Vestas 2025 | 28 | 89.3 % | 92.6 % | 92.6 % | $0.623 |
+
+The five remaining errors are three lost-time injury rates that were not found and two
+Ørsted 2025 values where the report offers several definitions (FTE vs headcount; which
+management level counts).
+
+### Retrieval
+
+One query per KPI, filtered by company and year; timings on a laptop CPU. A passage counts if
+it is on a labelled page and contains the labelled number.
 
 | Configuration | Hit@1 | Hit@3 | Hit@10 | MRR@10 | s / query |
 |---|---|---|---|---|---|
-| PyMuPDF fixed windows · hybrid | 15 % | 30 % | 75 % | 0.31 | 0.1 |
-| Docling chunks · hybrid (starting point) | 5 % | 30 % | 75 % | 0.25 | 0.1 |
-| + one chunk per table row | 35 % | 65 % | 75 % | 0.49 | 0.1 |
-| + section prior (consolidated ↑, parent company / JV ↓) | 40 % | 60 % | 75 % | 0.52 | 0.1 |
-| + MiniLM cross-encoder reranker (**app / MCP**) | 50 % | 65 % | 80 % | 0.60 | 2.7 |
-| + bge-reranker-base instead (best, needs a GPU) | 55 % | 80 % | 85 % | 0.66 | 20+ |
+| PyMuPDF fixed windows · hybrid | 35 % | 55 % | 86 % | 0.49 | 0.1 |
+| Docling chunks · hybrid (starting point) | 18 % | 45 % | 79 % | 0.36 | 0.1 |
+| + one chunk per table row | 37 % | 70 % | 80 % | 0.53 | 0.1 |
+| + section prior | 42 % | 69 % | 83 % | 0.56 | 0.1 |
+| + MiniLM reranker (**app / MCP**) | 44 % | 69 % | 83 % | 0.58 | 2.8 |
 
-What the extraction LLM receives (several KPI-specific queries, up to 12 passages): the
-labelled figure is in the context for **85 % → 100 %** of the KPIs after the improvements.
+The extractor combines several queries per KPI: the labelled figure is in the text sent to the
+model for **83 % → 94 %** of the KPIs after the improvements.
 
-Takeaways: whole tables are hard to retrieve for a single figure — indexing each table row
-as a short labelled statement ("Revenue — 2025: 73,244 | 2024: 71,034 (DKKm)") was the
-largest gain. A cross-encoder fixes the ordering; the large bge reranker is best but too
-slow on a laptop CPU, so the interactive tools use the small MiniLM model. Docling's
-structure only pays off together with table-aware chunking (plain hybrid search on
-Docling chunks was no better than on PyMuPDF windows).
+Takeaways: indexing each table row on its own was the largest gain. Reranking adds little on
+this larger set, for a noticeable delay. The simple PyMuPDF baseline still finds slightly more
+figures in the top 10, while the Docling pipeline ranks them higher.
 
-Caveats: the 20 values (6 KPIs × 3 companies, 2024-2025) were used while tuning the
-KPI search queries, so they are a development set; the hand-labelled ground truth is the
-held-out test. Full tables: [eval/results/summary.md](eval/results/summary.md).
+### How to read these numbers
 
-### Extraction
+- The labels were prepared **with LLM assistance** from the report tables and have not been
+  independently reviewed by a person.
+- The first extraction run scored **86.6 %** (71 of 82). Unit parsing and two KPIs' search
+  queries were then improved, and two missing labels corrected, on these same reports. The
+  94 % is therefore a **development-set** figure; performance on unseen companies may differ.
+- The whole-PDF baseline covers two of the six reports, to limit cost.
+- Where a report gives several definitions, the label records one and notes the alternative.
+- The chat has unit tests, but its answers have not been evaluated systematically.
 
-_To be added after the LLM extraction has run (`python -m nordicpulse.extraction.extractor`,
-then `python eval/run_eval.py all`)._
+Full tables: [eval/results/summary.md](eval/results/summary.md).
 
 ## Project layout
 
@@ -182,6 +214,6 @@ docs/                hpc.md (parsing on the cluster), mcp.md, deploy.md
 eval/                ground truth, run_eval.py, results/
 scripts/             HPC job scripts, inspect_chunks.py
 src/nordicpulse/     ingestion, retrieval, extraction, normalization, mcp_server,
-                     evaluation, app helpers
+                     agent (chat), evaluation, app helpers
 tests/               pytest suite (no GPU, network or API key needed)
 ```

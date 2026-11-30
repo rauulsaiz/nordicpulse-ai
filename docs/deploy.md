@@ -11,13 +11,16 @@ link. Official guide: <https://docs.streamlit.io/deploy/streamlit-community-clou
 | Docling chunks `data/processed/chunks/docling/*.jsonl` + `stats.csv` | yes | ~7 MB |
 | Search index `indexes/docling/` (FAISS + ids + hashes + meta) | yes | ~11 MB |
 | Parsing summary `data/processed/processing_summary.csv` | yes | < 1 KB |
+| Page texts `data/processed/pymupdf/` (chat tool `read_pages`) | yes | ~5 MB |
 | Extracted KPIs `data/processed/extractions/` (once run) | yes | small |
 | Evaluation results `eval/results/` (once run) | yes | small |
 | Report PDFs `data/raw/*.pdf` | **no** (88 MB) | downloaded by the app from the official URLs in `config/companies.yaml` the first time a page is shown |
 | Embedding model `BAAI/bge-small-en-v1.5` | no | downloaded from Hugging Face on first search |
 
-`.gitignore` lists exactly these exceptions. The app makes **no LLM calls**, so it needs no
-API key or secrets.
+`.gitignore` lists exactly these exceptions. Only the chat calls an LLM: it needs
+`ANTHROPIC_API_KEY` in the app's **secrets** (never in the repository). Without it the other
+pages still work. Anyone with the link spends from that key, so use a separate key with a
+monthly spend limit.
 
 ## Dependencies
 
@@ -46,7 +49,8 @@ traffic for 12 hours go to sleep and wake up on the next visit (about a minute).
 3. Click **Create app** → **Yup, I have an app**.
 4. Repository: `rauulsaiz/nordicpulse-ai`, branch: `main`,
    main file path: `app/streamlit_app.py`. Optionally choose a custom app URL.
-5. **Advanced settings** → Python version **3.12** → Save.
+5. **Advanced settings** → Python version **3.12**; under **Secrets** add
+   `ANTHROPIC_API_KEY = "sk-ant-..."` → Save.
 6. Click **Deploy** and follow the build log. The first start takes a few minutes
    (installing PyTorch, downloading the embedding model).
 7. Open the app, try a search and "Show the PDF page" (the first page of each report takes a

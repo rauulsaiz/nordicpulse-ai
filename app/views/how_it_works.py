@@ -108,7 +108,7 @@ st.dataframe(pd.DataFrame([
 st.subheader("Evaluation")
 results = eval_results()
 if not results:
-    st.info("Evaluation results will appear here once the hand-labelled ground truth is "
+    st.info("Evaluation results will appear here once the labelled ground truth is "
             "filled in and `python eval/run_eval.py all` has been run.")
 if "retrieval" in results:
     r = results["retrieval"].copy()
@@ -129,7 +129,7 @@ if "extraction" in results:
     e["system"] = e["system"].str.replace("__fullpdf", " · whole PDF", regex=False) \
         .where(e["system"].str.contains("__fullpdf"), e["system"] + " · RAG (this app)")
     st.markdown("**Are the extracted values right?** Correct = within 1 % of the "
-                "hand-labelled value. The *whole PDF* rows answer the question "
+                "labelled value. The *whole PDF* rows answer the question "
                 "\"why not just give the PDF to the model?\".")
     st.dataframe(e[["system", "n_gt", "accuracy", "precision", "page_accuracy",
                     "verified_precision", "cost_usd"]], hide_index=True, width="stretch",

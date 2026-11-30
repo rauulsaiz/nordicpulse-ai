@@ -1,4 +1,4 @@
-"""Hand-labelled ground truth for the KPIs (eval/ground_truth/kpis_ground_truth.csv).
+"""Labelled ground truth for the KPIs (eval/ground_truth/kpis_ground_truth.csv).
 
 One row per (company, year, KPI). A person fills in ``value``, ``unit`` and
 ``source_page`` (the page number of the PDF file, as shown by the PDF viewer) by reading
