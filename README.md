@@ -3,6 +3,8 @@
 **Ask questions about Nordic annual reports and get answers you can check: every figure
 links to the page it came from.**
 
+**[Open the live demo](https://nordicpulse-ai-mmsaudqhcrtzmxicwwg5to.streamlit.app/)** (it may take about a minute to wake up)
+
 ## Summary
 
 Annual reports hold the numbers investors and sustainability teams need, but they are long,

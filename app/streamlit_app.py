@@ -6,9 +6,18 @@ Run from the repository root:
 Pages live in app/views/; shared helpers in nordicpulse.app (data, charts, ui).
 """
 
+import sys
+from pathlib import Path
+
 import streamlit as st
 
-from nordicpulse.app.ui import PAGE_CHAT, PAGE_COMPARE, PAGE_EXPLORE, PAGE_HOW, PAGE_OVERVIEW
+# Use the repository's own src/: the hosted app installs the package into site-packages,
+# where config/, data/ and indexes/ (located relative to the code) do not exist.
+SRC = str(Path(__file__).resolve().parents[1] / "src")
+if SRC not in sys.path:
+    sys.path.insert(0, SRC)
+
+from nordicpulse.app.ui import PAGE_CHAT, PAGE_COMPARE, PAGE_EXPLORE, PAGE_HOW, PAGE_OVERVIEW  # noqa: E402
 
 st.set_page_config(page_title="NordicPulse AI", page_icon="📊", layout="wide")
 
